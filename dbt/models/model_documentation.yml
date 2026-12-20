@@ -1,0 +1,204 @@
+version: 2
+models:
+- name: int_tlc_daily_enriched
+  description: 'Daily taxi activity enriched with calendar attributes. Grain: one
+    row per date.'
+  columns:
+  - name: date_key
+    description: Calendar date key.
+  - name: calendar_date
+    description: Actual calendar date.
+  - name: year
+    description: Calendar year.
+  - name: quarter
+    description: Calendar quarter number.
+  - name: month
+    description: Calendar month number.
+  - name: month_name
+    description: Calendar month name.
+  - name: day_name
+    description: Day-of-week name.
+  - name: is_weekend
+    description: Indicates whether the date falls on a weekend.
+  - name: total_trips
+    description: Total taxi trips recorded on the date.
+  - name: avg_trip_distance
+    description: Average taxi trip distance in miles.
+  - name: avg_fare
+    description: Average recorded fare in USD.
+- name: int_tlc_zone_daily_enriched
+  description: 'Daily taxi zone activity enriched with date and geographic attributes.
+    Grain: date and zone.'
+  columns:
+  - name: date_key
+    description: Calendar date key.
+  - name: calendar_date
+    description: Actual calendar date.
+  - name: zone_id
+    description: Taxi pickup zone identifier.
+  - name: zone_name
+    description: Taxi pickup zone name.
+  - name: borough
+    description: Borough or geographic category associated with the zone.
+  - name: borough_key
+    description: Normalized geographic category key.
+  - name: service_zone
+    description: TLC service-zone classification.
+  - name: geography_type
+    description: Geographic classification of the zone.
+  - name: trip_count
+    description: Number of trips originating in the zone on the date.
+  - name: avg_trip_distance
+    description: Average trip distance in miles for the zone and date.
+  - name: avg_fare
+    description: Average recorded fare in USD for the zone and date.
+- name: int_311_daily_borough_enriched
+  description: 'Daily 311 service requests enriched with date and borough attributes.
+    Grain: date and borough.'
+  columns:
+  - name: date_key
+    description: Calendar date key.
+  - name: calendar_date
+    description: Actual calendar date.
+  - name: year
+    description: Calendar year.
+  - name: quarter
+    description: Calendar quarter number.
+  - name: month
+    description: Calendar month number.
+  - name: month_name
+    description: Calendar month name.
+  - name: day_name
+    description: Day-of-week name.
+  - name: is_weekend
+    description: Indicates whether the date falls on a weekend.
+  - name: borough_key
+    description: Normalized borough or geographic category key.
+  - name: borough_name
+    description: Borough or geographic category display name.
+  - name: geography_type
+    description: Geographic classification of the borough category.
+  - name: total_requests
+    description: Number of 311 requests created for the borough and date.
+  - name: closed_requests
+    description: Requests in the created-request cohort with a non-null closed date.
+- name: int_weather_daily_enriched
+  description: 'Daily weather observations enriched with calendar attributes. Grain:
+    date and station.'
+  columns:
+  - name: date_key
+    description: Calendar date key.
+  - name: calendar_date
+    description: Actual calendar date.
+  - name: year
+    description: Calendar year.
+  - name: quarter
+    description: Calendar quarter number.
+  - name: month
+    description: Calendar month number.
+  - name: month_name
+    description: Calendar month name.
+  - name: day_name
+    description: Day-of-week name.
+  - name: is_weekend
+    description: Indicates whether the date falls on a weekend.
+  - name: station_id
+    description: NOAA weather station identifier.
+  - name: precipitation_mm
+    description: Daily precipitation amount in millimeters.
+  - name: max_temperature_c
+    description: Daily maximum temperature in degrees Celsius.
+  - name: min_temperature_c
+    description: Daily minimum temperature in degrees Celsius.
+- name: mart_daily_mobility_weather
+  description: 'Analytical mart combining daily taxi activity and daily weather observations.
+    Grain: one row per date.'
+  columns:
+  - name: date_key
+    description: Calendar date key.
+  - name: calendar_date
+    description: Actual calendar date.
+  - name: year
+    description: Calendar year.
+  - name: quarter
+    description: Calendar quarter number.
+  - name: month
+    description: Calendar month number.
+  - name: month_name
+    description: Calendar month name.
+  - name: day_name
+    description: Day-of-week name.
+  - name: is_weekend
+    description: Indicates whether the date falls on a weekend.
+  - name: total_trips
+    description: Total NYC taxi trips recorded on the date.
+  - name: avg_trip_distance
+    description: Average taxi trip distance in miles.
+  - name: avg_fare
+    description: Average recorded taxi fare in USD.
+  - name: precipitation_mm
+    description: Daily precipitation amount in millimeters.
+  - name: max_temperature_c
+    description: Daily maximum temperature in degrees Celsius.
+  - name: min_temperature_c
+    description: Daily minimum temperature in degrees Celsius.
+- name: mart_borough_311_service
+  description: Borough-level 311 service mart. Cohort closure rate is closed requests
+    divided by total requests in the created-request cohort; it is not a same-day
+    closure rate.
+  columns:
+  - name: date_key
+    description: Calendar date key.
+  - name: calendar_date
+    description: Actual calendar date.
+  - name: year
+    description: Calendar year.
+  - name: quarter
+    description: Calendar quarter number.
+  - name: month
+    description: Calendar month number.
+  - name: month_name
+    description: Calendar month name.
+  - name: day_name
+    description: Day-of-week name.
+  - name: is_weekend
+    description: Indicates whether the date falls on a weekend.
+  - name: borough_key
+    description: Normalized borough or geographic category key.
+  - name: borough_name
+    description: Borough or geographic category display name.
+  - name: geography_type
+    description: Geographic classification of the borough category.
+  - name: total_requests
+    description: Total 311 requests created for the borough and date.
+  - name: closed_requests
+    description: Requests in the created-request cohort with a non-null closed date.
+  - name: open_or_unclosed_requests
+    description: Total requests minus requests with a non-null closed date.
+  - name: cohort_closure_rate_pct
+    description: Percentage of requests in the created-request cohort with a non-null
+      closed date; not a same-day closure rate.
+- name: mart_zone_activity_quarterly
+  description: Q2 2024 taxi activity aggregated by pickup zone. Includes only zones
+    with recorded activity.
+  columns:
+  - name: zone_id
+    description: Taxi pickup zone identifier.
+  - name: zone_name
+    description: Taxi pickup zone name.
+  - name: borough
+    description: Borough or geographic category associated with the zone.
+  - name: borough_key
+    description: Normalized borough or geographic category key.
+  - name: service_zone
+    description: TLC service-zone classification.
+  - name: geography_type
+    description: Geographic classification of the zone.
+  - name: total_trips_q2
+    description: Total taxi trips recorded for the zone during Q2 2024.
+  - name: active_days
+    description: Number of distinct dates with recorded taxi activity in the zone.
+  - name: first_activity_date
+    description: First date with recorded taxi activity in the zone.
+  - name: last_activity_date
+    description: Last date with recorded taxi activity in the zone.

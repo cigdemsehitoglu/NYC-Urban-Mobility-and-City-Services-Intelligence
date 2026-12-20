@@ -1,0 +1,41 @@
+project:
+  name: "NYC Urban Mobility & City Services Intelligence"
+  repository: "nyc-urban-mobility-service-intelligence"
+  timezone: "America/New_York"
+  start_date: "2024-04-01"
+  end_date_inclusive: "2024-06-30"
+  end_date_exclusive: "2024-07-01"
+
+sources:
+  tlc:
+    dataset_id: "rwwi-khbc"
+    endpoint: "https://data.cityofnewyork.us/resource/rwwi-khbc.json"
+    landing_page: "https://data.cityofnewyork.us/Transportation/2024-Yellow-Taxi-Trip-Data/rwwi-khbc"
+  nyc_311:
+    dataset_id: "erm2-nwe9"
+    endpoint: "https://data.cityofnewyork.us/resource/erm2-nwe9.json"
+    landing_page: "https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2020-to-Present/erm2-nwe9"
+  noaa:
+    dataset_id: "GHCND"
+    endpoint: "https://www.ncei.noaa.gov/cdo-web/api/v2/data"
+    station_id: "GHCND:USW00094728"
+    data_types: ["TMAX", "TMIN", "PRCP"]
+    units: "metric"
+  taxi_zone_lookup:
+    url: "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv"
+
+storage:
+  format: "parquet"
+  bronze_dir: "data/bronze"
+  silver_dir: "data/silver"
+  gold_dir: "data/gold"
+  samples_dir: "data/samples"
+
+modeling:
+  target: "trip_count"
+  chronological_split: true
+  shuffle: false
+  decision_tree:
+    max_depth: 6
+    min_samples_leaf: 20
+    random_state: 42

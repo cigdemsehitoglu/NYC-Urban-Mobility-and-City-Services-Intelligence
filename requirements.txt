@@ -1,0 +1,12 @@
+requests
+python-dotenv
+PyYAML
+pandas
+pyarrow
+pyspark
+scikit-learn
+scipy
+matplotlib
+jupyterlab
+pytest
+google-cloud-bigquery

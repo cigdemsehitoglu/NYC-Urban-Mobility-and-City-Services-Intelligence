@@ -1,0 +1,55 @@
+# Secrets and local configuration
+.env
+*.key
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data outputs (keep large/generated data out of Git)
+data/bronze/**
+data/silver/**
+data/gold/**
+!data/bronze/.gitkeep
+!data/silver/.gitkeep
+!data/gold/.gitkeep
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated dbt, monitoring, and ETL backup artifacts
+dbt/warehouse/
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Generated monitoring reports
+reports/monitoring/monitoring_*/
+
+# Local ETL backups and superseded cleanup patches
+scripts/etl/*.before_*.py
+scripts/etl/tlc_incremental_pipeline_staging_cleanup*.py
+
+# Historical dbt documentation backups
+dbt/documentation_backups/
+
+# Historical dbt README backups
+dbt/README.before_*.md

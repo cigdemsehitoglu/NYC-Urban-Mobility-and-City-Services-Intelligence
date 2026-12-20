@@ -1,0 +1,172 @@
+version: 2
+models:
+- name: stg_tlc_daily
+  description: Daily TLC trip metrics.
+  columns:
+  - name: date_key
+    data_tests:
+    - not_null
+    - unique
+    description: Foreign key identifying the calendar date.
+  - name: total_trips
+    data_tests:
+    - not_null
+    description: Total taxi trips recorded for the date.
+  - name: avg_trip_distance
+    description: Average trip distance for the date, in miles.
+  - name: avg_fare
+    description: Average recorded fare amount for the date, in USD.
+- name: stg_tlc_zone_daily
+  description: Daily TLC activity by taxi zone.
+  columns:
+  - name: date_key
+    data_tests:
+    - not_null
+    description: Foreign key identifying the calendar date.
+  - name: zone_id
+    data_tests:
+    - not_null
+    description: Taxi pickup zone identifier.
+  - name: trip_count
+    data_tests:
+    - not_null
+    description: Number of taxi trips originating in the zone on the date.
+  - name: avg_trip_distance
+    description: Average trip distance for the zone and date, in miles.
+  - name: avg_fare
+    description: Average recorded fare for the zone and date, in USD.
+- name: stg_311_daily_borough
+  description: Daily 311 requests by borough category.
+  columns:
+  - name: date_key
+    data_tests:
+    - not_null
+    description: Foreign key identifying the calendar date.
+  - name: borough_key
+    data_tests:
+    - not_null
+    description: Geographic category key associated with the borough dimension.
+  - name: total_requests
+    data_tests:
+    - not_null
+    description: Number of 311 requests created for the borough and date.
+  - name: closed_requests
+    description: Number of requests in the created-request cohort with a non-null
+      closed date.
+- name: stg_weather_daily
+  description: Daily NOAA weather observations.
+  columns:
+  - name: date_key
+    data_tests:
+    - not_null
+    description: Foreign key identifying the calendar date.
+  - name: station_id
+    data_tests:
+    - not_null
+    description: NOAA weather station identifier.
+  - name: precipitation_mm
+    description: Daily precipitation amount in millimeters.
+  - name: max_temperature_c
+    description: Daily maximum temperature in degrees Celsius.
+  - name: min_temperature_c
+    description: Daily minimum temperature in degrees Celsius.
+- name: stg_dim_date
+  description: Calendar date dimension.
+  columns:
+  - name: date_key
+    data_tests:
+    - not_null
+    - unique
+    description: Integer date key used to connect facts to the calendar dimension.
+  - name: calendar_date
+    data_tests:
+    - not_null
+    - unique
+    description: Calendar date represented by this dimension record.
+  - name: year
+    description: Calendar year.
+  - name: iso_year
+    description: ISO 8601 week-based year.
+  - name: quarter
+    description: Calendar quarter number.
+  - name: quarter_name
+    description: Calendar quarter label.
+  - name: month
+    description: Calendar month number.
+  - name: month_name
+    description: Calendar month name.
+  - name: year_month_key
+    description: Integer key representing year and month.
+  - name: year_month
+    description: Year-month label.
+  - name: day_of_month
+    description: Day number within the calendar month.
+  - name: day_of_year
+    description: Day number within the calendar year.
+  - name: day_of_week
+    description: 'Numeric day-of-week value using DuckDB convention: Sunday is 0.'
+  - name: day_name
+    description: Name of the day of the week.
+  - name: iso_week
+    description: ISO 8601 week number.
+  - name: is_weekend
+    description: True when the date is Saturday or Sunday.
+  - name: is_weekday
+    description: True when the date is Monday through Friday.
+  - name: month_start_date
+    description: First calendar date of the month.
+  - name: month_end_date
+    description: Last calendar date of the month.
+  - name: quarter_start_date
+    description: First calendar date of the quarter.
+  - name: year_start_date
+    description: First calendar date of the year.
+- name: stg_dim_zone
+  description: Taxi zone dimension with geographic classifications.
+  columns:
+  - name: zone_id
+    data_tests:
+    - not_null
+    - unique
+    description: Taxi zone identifier corresponding to the TLC location ID.
+  - name: geography_type
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - NYC_BOROUGH
+          - AIRPORT_OUTSIDE_NYC
+          - OUTSIDE_NYC
+          - UNKNOWN
+    description: Classification distinguishing NYC boroughs, outside-NYC areas, airports
+      and unknown geography.
+  - name: borough
+    description: Borough or geographic category associated with the taxi zone.
+  - name: borough_key
+    description: Normalized geographic category key.
+  - name: zone_name
+    description: Taxi zone name from the zone lookup.
+  - name: service_zone
+    description: TLC service-zone classification.
+- name: stg_dim_borough
+  description: NYC borough and unspecified geographic categories.
+  columns:
+  - name: borough_key
+    data_tests:
+    - not_null
+    - unique
+    description: Normalized borough or unspecified category key.
+  - name: borough_name
+    data_tests:
+    - not_null
+    description: Display name of the borough or geographic category.
+  - name: geography_type
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - NYC_BOROUGH
+          - UNSPECIFIED
+    description: Classification distinguishing NYC boroughs from unspecified geography.

@@ -1,0 +1,43 @@
+version: 2
+
+sources:
+  - name: gold
+    description: >
+      Validated Gold-layer Parquet datasets from the NYC Urban Mobility
+      and City Services Intelligence project.
+    schema: main
+    tables:
+      - name: dim_date
+        description: Calendar dimension for Q2 2024.
+        config:
+          external_location: "E:/Projects/NYC Urban Mobility & City Services Intelligence/data/gold/nyc_mobility_services_q2_2024/dim_date.parquet"
+
+      - name: dim_zone
+        description: Taxi zone dimension with geographic classifications.
+        config:
+          external_location: "E:/Projects/NYC Urban Mobility & City Services Intelligence/data/gold/nyc_mobility_services_q2_2024/dim_zone.parquet"
+
+      - name: dim_borough
+        description: NYC borough dimension including Unspecified.
+        config:
+          external_location: "E:/Projects/NYC Urban Mobility & City Services Intelligence/data/gold/nyc_mobility_services_q2_2024/dim_borough.parquet"
+
+      - name: fact_tlc_daily
+        description: Daily NYC Yellow Taxi activity.
+        config:
+          external_location: "E:/Projects/NYC Urban Mobility & City Services Intelligence/data/gold/nyc_mobility_services_q2_2024/fact_tlc_daily.parquet"
+
+      - name: fact_tlc_zone_daily
+        description: Daily taxi activity by pickup zone.
+        config:
+          external_location: "E:/Projects/NYC Urban Mobility & City Services Intelligence/data/gold/nyc_mobility_services_q2_2024/fact_tlc_zone_daily.parquet"
+
+      - name: fact_311_daily_borough
+        description: Daily 311 service requests by borough.
+        config:
+          external_location: "E:/Projects/NYC Urban Mobility & City Services Intelligence/data/gold/nyc_mobility_services_q2_2024/fact_311_daily_borough.parquet"
+
+      - name: fact_weather_daily
+        description: Daily weather observations.
+        config:
+          external_location: "E:/Projects/NYC Urban Mobility & City Services Intelligence/data/gold/nyc_mobility_services_q2_2024/fact_weather_daily.parquet"
