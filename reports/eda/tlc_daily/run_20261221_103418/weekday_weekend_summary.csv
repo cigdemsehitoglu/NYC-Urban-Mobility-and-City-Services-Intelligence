@@ -1,0 +1,3 @@
+"day_type","observed_days","total_trips_by_day_type","mean_daily_trips","median_daily_trips","sd_daily_trips"
+"Weekday",65,7798156,119971.630769231,122017,14415.5745209058
+"Weekend",26,2979152,114582.769230769,113583,14725.8304792842

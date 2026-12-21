@@ -1,0 +1,35 @@
+NYC URBAN MOBILITY & CITY SERVICES INTELLIGENCE
+TLC DAILY TIME SERIES DIAGNOSTICS
+
+SOURCE
+Gold fact_tlc_daily.parquet joined to Gold dim_date.parquet.
+Source data were read only. No source records were modified.
+
+ANALYTICAL SCOPE
+2024-04-01 through 2024-06-30.
+91 daily observations.
+Daily TLC trip count is the analyzed variable.
+
+METHODS
+Descriptive statistics and seven-day centered rolling mean.
+Weekday demand profile.
+STL decomposition with weekly frequency 7 and periodic seasonal window.
+ACF and PACF diagnostics up to lag 28.
+ADF and KPSS tests on levels and first differences.
+
+INTERPRETATION
+ADF null hypothesis: the series has a unit root.
+KPSS null hypothesis: the series is level-stationary.
+The tests have different null hypotheses and must be interpreted together.
+STL weekly seasonality is descriptive and based on only 13 weekly cycles.
+
+LIMITATIONS
+The dataset covers one quarter only.
+Annual seasonality cannot be reliably assessed from this period.
+A 13-week sample limits the reliability of long-lag inference.
+ACF/PACF and stationarity tests are diagnostic, not causal evidence.
+No forecasting model has been selected or validated in this stage.
+
+NEXT STEP
+Review diagnostics before selecting ARIMA or ETS candidates.
+Any forecasting evaluation should use chronological rolling-origin validation.

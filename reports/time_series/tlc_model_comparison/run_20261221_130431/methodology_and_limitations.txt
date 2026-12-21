@@ -1,0 +1,42 @@
+NYC URBAN MOBILITY & CITY SERVICES INTELLIGENCE
+TLC FORECASTING MODEL COMPARISON
+
+SOURCE
+Gold fact_tlc_daily.parquet joined with Gold dim_date.parquet.
+Source data were read only.
+
+VALIDATION DESIGN
+Expanding-window rolling-origin validation.
+Initial training window: 49 days.
+Forecast horizon: 7 days.
+Step size: 7 days.
+Expected folds: 6 .
+Expected total validation days: 42 .
+
+MODELS
+Seasonal_Naive, Weekday_Mean, Naive, ETS, ARIMA_Weekly_Seasonal, ARIMA_Nonseasonal
+
+METRICS
+MAE: Mean Absolute Error.
+RMSE: Root Mean Squared Error.
+sMAPE: Symmetric Mean Absolute Percentage Error.
+MASE: Mean Absolute Scaled Error using weekly seasonal naive scaling.
+
+INTERPRETATION
+Lower forecast errors indicate better validation performance.
+Primary ranking is pooled MAE among models completing every fold.
+RMSE penalizes larger forecast errors more heavily.
+Negative forecasts are reported and are not silently clipped.
+
+LIMITATIONS
+Only 91 daily observations are available.
+Initial model training uses seven weekly cycles.
+Only six rolling-origin folds are available.
+Weekly seasonal estimates are based on one quarter.
+Model rankings are indicative and have sampling uncertainty.
+No annual seasonality can be established.
+Forecast associations are not causal evidence.
+
+NO FUTURE FORECAST CLAIM
+This script compares validation performance only.
+It does not claim future realized TLC demand.

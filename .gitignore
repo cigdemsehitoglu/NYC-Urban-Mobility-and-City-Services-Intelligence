@@ -53,3 +53,45 @@ dbt/documentation_backups/
 
 # Historical dbt README backups
 dbt/README.before_*.md
+# R source backup files
+*.before_*
+*.bak_*
+
+# Reports: retain one verified run per analysis group
+/reports/**/run_*/
+!/reports/data_quality/311_source_gold_reconciliation/run_20261221_112905/
+!/reports/data_quality/311_source_gold_reconciliation/run_20261221_112905/**
+!/reports/eda/311_service_patterns/run_20261221_114527/
+!/reports/eda/311_service_patterns/run_20261221_114527/**
+!/reports/eda/integrated_mobility_weather/run_20261221_115227/
+!/reports/eda/integrated_mobility_weather/run_20261221_115227/**
+!/reports/eda/noaa_weather/run_20261221_114657/
+!/reports/eda/noaa_weather/run_20261221_114657/**
+!/reports/eda/tlc_daily/run_20261221_103418/
+!/reports/eda/tlc_daily/run_20261221_103418/**
+!/reports/eda/tlc_daily_anomalies/run_20261221_103804/
+!/reports/eda/tlc_daily_anomalies/run_20261221_103804/**
+!/reports/eda/tlc_low_demand_context/run_20261221_104410/
+!/reports/eda/tlc_low_demand_context/run_20261221_104410/**
+!/reports/eda/tlc_zone_concentration/run_20261221_114113/
+!/reports/eda/tlc_zone_concentration/run_20261221_114113/**
+!/reports/eda/tlc_zone_demand/run_20261221_113222/
+!/reports/eda/tlc_zone_demand/run_20261221_113222/**
+!/reports/eda/tlc_zone_trip_characteristics/run_20261221_114351/
+!/reports/eda/tlc_zone_trip_characteristics/run_20261221_114351/**
+!/reports/hypothesis_testing/core_tests/run_20261221_120341/
+!/reports/hypothesis_testing/core_tests/run_20261221_120341/**
+!/reports/statistical_analysis/tlc_daily/run_20261221_115532/
+!/reports/statistical_analysis/tlc_daily/run_20261221_115532/**
+!/reports/statistical_analysis/zone_311/run_20261221_120143/
+!/reports/statistical_analysis/zone_311/run_20261221_120143/**
+!/reports/time_series/tlc_diagnostics/run_20261221_130132/
+!/reports/time_series/tlc_diagnostics/run_20261221_130132/**
+!/reports/time_series/tlc_model_comparison/run_20261221_130431/
+!/reports/time_series/tlc_model_comparison/run_20261221_130431/**
+!/reports/time_series/tlc_forecast_error_diagnostics/run_20261221_144355/
+!/reports/time_series/tlc_forecast_error_diagnostics/run_20261221_144355/**
+!/reports/time_series/tlc_weekday_trend_refinement/run_20261221_135936/
+!/reports/time_series/tlc_weekday_trend_refinement/run_20261221_135936/**
+!/reports/time_series/tlc_weekday_arima_errors/run_20261221_143347/
+!/reports/time_series/tlc_weekday_arima_errors/run_20261221_143347/**

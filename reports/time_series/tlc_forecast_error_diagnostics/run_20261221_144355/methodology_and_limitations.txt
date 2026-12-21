@@ -1,0 +1,43 @@
+NYC URBAN MOBILITY & CITY SERVICES INTELLIGENCE
+OUT-OF-SAMPLE FORECAST ERROR DIAGNOSTICS
+
+SOURCE
+Rolling-origin predictions from the model comparison stage.
+Source Gold data were not modified.
+
+VALIDATION
+Eight models evaluated on the same 42 dates.
+Six consecutive seven-day validation folds.
+
+ERROR DEFINITION
+Forecast error = actual demand minus predicted demand.
+Positive bias indicates underforecasting.
+Negative bias indicates overforecasting.
+
+DIAGNOSTICS
+Pooled MAE and RMSE.
+sMAPE and median absolute error.
+Fold-level MAE dispersion and fold wins.
+Error performance by weekday.
+ACF of chronological out-of-sample errors (lags 1-14).
+Approximate ACF reference boundary: plus/minus 0.302 for 42 observations.
+The reference boundary is descriptive, not a formal significance test.
+
+INTERPRETATION
+Forecast errors are evaluated descriptively.
+ACF is diagnostic and not a formal model selection test.
+Fold wins are descriptive, not independent statistical evidence.
+
+LIMITATIONS
+Only 42 out-of-sample dates are available.
+Only six weekly validation folds are available.
+All folds belong to the same Q2 2024 period.
+Error autocorrelation estimates are uncertain in this small sample.
+Positive autocorrelation at early lags remains across the evaluated models.
+Lower pooled forecast error does not imply uncorrelated forecast errors.
+No formal claim of statistically significant model superiority.
+No causal inference.
+
+NEXT STEP
+Use error diagnostics to assess model stability.
+Do not select a final forecasting model from MAE alone.

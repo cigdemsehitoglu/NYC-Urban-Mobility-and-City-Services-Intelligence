@@ -1,0 +1,19 @@
+STATISTICAL ANALYSIS - DAILY TLC DEMAND
+Run: 20261221_115532
+Observations: 91
+
+METHODS:
+- Distributional statistics are descriptive.
+- Mean and median uncertainty intervals use a circular seven-day block bootstrap.
+- Bootstrap replicates: 2000.
+- Random seed: 20261221.
+- Pearson and Spearman coefficients are association estimates.
+- No formal hypothesis tests were performed.
+- No causal conclusions are made.
+
+LIMITATIONS:
+- The analysis contains 91 daily observations.
+- The bootstrap interval depends on the selected seven-day block length.
+- Block length sensitivity should be assessed in a later robustness analysis.
+- Temporal dependence and seasonal structure require dedicated time-series analysis.
+- Statistical association does not establish causation.

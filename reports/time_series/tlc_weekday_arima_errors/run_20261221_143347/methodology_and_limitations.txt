@@ -1,0 +1,28 @@
+NYC URBAN MOBILITY & CITY SERVICES INTELLIGENCE
+WEEKDAY REGRESSION WITH ARIMA ERRORS
+
+MODEL
+Daily trips regressed on weekday categorical effects.
+Regression errors modeled with non-seasonal ARIMA.
+ARIMA order selected independently within each training fold.
+
+VALIDATION
+Six expanding-window rolling-origin folds.
+Initial training window: 49 days.
+Forecast horizon: 7 days.
+Step size: 7 days.
+Same validation dates as the six baseline models.
+
+METRICS
+Pooled MAE, RMSE, sMAPE, bias and MASE.
+Fold-level order and AICc recorded.
+Forecast error ACF compared across leading models.
+
+LIMITATIONS
+Only 91 daily observations are available.
+Initial estimation window contains seven weeks.
+Six rolling-origin folds provide limited evidence.
+The selected ARIMA orders may be unstable in small samples.
+No formal statistical superiority claim.
+No causal inference.
+Gold data were not modified.

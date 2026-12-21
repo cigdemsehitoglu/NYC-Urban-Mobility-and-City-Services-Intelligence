@@ -1,0 +1,5 @@
+"variable_x","variable_y","complete_observations","spearman_rho"
+"Daily taxi trips","Daily precipitation",91,0.306486767768111
+"Daily taxi trips","Maximum temperature",91,-0.25216891349639
+"Daily taxi trips","Daily 311 requests",91,-0.0874997511670278
+"Daily precipitation","Daily 311 requests",91,-0.366220648954836

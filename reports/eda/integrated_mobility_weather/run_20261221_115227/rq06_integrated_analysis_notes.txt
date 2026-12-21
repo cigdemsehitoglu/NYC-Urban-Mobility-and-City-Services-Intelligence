@@ -1,0 +1,26 @@
+RQ06 - INTEGRATED MOBILITY AND WEATHER ANALYSIS
+Run timestamp: 20261221_115227
+Calendar start: 2024-04-01
+Calendar end: 2024-06-30
+Daily observations: 91
+
+DATA GRAINS:
+- TLC daily: one city-wide daily record.
+- NYC zone demand: daily sum of zones classified as NYC_BOROUGH.
+- 311: daily sum of observed borough records.
+- Weather: one NOAA station daily record.
+
+METHOD NOTES:
+- Full TLC daily totals include all geographic classifications.
+- NYC zone trips include only NYC_BOROUGH zones.
+- Other geography and UNKNOWN trips remain separately reconciled.
+- The 311 total is the sum of borough records observed on that date.
+- The missing 2024-04-03 UNSPECIFIED record is not imputed.
+- 311 borough coverage is explicitly retained in the integrated dataset.
+- Wet day means precipitation greater than zero.
+- Wet/dry differences and Spearman coefficients are descriptive.
+- The IQR precipitation boundary is an exploratory sample threshold, not an official warning threshold.
+- One NOAA station does not represent all NYC microclimates.
+- Observational associations do not establish causation.
+- No inferential tests or causal models were performed.
+- Gold source records were not modified.

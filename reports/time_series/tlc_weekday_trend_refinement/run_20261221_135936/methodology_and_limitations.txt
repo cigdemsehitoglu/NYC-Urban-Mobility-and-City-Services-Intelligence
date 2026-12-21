@@ -1,0 +1,22 @@
+NYC URBAN MOBILITY & CITY SERVICES INTELLIGENCE
+WEEKDAY + TREND REGRESSION REFINEMENT
+
+NEW MODEL
+Linear regression with weekday categorical effects and a linear time trend.
+Model re-estimated independently at each rolling origin.
+
+COMPARISON
+Six existing models plus one new regression candidate.
+All models evaluated on identical 42 out-of-sample dates.
+Six rolling-origin folds, seven days per fold.
+
+METRICS
+Pooled MAE, RMSE, sMAPE, bias, MASE and fold wins.
+Weekday-specific error profiles and forecast-error ACF.
+
+LIMITATIONS
+Only one quarter and six validation folds are available.
+The trend is assumed linear within each training window.
+No formal statistical superiority claim is made.
+No causal inference.
+Gold source data were not modified.

@@ -1,0 +1,7 @@
+"variable_x","variable_y","observations","pearson_r","spearman_rho"
+"total_trips","precipitation_mm",91,0.167477278029014,0.306486767768111
+"total_trips","max_temperature_c",91,-0.239739008418259,-0.25216891349639
+"total_trips","min_temperature_c",91,-0.156732191784225,-0.151923666343288
+"total_trips","total_311_requests",91,-0.0909625760836213,-0.0874997511670278
+"total_trips","temperature_range_c",91,-0.219855295302437,-0.288795811266742
+"precipitation_mm","total_311_requests",91,-0.193557616311325,-0.366220648954836

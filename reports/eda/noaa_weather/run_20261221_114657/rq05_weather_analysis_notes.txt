@@ -1,0 +1,18 @@
+RQ05 - NOAA WEATHER EXPLORATORY DATA ANALYSIS
+Run timestamp: 20261221_114657
+Station ID: USW00094728
+Start date: 2024-04-01
+End date: 2024-06-30
+Observation days: 91
+
+METHOD NOTES:
+- Weather observations come from one NOAA station: USW00094728.
+- Daily precipitation is measured in millimeters.
+- Daily maximum and minimum temperatures are measured in Celsius.
+- Wet day is defined operationally as precipitation greater than zero.
+- Precipitation IQR and P95 flags are data-driven review candidates, not official severe-weather classifications.
+- Temperature range is calculated as daily maximum minus daily minimum.
+- Spearman coefficients are descriptive associations only.
+- One station cannot fully represent spatial weather variability across NYC.
+- No causal claims or inferential tests are made.
+- Gold source records are not modified.

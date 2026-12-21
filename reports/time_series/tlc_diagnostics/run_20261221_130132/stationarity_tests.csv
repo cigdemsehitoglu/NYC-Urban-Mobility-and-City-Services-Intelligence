@@ -1,0 +1,5 @@
+"test","null_hypothesis","statistic","p_value","status"
+"ADF_LEVELS","The series has a unit root.",-3.71344868218042,0.0276893765686253,"COMPLETED"
+"KPSS_LEVELS","The series is level-stationary.",0.0915673861232256,0.1,"COMPLETED"
+"ADF_FIRST_DIFFERENCE","The differenced series has a unit root.",-9.29019459453388,0.01,"COMPLETED"
+"KPSS_FIRST_DIFFERENCE","The differenced series is level-stationary.",0.0653841811375823,0.1,"COMPLETED"

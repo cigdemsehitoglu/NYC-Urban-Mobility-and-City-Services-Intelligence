@@ -1,0 +1,3 @@
+"test","estimate_mean_weekly_difference","median_weekly_difference","p_value","observations"
+"Paired t-test",5388.86153846154,3663.8,0.108059470972838,13
+"Paired Wilcoxon signed-rank",5388.86153846154,3663.8,0.12417472567758,13

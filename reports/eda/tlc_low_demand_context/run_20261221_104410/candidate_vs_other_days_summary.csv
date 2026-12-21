@@ -1,0 +1,3 @@
+"day_group","observed_days","mean_daily_trips","mean_precipitation_mm","mean_max_temperature_c","mean_min_temperature_c","mean_311_requests","mean_311_closure_rate_pct"
+"Demand review candidates",5,92206.6,5.18,27.12,19.44,8580,98.234153400605
+"Other days",86,119956.686046512,2.44418604651163,22.5825581395349,13.746511627907,9477.20930232558,97.9007605080565

@@ -1,0 +1,4 @@
+"variable_x","variable_y","spearman_rho","complete_observations"
+"Precipitation","Maximum temperature",-0.200874596153697,91
+"Precipitation","Temperature range",-0.348393220344668,91
+"Maximum temperature","Temperature range",0.52318993653007,91

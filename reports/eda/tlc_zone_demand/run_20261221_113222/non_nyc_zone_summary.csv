@@ -1,0 +1,4 @@
+"zone_id","borough","borough_key","zone_name","service_zone","geography_type","total_trips","active_days","mean_trips_active_day","median_trips_active_day","max_daily_trips","mean_trips_calendar_day","unobserved_days"
+264,"Unknown","UNKNOWN","N/A","N/A","UNKNOWN",34091,91,374.626373626374,375,489,374.626373626374,0
+265,"N/A","N/A","Outside of NYC","N/A","OUTSIDE_NYC",6135,91,67.4175824175824,66,107,67.4175824175824,0
+1,"EWR","EWR","Newark Airport","EWR","AIRPORT_OUTSIDE_NYC",1585,91,17.4175824175824,16,47,17.4175824175824,0

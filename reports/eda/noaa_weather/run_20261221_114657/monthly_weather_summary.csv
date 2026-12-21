@@ -1,0 +1,4 @@
+"month","observed_days","total_precipitation_mm","mean_daily_precipitation_mm","max_daily_precipitation_mm","wet_days","mean_max_temperature_c","mean_min_temperature_c","mean_temperature_range_c","hottest_day_max_temperature_c","coldest_day_min_temperature_c"
+"2024-04",30,88.3,2.94333333333333,39.4,14,17.6733333333333,8.57333333333333,9.1,30.6,2.8
+"2024-05",31,104.4,3.36774193548387,24.4,13,22.5064516129032,14.1129032258065,8.39354838709678,28.9,8.3
+"2024-06",30,43.4,1.44666666666667,19.6,7,28.3266666666667,19.49,8.83666666666667,34.4,15

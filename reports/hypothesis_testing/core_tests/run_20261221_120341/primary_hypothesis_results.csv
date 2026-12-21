@@ -1,0 +1,5 @@
+"hypothesis","null_hypothesis","test_method","estimate","test_statistic","p_value","observations","p_adjusted_BH","significance_level","reject_null_BH_005"
+"H1_WEEKDAY_VS_WEEKEND","Mean weekly weekday and weekend demand difference is zero.","Paired t-test",5388.86153846154,1.73645790983634,0.108059470972838,13,0.158856612183044,0.05,FALSE
+"H2_WET_DAY_ASSOCIATION","Adjusted wet-day association coefficient is zero.","OLS with Newey-West HAC",2419.1894839988,0.949787884125485,0.34508057951205,91,0.34508057951205,0.05,FALSE
+"H3_311_DEMAND_ASSOCIATION","Adjusted 311 association coefficient is zero.","OLS with Newey-West HAC",1871.82099963583,1.57570004959901,0.119142459137283,90,0.158856612183044,0.05,FALSE
+"H4_BOROUGH_311_DIFFERENCES","Weekly 311 demand distributions do not differ across five boroughs.","Friedman repeated-block test",NA,39.6811434854316,8.12165721530143e-05,13,0.000324866288612057,0.05,TRUE

@@ -1,0 +1,46 @@
+"month","zone_id","zone_name","borough","total_trips","monthly_rank"
+"2024-04",237,"Upper East Side South","Manhattan",164925,1
+"2024-04",161,"Midtown Center","Manhattan",163461,2
+"2024-04",132,"JFK Airport","Queens",158000,3
+"2024-04",236,"Upper East Side North","Manhattan",151837,4
+"2024-04",162,"Midtown East","Manhattan",119331,5
+"2024-04",230,"Times Sq/Theatre District","Manhattan",117268,6
+"2024-04",142,"Lincoln Square East","Manhattan",116871,7
+"2024-04",186,"Penn Station/Madison Sq West","Manhattan",111560,8
+"2024-04",138,"LaGuardia Airport","Queens",111166,9
+"2024-04",239,"Upper West Side South","Manhattan",100930,10
+"2024-04",163,"Midtown North","Manhattan",100486,11
+"2024-04",170,"Murray Hill","Manhattan",99789,12
+"2024-04",234,"Union Sq","Manhattan",92762,13
+"2024-04",68,"East Chelsea","Manhattan",92637,14
+"2024-04",48,"Clinton East","Manhattan",89265,15
+"2024-05",237,"Upper East Side South","Manhattan",183491,1
+"2024-05",161,"Midtown Center","Manhattan",174675,2
+"2024-05",236,"Upper East Side North","Manhattan",168379,3
+"2024-05",132,"JFK Airport","Queens",167541,4
+"2024-05",138,"LaGuardia Airport","Queens",127134,5
+"2024-05",162,"Midtown East","Manhattan",125416,6
+"2024-05",142,"Lincoln Square East","Manhattan",124890,7
+"2024-05",230,"Times Sq/Theatre District","Manhattan",121996,8
+"2024-05",186,"Penn Station/Madison Sq West","Manhattan",114354,9
+"2024-05",163,"Midtown North","Manhattan",107302,10
+"2024-05",170,"Murray Hill","Manhattan",105752,11
+"2024-05",239,"Upper West Side South","Manhattan",104127,12
+"2024-05",68,"East Chelsea","Manhattan",98387,13
+"2024-05",234,"Union Sq","Manhattan",97082,14
+"2024-05",48,"Clinton East","Manhattan",90582,15
+"2024-06",161,"Midtown Center","Manhattan",162918,1
+"2024-06",132,"JFK Airport","Queens",161496,2
+"2024-06",237,"Upper East Side South","Manhattan",159529,3
+"2024-06",236,"Upper East Side North","Manhattan",143177,4
+"2024-06",162,"Midtown East","Manhattan",120752,5
+"2024-06",230,"Times Sq/Theatre District","Manhattan",117288,6
+"2024-06",138,"LaGuardia Airport","Queens",116103,7
+"2024-06",186,"Penn Station/Madison Sq West","Manhattan",111596,8
+"2024-06",142,"Lincoln Square East","Manhattan",107174,9
+"2024-06",170,"Murray Hill","Manhattan",103868,10
+"2024-06",163,"Midtown North","Manhattan",100022,11
+"2024-06",68,"East Chelsea","Manhattan",97295,12
+"2024-06",239,"Upper West Side South","Manhattan",96815,13
+"2024-06",234,"Union Sq","Manhattan",95740,14
+"2024-06",48,"Clinton East","Manhattan",90201,15

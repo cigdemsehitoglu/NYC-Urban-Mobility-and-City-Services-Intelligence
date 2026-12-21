@@ -1,0 +1,5 @@
+"geography_type","dimension_zones","fact_rows","total_trips"
+"AIRPORT_OUTSIDE_NYC",1,91,1585
+"NYC_BOROUGH",262,20923,10735497
+"OUTSIDE_NYC",1,91,6135
+"UNKNOWN",1,91,34091

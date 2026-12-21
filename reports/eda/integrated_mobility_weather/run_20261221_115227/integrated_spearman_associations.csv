@@ -1,0 +1,10 @@
+"variable_x","variable_y","complete_observations","spearman_rho"
+"total_tlc_trips","precipitation_mm",91,0.306486767768111
+"total_tlc_trips","max_temperature_c",91,-0.25216891349639
+"total_tlc_trips","min_temperature_c",91,-0.151923666343288
+"total_tlc_trips","total_311_requests_observed",91,-0.0874997511670278
+"nyc_zone_trips","precipitation_mm",91,0.307275358661722
+"nyc_zone_trips","max_temperature_c",91,-0.251483498624055
+"nyc_zone_trips","total_311_requests_observed",91,-0.0868945472091925
+"total_311_requests_observed","precipitation_mm",91,-0.366220648954836
+"total_311_requests_observed","max_temperature_c",91,0.593250337241726

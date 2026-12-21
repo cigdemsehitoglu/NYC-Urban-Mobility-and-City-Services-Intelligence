@@ -1,0 +1,7 @@
+"borough_key","borough_name","observed_days","total_requests_borough","total_closed_requests","total_unclosed_requests","mean_daily_requests_observed","median_daily_requests_observed","weighted_closed_share_pct"
+"BROOKLYN","Brooklyn",91,263330,259094,4236,2893.73626373626,2933,98.3913720426841
+"QUEENS","Queens",91,215663,210701,4962,2369.92307692308,2345,97.6991880851143
+"MANHATTAN","Manhattan",91,183922,176588,7334,2021.12087912088,2042,96.0124400561107
+"BRONX","Bronx",91,162974,161899,1075,1790.92307692308,1781,99.3403855829764
+"STATEN ISLAND","Staten Island",91,31452,31000,452,345.626373626374,346,98.5628894823859
+"UNSPECIFIED","Unspecified",90,599,584,15,6.65555555555556,6,97.4958263772955

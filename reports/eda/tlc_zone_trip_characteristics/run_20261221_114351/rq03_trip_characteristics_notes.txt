@@ -1,0 +1,14 @@
+RQ03 - ZONE-LEVEL TRIP CHARACTERISTICS
+Run: 20261221_114351
+Negative average fare records: 17
+
+METHOD NOTES:
+- Unit of analysis is a zone-day aggregated record.
+- avg_trip_distance and avg_fare are already aggregated measures.
+- Fare records below zero are retained and separately flagged as source anomalies.
+- Non-negative fare summaries exclude negative avg_fare records.
+- Zero fare records are reported separately and are not automatically treated as errors.
+- Borough weighted means use trip_count as weights over zone-day averages.
+- Weighted means are diagnostics, not exact trip-level estimates.
+- No causal claims or inferential tests are made.
+- Source Gold records are not modified.

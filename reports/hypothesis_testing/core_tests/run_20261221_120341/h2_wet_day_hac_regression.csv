@@ -1,0 +1,2 @@
+"hypothesis","method","estimate","hac_standard_error","t_statistic","degrees_freedom","p_value","observations","hac_max_lag"
+"H2_WET_DAY_ASSOCIATION","OLS with Newey-West HAC standard errors",2419.1894839988,2547.08395888442,0.949787884125485,80,0.34508057951205,91,7

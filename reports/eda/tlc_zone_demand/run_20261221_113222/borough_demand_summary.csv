@@ -1,0 +1,6 @@
+"borough_key","borough_name","total_trips","mean_daily_trips","median_daily_trips","max_daily_trips","active_days"
+"MANHATTAN","Manhattan",9551441,104960.89010989,107360,129563,91
+"QUEENS","Queens",993372,10916.1758241758,10815,14606,91
+"BROOKLYN","Brooklyn",156338,1718,1679,3246,91
+"BRONX","Bronx",33906,372.593406593407,363,648,91
+"STATEN ISLAND","Staten Island",440,4.83516483516483,5,14,90

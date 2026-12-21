@@ -1,0 +1,1366 @@
+"date_key","calendar_date","zone_id","zone_label","trip_count"
+20240401,2024-04-01,48,"Clinton East - Manhattan",2059
+20240401,2024-04-01,68,"East Chelsea - Manhattan",2359
+20240401,2024-04-01,132,"JFK Airport - Queens",5991
+20240401,2024-04-01,138,"LaGuardia Airport - Queens",4010
+20240401,2024-04-01,142,"Lincoln Square East - Manhattan",2606
+20240401,2024-04-01,161,"Midtown Center - Manhattan",5227
+20240401,2024-04-01,162,"Midtown East - Manhattan",3945
+20240401,2024-04-01,163,"Midtown North - Manhattan",2790
+20240401,2024-04-01,170,"Murray Hill - Manhattan",2669
+20240401,2024-04-01,186,"Penn Station/Madison Sq West - Manhattan",4182
+20240401,2024-04-01,230,"Times Sq/Theatre District - Manhattan",3279
+20240401,2024-04-01,234,"Union Sq - Manhattan",2142
+20240401,2024-04-01,236,"Upper East Side North - Manhattan",4486
+20240401,2024-04-01,237,"Upper East Side South - Manhattan",4551
+20240401,2024-04-01,239,"Upper West Side South - Manhattan",2671
+20240402,2024-04-02,48,"Clinton East - Manhattan",3149
+20240402,2024-04-02,68,"East Chelsea - Manhattan",3318
+20240402,2024-04-02,132,"JFK Airport - Queens",6077
+20240402,2024-04-02,138,"LaGuardia Airport - Queens",3666
+20240402,2024-04-02,142,"Lincoln Square East - Manhattan",4548
+20240402,2024-04-02,161,"Midtown Center - Manhattan",6863
+20240402,2024-04-02,162,"Midtown East - Manhattan",5285
+20240402,2024-04-02,163,"Midtown North - Manhattan",4315
+20240402,2024-04-02,170,"Murray Hill - Manhattan",4052
+20240402,2024-04-02,186,"Penn Station/Madison Sq West - Manhattan",4046
+20240402,2024-04-02,230,"Times Sq/Theatre District - Manhattan",4715
+20240402,2024-04-02,234,"Union Sq - Manhattan",3595
+20240402,2024-04-02,236,"Upper East Side North - Manhattan",6470
+20240402,2024-04-02,237,"Upper East Side South - Manhattan",6518
+20240402,2024-04-02,239,"Upper West Side South - Manhattan",4040
+20240403,2024-04-03,48,"Clinton East - Manhattan",3390
+20240403,2024-04-03,68,"East Chelsea - Manhattan",3664
+20240403,2024-04-03,132,"JFK Airport - Queens",4991
+20240403,2024-04-03,138,"LaGuardia Airport - Queens",2832
+20240403,2024-04-03,142,"Lincoln Square East - Manhattan",5608
+20240403,2024-04-03,161,"Midtown Center - Manhattan",6725
+20240403,2024-04-03,162,"Midtown East - Manhattan",5026
+20240403,2024-04-03,163,"Midtown North - Manhattan",4213
+20240403,2024-04-03,170,"Murray Hill - Manhattan",4258
+20240403,2024-04-03,186,"Penn Station/Madison Sq West - Manhattan",4554
+20240403,2024-04-03,230,"Times Sq/Theatre District - Manhattan",4966
+20240403,2024-04-03,234,"Union Sq - Manhattan",3849
+20240403,2024-04-03,236,"Upper East Side North - Manhattan",6432
+20240403,2024-04-03,237,"Upper East Side South - Manhattan",6573
+20240403,2024-04-03,239,"Upper West Side South - Manhattan",4409
+20240404,2024-04-04,48,"Clinton East - Manhattan",3342
+20240404,2024-04-04,68,"East Chelsea - Manhattan",3629
+20240404,2024-04-04,132,"JFK Airport - Queens",5719
+20240404,2024-04-04,138,"LaGuardia Airport - Queens",4514
+20240404,2024-04-04,142,"Lincoln Square East - Manhattan",4313
+20240404,2024-04-04,161,"Midtown Center - Manhattan",7322
+20240404,2024-04-04,162,"Midtown East - Manhattan",5222
+20240404,2024-04-04,163,"Midtown North - Manhattan",4218
+20240404,2024-04-04,170,"Murray Hill - Manhattan",4334
+20240404,2024-04-04,186,"Penn Station/Madison Sq West - Manhattan",4245
+20240404,2024-04-04,230,"Times Sq/Theatre District - Manhattan",4411
+20240404,2024-04-04,234,"Union Sq - Manhattan",3750
+20240404,2024-04-04,236,"Upper East Side North - Manhattan",5921
+20240404,2024-04-04,237,"Upper East Side South - Manhattan",6870
+20240404,2024-04-04,239,"Upper West Side South - Manhattan",3595
+20240405,2024-04-05,48,"Clinton East - Manhattan",3389
+20240405,2024-04-05,68,"East Chelsea - Manhattan",3492
+20240405,2024-04-05,132,"JFK Airport - Queens",5149
+20240405,2024-04-05,138,"LaGuardia Airport - Queens",3562
+20240405,2024-04-05,142,"Lincoln Square East - Manhattan",4478
+20240405,2024-04-05,161,"Midtown Center - Manhattan",5531
+20240405,2024-04-05,162,"Midtown East - Manhattan",4020
+20240405,2024-04-05,163,"Midtown North - Manhattan",3561
+20240405,2024-04-05,170,"Murray Hill - Manhattan",3799
+20240405,2024-04-05,186,"Penn Station/Madison Sq West - Manhattan",3882
+20240405,2024-04-05,230,"Times Sq/Theatre District - Manhattan",4220
+20240405,2024-04-05,234,"Union Sq - Manhattan",3546
+20240405,2024-04-05,236,"Upper East Side North - Manhattan",6057
+20240405,2024-04-05,237,"Upper East Side South - Manhattan",6556
+20240405,2024-04-05,239,"Upper West Side South - Manhattan",3911
+20240406,2024-04-06,48,"Clinton East - Manhattan",3970
+20240406,2024-04-06,68,"East Chelsea - Manhattan",3570
+20240406,2024-04-06,132,"JFK Airport - Queens",4457
+20240406,2024-04-06,138,"LaGuardia Airport - Queens",1897
+20240406,2024-04-06,142,"Lincoln Square East - Manhattan",4129
+20240406,2024-04-06,161,"Midtown Center - Manhattan",4197
+20240406,2024-04-06,162,"Midtown East - Manhattan",3239
+20240406,2024-04-06,163,"Midtown North - Manhattan",3111
+20240406,2024-04-06,170,"Murray Hill - Manhattan",3242
+20240406,2024-04-06,186,"Penn Station/Madison Sq West - Manhattan",3540
+20240406,2024-04-06,230,"Times Sq/Theatre District - Manhattan",3896
+20240406,2024-04-06,234,"Union Sq - Manhattan",3611
+20240406,2024-04-06,236,"Upper East Side North - Manhattan",4451
+20240406,2024-04-06,237,"Upper East Side South - Manhattan",5287
+20240406,2024-04-06,239,"Upper West Side South - Manhattan",4249
+20240407,2024-04-07,48,"Clinton East - Manhattan",3024
+20240407,2024-04-07,68,"East Chelsea - Manhattan",2926
+20240407,2024-04-07,132,"JFK Airport - Queens",5765
+20240407,2024-04-07,138,"LaGuardia Airport - Queens",3881
+20240407,2024-04-07,142,"Lincoln Square East - Manhattan",3134
+20240407,2024-04-07,161,"Midtown Center - Manhattan",3204
+20240407,2024-04-07,162,"Midtown East - Manhattan",2519
+20240407,2024-04-07,163,"Midtown North - Manhattan",2415
+20240407,2024-04-07,170,"Murray Hill - Manhattan",2433
+20240407,2024-04-07,186,"Penn Station/Madison Sq West - Manhattan",3617
+20240407,2024-04-07,230,"Times Sq/Theatre District - Manhattan",3442
+20240407,2024-04-07,234,"Union Sq - Manhattan",2411
+20240407,2024-04-07,236,"Upper East Side North - Manhattan",3188
+20240407,2024-04-07,237,"Upper East Side South - Manhattan",3541
+20240407,2024-04-07,239,"Upper West Side South - Manhattan",3151
+20240408,2024-04-08,48,"Clinton East - Manhattan",2188
+20240408,2024-04-08,68,"East Chelsea - Manhattan",2497
+20240408,2024-04-08,132,"JFK Airport - Queens",5793
+20240408,2024-04-08,138,"LaGuardia Airport - Queens",3927
+20240408,2024-04-08,142,"Lincoln Square East - Manhattan",3087
+20240408,2024-04-08,161,"Midtown Center - Manhattan",5189
+20240408,2024-04-08,162,"Midtown East - Manhattan",3876
+20240408,2024-04-08,163,"Midtown North - Manhattan",3171
+20240408,2024-04-08,170,"Murray Hill - Manhattan",2863
+20240408,2024-04-08,186,"Penn Station/Madison Sq West - Manhattan",3240
+20240408,2024-04-08,230,"Times Sq/Theatre District - Manhattan",3285
+20240408,2024-04-08,234,"Union Sq - Manhattan",2266
+20240408,2024-04-08,236,"Upper East Side North - Manhattan",4702
+20240408,2024-04-08,237,"Upper East Side South - Manhattan",5091
+20240408,2024-04-08,239,"Upper West Side South - Manhattan",2675
+20240409,2024-04-09,48,"Clinton East - Manhattan",2802
+20240409,2024-04-09,68,"East Chelsea - Manhattan",2860
+20240409,2024-04-09,132,"JFK Airport - Queens",5184
+20240409,2024-04-09,138,"LaGuardia Airport - Queens",4200
+20240409,2024-04-09,142,"Lincoln Square East - Manhattan",4096
+20240409,2024-04-09,161,"Midtown Center - Manhattan",6731
+20240409,2024-04-09,162,"Midtown East - Manhattan",4833
+20240409,2024-04-09,163,"Midtown North - Manhattan",3747
+20240409,2024-04-09,170,"Murray Hill - Manhattan",3750
+20240409,2024-04-09,186,"Penn Station/Madison Sq West - Manhattan",3837
+20240409,2024-04-09,230,"Times Sq/Theatre District - Manhattan",3930
+20240409,2024-04-09,234,"Union Sq - Manhattan",3287
+20240409,2024-04-09,236,"Upper East Side North - Manhattan",5622
+20240409,2024-04-09,237,"Upper East Side South - Manhattan",6317
+20240409,2024-04-09,239,"Upper West Side South - Manhattan",3229
+20240410,2024-04-10,48,"Clinton East - Manhattan",2942
+20240410,2024-04-10,68,"East Chelsea - Manhattan",2888
+20240410,2024-04-10,132,"JFK Airport - Queens",4767
+20240410,2024-04-10,138,"LaGuardia Airport - Queens",3978
+20240410,2024-04-10,142,"Lincoln Square East - Manhattan",3992
+20240410,2024-04-10,161,"Midtown Center - Manhattan",6393
+20240410,2024-04-10,162,"Midtown East - Manhattan",4825
+20240410,2024-04-10,163,"Midtown North - Manhattan",3811
+20240410,2024-04-10,170,"Murray Hill - Manhattan",3725
+20240410,2024-04-10,186,"Penn Station/Madison Sq West - Manhattan",3615
+20240410,2024-04-10,230,"Times Sq/Theatre District - Manhattan",4330
+20240410,2024-04-10,234,"Union Sq - Manhattan",3377
+20240410,2024-04-10,236,"Upper East Side North - Manhattan",5533
+20240410,2024-04-10,237,"Upper East Side South - Manhattan",6395
+20240410,2024-04-10,239,"Upper West Side South - Manhattan",3275
+20240411,2024-04-11,48,"Clinton East - Manhattan",3559
+20240411,2024-04-11,68,"East Chelsea - Manhattan",3806
+20240411,2024-04-11,132,"JFK Airport - Queens",4644
+20240411,2024-04-11,138,"LaGuardia Airport - Queens",4082
+20240411,2024-04-11,142,"Lincoln Square East - Manhattan",4727
+20240411,2024-04-11,161,"Midtown Center - Manhattan",7197
+20240411,2024-04-11,162,"Midtown East - Manhattan",5190
+20240411,2024-04-11,163,"Midtown North - Manhattan",4569
+20240411,2024-04-11,170,"Murray Hill - Manhattan",4564
+20240411,2024-04-11,186,"Penn Station/Madison Sq West - Manhattan",4204
+20240411,2024-04-11,230,"Times Sq/Theatre District - Manhattan",4867
+20240411,2024-04-11,234,"Union Sq - Manhattan",4332
+20240411,2024-04-11,236,"Upper East Side North - Manhattan",6243
+20240411,2024-04-11,237,"Upper East Side South - Manhattan",6769
+20240411,2024-04-11,239,"Upper West Side South - Manhattan",3798
+20240412,2024-04-12,48,"Clinton East - Manhattan",3018
+20240412,2024-04-12,68,"East Chelsea - Manhattan",3268
+20240412,2024-04-12,132,"JFK Airport - Queens",4853
+20240412,2024-04-12,138,"LaGuardia Airport - Queens",4022
+20240412,2024-04-12,142,"Lincoln Square East - Manhattan",4100
+20240412,2024-04-12,161,"Midtown Center - Manhattan",5457
+20240412,2024-04-12,162,"Midtown East - Manhattan",3795
+20240412,2024-04-12,163,"Midtown North - Manhattan",3312
+20240412,2024-04-12,170,"Murray Hill - Manhattan",3621
+20240412,2024-04-12,186,"Penn Station/Madison Sq West - Manhattan",3895
+20240412,2024-04-12,230,"Times Sq/Theatre District - Manhattan",4041
+20240412,2024-04-12,234,"Union Sq - Manhattan",3290
+20240412,2024-04-12,236,"Upper East Side North - Manhattan",5642
+20240412,2024-04-12,237,"Upper East Side South - Manhattan",5792
+20240412,2024-04-12,239,"Upper West Side South - Manhattan",3413
+20240413,2024-04-13,48,"Clinton East - Manhattan",3750
+20240413,2024-04-13,68,"East Chelsea - Manhattan",3761
+20240413,2024-04-13,132,"JFK Airport - Queens",4425
+20240413,2024-04-13,138,"LaGuardia Airport - Queens",2274
+20240413,2024-04-13,142,"Lincoln Square East - Manhattan",4563
+20240413,2024-04-13,161,"Midtown Center - Manhattan",4343
+20240413,2024-04-13,162,"Midtown East - Manhattan",3050
+20240413,2024-04-13,163,"Midtown North - Manhattan",3157
+20240413,2024-04-13,170,"Murray Hill - Manhattan",3015
+20240413,2024-04-13,186,"Penn Station/Madison Sq West - Manhattan",3780
+20240413,2024-04-13,230,"Times Sq/Theatre District - Manhattan",4106
+20240413,2024-04-13,234,"Union Sq - Manhattan",3779
+20240413,2024-04-13,236,"Upper East Side North - Manhattan",4844
+20240413,2024-04-13,237,"Upper East Side South - Manhattan",4786
+20240413,2024-04-13,239,"Upper West Side South - Manhattan",3721
+20240414,2024-04-14,48,"Clinton East - Manhattan",3482
+20240414,2024-04-14,68,"East Chelsea - Manhattan",3193
+20240414,2024-04-14,132,"JFK Airport - Queens",5886
+20240414,2024-04-14,138,"LaGuardia Airport - Queens",4285
+20240414,2024-04-14,142,"Lincoln Square East - Manhattan",3538
+20240414,2024-04-14,161,"Midtown Center - Manhattan",3323
+20240414,2024-04-14,162,"Midtown East - Manhattan",2664
+20240414,2024-04-14,163,"Midtown North - Manhattan",2570
+20240414,2024-04-14,170,"Murray Hill - Manhattan",2548
+20240414,2024-04-14,186,"Penn Station/Madison Sq West - Manhattan",3449
+20240414,2024-04-14,230,"Times Sq/Theatre District - Manhattan",3650
+20240414,2024-04-14,234,"Union Sq - Manhattan",2757
+20240414,2024-04-14,236,"Upper East Side North - Manhattan",3592
+20240414,2024-04-14,237,"Upper East Side South - Manhattan",3661
+20240414,2024-04-14,239,"Upper West Side South - Manhattan",3087
+20240415,2024-04-15,48,"Clinton East - Manhattan",2137
+20240415,2024-04-15,68,"East Chelsea - Manhattan",2543
+20240415,2024-04-15,132,"JFK Airport - Queens",6153
+20240415,2024-04-15,138,"LaGuardia Airport - Queens",4603
+20240415,2024-04-15,142,"Lincoln Square East - Manhattan",3009
+20240415,2024-04-15,161,"Midtown Center - Manhattan",5128
+20240415,2024-04-15,162,"Midtown East - Manhattan",3812
+20240415,2024-04-15,163,"Midtown North - Manhattan",3090
+20240415,2024-04-15,170,"Murray Hill - Manhattan",2901
+20240415,2024-04-15,186,"Penn Station/Madison Sq West - Manhattan",3659
+20240415,2024-04-15,230,"Times Sq/Theatre District - Manhattan",3458
+20240415,2024-04-15,234,"Union Sq - Manhattan",2336
+20240415,2024-04-15,236,"Upper East Side North - Manhattan",4914
+20240415,2024-04-15,237,"Upper East Side South - Manhattan",5314
+20240415,2024-04-15,239,"Upper West Side South - Manhattan",2805
+20240416,2024-04-16,48,"Clinton East - Manhattan",2680
+20240416,2024-04-16,68,"East Chelsea - Manhattan",2842
+20240416,2024-04-16,132,"JFK Airport - Queens",4879
+20240416,2024-04-16,138,"LaGuardia Airport - Queens",3733
+20240416,2024-04-16,142,"Lincoln Square East - Manhattan",3556
+20240416,2024-04-16,161,"Midtown Center - Manhattan",6421
+20240416,2024-04-16,162,"Midtown East - Manhattan",4499
+20240416,2024-04-16,163,"Midtown North - Manhattan",3523
+20240416,2024-04-16,170,"Murray Hill - Manhattan",3559
+20240416,2024-04-16,186,"Penn Station/Madison Sq West - Manhattan",3664
+20240416,2024-04-16,230,"Times Sq/Theatre District - Manhattan",4172
+20240416,2024-04-16,234,"Union Sq - Manhattan",3008
+20240416,2024-04-16,236,"Upper East Side North - Manhattan",5202
+20240416,2024-04-16,237,"Upper East Side South - Manhattan",6035
+20240416,2024-04-16,239,"Upper West Side South - Manhattan",3022
+20240417,2024-04-17,48,"Clinton East - Manhattan",3192
+20240417,2024-04-17,68,"East Chelsea - Manhattan",3253
+20240417,2024-04-17,132,"JFK Airport - Queens",4657
+20240417,2024-04-17,138,"LaGuardia Airport - Queens",3859
+20240417,2024-04-17,142,"Lincoln Square East - Manhattan",4304
+20240417,2024-04-17,161,"Midtown Center - Manhattan",7453
+20240417,2024-04-17,162,"Midtown East - Manhattan",5347
+20240417,2024-04-17,163,"Midtown North - Manhattan",4106
+20240417,2024-04-17,170,"Murray Hill - Manhattan",4069
+20240417,2024-04-17,186,"Penn Station/Madison Sq West - Manhattan",3783
+20240417,2024-04-17,230,"Times Sq/Theatre District - Manhattan",5063
+20240417,2024-04-17,234,"Union Sq - Manhattan",3681
+20240417,2024-04-17,236,"Upper East Side North - Manhattan",6062
+20240417,2024-04-17,237,"Upper East Side South - Manhattan",6574
+20240417,2024-04-17,239,"Upper West Side South - Manhattan",3613
+20240418,2024-04-18,48,"Clinton East - Manhattan",3311
+20240418,2024-04-18,68,"East Chelsea - Manhattan",3679
+20240418,2024-04-18,132,"JFK Airport - Queens",5088
+20240418,2024-04-18,138,"LaGuardia Airport - Queens",4216
+20240418,2024-04-18,142,"Lincoln Square East - Manhattan",4648
+20240418,2024-04-18,161,"Midtown Center - Manhattan",7491
+20240418,2024-04-18,162,"Midtown East - Manhattan",5174
+20240418,2024-04-18,163,"Midtown North - Manhattan",4245
+20240418,2024-04-18,170,"Murray Hill - Manhattan",4301
+20240418,2024-04-18,186,"Penn Station/Madison Sq West - Manhattan",4373
+20240418,2024-04-18,230,"Times Sq/Theatre District - Manhattan",5047
+20240418,2024-04-18,234,"Union Sq - Manhattan",3894
+20240418,2024-04-18,236,"Upper East Side North - Manhattan",6353
+20240418,2024-04-18,237,"Upper East Side South - Manhattan",6701
+20240418,2024-04-18,239,"Upper West Side South - Manhattan",3772
+20240419,2024-04-19,48,"Clinton East - Manhattan",2986
+20240419,2024-04-19,68,"East Chelsea - Manhattan",3170
+20240419,2024-04-19,132,"JFK Airport - Queens",4418
+20240419,2024-04-19,138,"LaGuardia Airport - Queens",3745
+20240419,2024-04-19,142,"Lincoln Square East - Manhattan",4168
+20240419,2024-04-19,161,"Midtown Center - Manhattan",5443
+20240419,2024-04-19,162,"Midtown East - Manhattan",3986
+20240419,2024-04-19,163,"Midtown North - Manhattan",3205
+20240419,2024-04-19,170,"Murray Hill - Manhattan",3303
+20240419,2024-04-19,186,"Penn Station/Madison Sq West - Manhattan",3579
+20240419,2024-04-19,230,"Times Sq/Theatre District - Manhattan",3873
+20240419,2024-04-19,234,"Union Sq - Manhattan",3077
+20240419,2024-04-19,236,"Upper East Side North - Manhattan",5523
+20240419,2024-04-19,237,"Upper East Side South - Manhattan",5830
+20240419,2024-04-19,239,"Upper West Side South - Manhattan",3708
+20240420,2024-04-20,48,"Clinton East - Manhattan",3644
+20240420,2024-04-20,68,"East Chelsea - Manhattan",3421
+20240420,2024-04-20,132,"JFK Airport - Queens",4610
+20240420,2024-04-20,138,"LaGuardia Airport - Queens",2015
+20240420,2024-04-20,142,"Lincoln Square East - Manhattan",4438
+20240420,2024-04-20,161,"Midtown Center - Manhattan",4446
+20240420,2024-04-20,162,"Midtown East - Manhattan",3223
+20240420,2024-04-20,163,"Midtown North - Manhattan",3137
+20240420,2024-04-20,170,"Murray Hill - Manhattan",3233
+20240420,2024-04-20,186,"Penn Station/Madison Sq West - Manhattan",3243
+20240420,2024-04-20,230,"Times Sq/Theatre District - Manhattan",3619
+20240420,2024-04-20,234,"Union Sq - Manhattan",3529
+20240420,2024-04-20,236,"Upper East Side North - Manhattan",4559
+20240420,2024-04-20,237,"Upper East Side South - Manhattan",5078
+20240420,2024-04-20,239,"Upper West Side South - Manhattan",4178
+20240421,2024-04-21,48,"Clinton East - Manhattan",3224
+20240421,2024-04-21,68,"East Chelsea - Manhattan",2972
+20240421,2024-04-21,132,"JFK Airport - Queens",5641
+20240421,2024-04-21,138,"LaGuardia Airport - Queens",3765
+20240421,2024-04-21,142,"Lincoln Square East - Manhattan",3036
+20240421,2024-04-21,161,"Midtown Center - Manhattan",3128
+20240421,2024-04-21,162,"Midtown East - Manhattan",2675
+20240421,2024-04-21,163,"Midtown North - Manhattan",2392
+20240421,2024-04-21,170,"Murray Hill - Manhattan",2412
+20240421,2024-04-21,186,"Penn Station/Madison Sq West - Manhattan",3460
+20240421,2024-04-21,230,"Times Sq/Theatre District - Manhattan",3550
+20240421,2024-04-21,234,"Union Sq - Manhattan",2400
+20240421,2024-04-21,236,"Upper East Side North - Manhattan",3616
+20240421,2024-04-21,237,"Upper East Side South - Manhattan",3435
+20240421,2024-04-21,239,"Upper West Side South - Manhattan",3397
+20240422,2024-04-22,48,"Clinton East - Manhattan",1965
+20240422,2024-04-22,68,"East Chelsea - Manhattan",2239
+20240422,2024-04-22,132,"JFK Airport - Queens",5768
+20240422,2024-04-22,138,"LaGuardia Airport - Queens",3492
+20240422,2024-04-22,142,"Lincoln Square East - Manhattan",2687
+20240422,2024-04-22,161,"Midtown Center - Manhattan",4568
+20240422,2024-04-22,162,"Midtown East - Manhattan",3443
+20240422,2024-04-22,163,"Midtown North - Manhattan",2632
+20240422,2024-04-22,170,"Murray Hill - Manhattan",2597
+20240422,2024-04-22,186,"Penn Station/Madison Sq West - Manhattan",3397
+20240422,2024-04-22,230,"Times Sq/Theatre District - Manhattan",2693
+20240422,2024-04-22,234,"Union Sq - Manhattan",2038
+20240422,2024-04-22,236,"Upper East Side North - Manhattan",4790
+20240422,2024-04-22,237,"Upper East Side South - Manhattan",4722
+20240422,2024-04-22,239,"Upper West Side South - Manhattan",2838
+20240423,2024-04-23,48,"Clinton East - Manhattan",2411
+20240423,2024-04-23,68,"East Chelsea - Manhattan",2596
+20240423,2024-04-23,132,"JFK Airport - Queens",4860
+20240423,2024-04-23,138,"LaGuardia Airport - Queens",3674
+20240423,2024-04-23,142,"Lincoln Square East - Manhattan",3426
+20240423,2024-04-23,161,"Midtown Center - Manhattan",5666
+20240423,2024-04-23,162,"Midtown East - Manhattan",4061
+20240423,2024-04-23,163,"Midtown North - Manhattan",2999
+20240423,2024-04-23,170,"Murray Hill - Manhattan",3107
+20240423,2024-04-23,186,"Penn Station/Madison Sq West - Manhattan",3678
+20240423,2024-04-23,230,"Times Sq/Theatre District - Manhattan",3587
+20240423,2024-04-23,234,"Union Sq - Manhattan",2666
+20240423,2024-04-23,236,"Upper East Side North - Manhattan",4854
+20240423,2024-04-23,237,"Upper East Side South - Manhattan",5289
+20240423,2024-04-23,239,"Upper West Side South - Manhattan",2900
+20240424,2024-04-24,48,"Clinton East - Manhattan",2774
+20240424,2024-04-24,68,"East Chelsea - Manhattan",2815
+20240424,2024-04-24,132,"JFK Airport - Queens",5003
+20240424,2024-04-24,138,"LaGuardia Airport - Queens",4017
+20240424,2024-04-24,142,"Lincoln Square East - Manhattan",4035
+20240424,2024-04-24,161,"Midtown Center - Manhattan",6001
+20240424,2024-04-24,162,"Midtown East - Manhattan",4321
+20240424,2024-04-24,163,"Midtown North - Manhattan",3439
+20240424,2024-04-24,170,"Murray Hill - Manhattan",3403
+20240424,2024-04-24,186,"Penn Station/Madison Sq West - Manhattan",3630
+20240424,2024-04-24,230,"Times Sq/Theatre District - Manhattan",4116
+20240424,2024-04-24,234,"Union Sq - Manhattan",3034
+20240424,2024-04-24,236,"Upper East Side North - Manhattan",4938
+20240424,2024-04-24,237,"Upper East Side South - Manhattan",5707
+20240424,2024-04-24,239,"Upper West Side South - Manhattan",2856
+20240425,2024-04-25,48,"Clinton East - Manhattan",3029
+20240425,2024-04-25,68,"East Chelsea - Manhattan",3334
+20240425,2024-04-25,132,"JFK Airport - Queens",5305
+20240425,2024-04-25,138,"LaGuardia Airport - Queens",4341
+20240425,2024-04-25,142,"Lincoln Square East - Manhattan",4349
+20240425,2024-04-25,161,"Midtown Center - Manhattan",6290
+20240425,2024-04-25,162,"Midtown East - Manhattan",4597
+20240425,2024-04-25,163,"Midtown North - Manhattan",3778
+20240425,2024-04-25,170,"Murray Hill - Manhattan",3875
+20240425,2024-04-25,186,"Penn Station/Madison Sq West - Manhattan",4102
+20240425,2024-04-25,230,"Times Sq/Theatre District - Manhattan",3997
+20240425,2024-04-25,234,"Union Sq - Manhattan",3543
+20240425,2024-04-25,236,"Upper East Side North - Manhattan",5502
+20240425,2024-04-25,237,"Upper East Side South - Manhattan",6429
+20240425,2024-04-25,239,"Upper West Side South - Manhattan",3216
+20240426,2024-04-26,48,"Clinton East - Manhattan",2962
+20240426,2024-04-26,68,"East Chelsea - Manhattan",3160
+20240426,2024-04-26,132,"JFK Airport - Queens",5265
+20240426,2024-04-26,138,"LaGuardia Airport - Queens",3760
+20240426,2024-04-26,142,"Lincoln Square East - Manhattan",3945
+20240426,2024-04-26,161,"Midtown Center - Manhattan",4770
+20240426,2024-04-26,162,"Midtown East - Manhattan",3565
+20240426,2024-04-26,163,"Midtown North - Manhattan",3091
+20240426,2024-04-26,170,"Murray Hill - Manhattan",2977
+20240426,2024-04-26,186,"Penn Station/Madison Sq West - Manhattan",3616
+20240426,2024-04-26,230,"Times Sq/Theatre District - Manhattan",3546
+20240426,2024-04-26,234,"Union Sq - Manhattan",2981
+20240426,2024-04-26,236,"Upper East Side North - Manhattan",5076
+20240426,2024-04-26,237,"Upper East Side South - Manhattan",5558
+20240426,2024-04-26,239,"Upper West Side South - Manhattan",3335
+20240427,2024-04-27,48,"Clinton East - Manhattan",3347
+20240427,2024-04-27,68,"East Chelsea - Manhattan",3207
+20240427,2024-04-27,132,"JFK Airport - Queens",5278
+20240427,2024-04-27,138,"LaGuardia Airport - Queens",2267
+20240427,2024-04-27,142,"Lincoln Square East - Manhattan",4230
+20240427,2024-04-27,161,"Midtown Center - Manhattan",4212
+20240427,2024-04-27,162,"Midtown East - Manhattan",2640
+20240427,2024-04-27,163,"Midtown North - Manhattan",2792
+20240427,2024-04-27,170,"Murray Hill - Manhattan",2611
+20240427,2024-04-27,186,"Penn Station/Madison Sq West - Manhattan",3215
+20240427,2024-04-27,230,"Times Sq/Theatre District - Manhattan",3715
+20240427,2024-04-27,234,"Union Sq - Manhattan",3089
+20240427,2024-04-27,236,"Upper East Side North - Manhattan",3905
+20240427,2024-04-27,237,"Upper East Side South - Manhattan",4604
+20240427,2024-04-27,239,"Upper West Side South - Manhattan",3579
+20240428,2024-04-28,48,"Clinton East - Manhattan",2890
+20240428,2024-04-28,68,"East Chelsea - Manhattan",2753
+20240428,2024-04-28,132,"JFK Airport - Queens",6275
+20240428,2024-04-28,138,"LaGuardia Airport - Queens",4009
+20240428,2024-04-28,142,"Lincoln Square East - Manhattan",2904
+20240428,2024-04-28,161,"Midtown Center - Manhattan",3168
+20240428,2024-04-28,162,"Midtown East - Manhattan",2360
+20240428,2024-04-28,163,"Midtown North - Manhattan",2325
+20240428,2024-04-28,170,"Murray Hill - Manhattan",2153
+20240428,2024-04-28,186,"Penn Station/Madison Sq West - Manhattan",3163
+20240428,2024-04-28,230,"Times Sq/Theatre District - Manhattan",2867
+20240428,2024-04-28,234,"Union Sq - Manhattan",2196
+20240428,2024-04-28,236,"Upper East Side North - Manhattan",3163
+20240428,2024-04-28,237,"Upper East Side South - Manhattan",3463
+20240428,2024-04-28,239,"Upper West Side South - Manhattan",3075
+20240429,2024-04-29,48,"Clinton East - Manhattan",2029
+20240429,2024-04-29,68,"East Chelsea - Manhattan",2474
+20240429,2024-04-29,132,"JFK Airport - Queens",6415
+20240429,2024-04-29,138,"LaGuardia Airport - Queens",4388
+20240429,2024-04-29,142,"Lincoln Square East - Manhattan",3224
+20240429,2024-04-29,161,"Midtown Center - Manhattan",5217
+20240429,2024-04-29,162,"Midtown East - Manhattan",3640
+20240429,2024-04-29,163,"Midtown North - Manhattan",3040
+20240429,2024-04-29,170,"Murray Hill - Manhattan",2879
+20240429,2024-04-29,186,"Penn Station/Madison Sq West - Manhattan",3165
+20240429,2024-04-29,230,"Times Sq/Theatre District - Manhattan",2944
+20240429,2024-04-29,234,"Union Sq - Manhattan",2282
+20240429,2024-04-29,236,"Upper East Side North - Manhattan",4739
+20240429,2024-04-29,237,"Upper East Side South - Manhattan",5200
+20240429,2024-04-29,239,"Upper West Side South - Manhattan",2525
+20240430,2024-04-30,48,"Clinton East - Manhattan",2620
+20240430,2024-04-30,68,"East Chelsea - Manhattan",2948
+20240430,2024-04-30,132,"JFK Airport - Queens",4684
+20240430,2024-04-30,138,"LaGuardia Airport - Queens",4152
+20240430,2024-04-30,142,"Lincoln Square East - Manhattan",3993
+20240430,2024-04-30,161,"Midtown Center - Manhattan",6357
+20240430,2024-04-30,162,"Midtown East - Manhattan",4499
+20240430,2024-04-30,163,"Midtown North - Manhattan",3732
+20240430,2024-04-30,170,"Murray Hill - Manhattan",3536
+20240430,2024-04-30,186,"Penn Station/Madison Sq West - Manhattan",3747
+20240430,2024-04-30,230,"Times Sq/Theatre District - Manhattan",3883
+20240430,2024-04-30,234,"Union Sq - Manhattan",3016
+20240430,2024-04-30,236,"Upper East Side North - Manhattan",5458
+20240430,2024-04-30,237,"Upper East Side South - Manhattan",6279
+20240430,2024-04-30,239,"Upper West Side South - Manhattan",2887
+20240501,2024-05-01,48,"Clinton East - Manhattan",2861
+20240501,2024-05-01,68,"East Chelsea - Manhattan",3326
+20240501,2024-05-01,132,"JFK Airport - Queens",4858
+20240501,2024-05-01,138,"LaGuardia Airport - Queens",4305
+20240501,2024-05-01,142,"Lincoln Square East - Manhattan",4292
+20240501,2024-05-01,161,"Midtown Center - Manhattan",7029
+20240501,2024-05-01,162,"Midtown East - Manhattan",4854
+20240501,2024-05-01,163,"Midtown North - Manhattan",3881
+20240501,2024-05-01,170,"Murray Hill - Manhattan",3792
+20240501,2024-05-01,186,"Penn Station/Madison Sq West - Manhattan",3789
+20240501,2024-05-01,230,"Times Sq/Theatre District - Manhattan",4430
+20240501,2024-05-01,234,"Union Sq - Manhattan",3455
+20240501,2024-05-01,236,"Upper East Side North - Manhattan",5771
+20240501,2024-05-01,237,"Upper East Side South - Manhattan",6923
+20240501,2024-05-01,239,"Upper West Side South - Manhattan",3229
+20240502,2024-05-02,48,"Clinton East - Manhattan",3039
+20240502,2024-05-02,68,"East Chelsea - Manhattan",3773
+20240502,2024-05-02,132,"JFK Airport - Queens",5727
+20240502,2024-05-02,138,"LaGuardia Airport - Queens",4315
+20240502,2024-05-02,142,"Lincoln Square East - Manhattan",4593
+20240502,2024-05-02,161,"Midtown Center - Manhattan",7156
+20240502,2024-05-02,162,"Midtown East - Manhattan",4863
+20240502,2024-05-02,163,"Midtown North - Manhattan",4296
+20240502,2024-05-02,170,"Murray Hill - Manhattan",4064
+20240502,2024-05-02,186,"Penn Station/Madison Sq West - Manhattan",4002
+20240502,2024-05-02,230,"Times Sq/Theatre District - Manhattan",4458
+20240502,2024-05-02,234,"Union Sq - Manhattan",3782
+20240502,2024-05-02,236,"Upper East Side North - Manhattan",6360
+20240502,2024-05-02,237,"Upper East Side South - Manhattan",7185
+20240502,2024-05-02,239,"Upper West Side South - Manhattan",3420
+20240503,2024-05-03,48,"Clinton East - Manhattan",2982
+20240503,2024-05-03,68,"East Chelsea - Manhattan",3419
+20240503,2024-05-03,132,"JFK Airport - Queens",5604
+20240503,2024-05-03,138,"LaGuardia Airport - Queens",4076
+20240503,2024-05-03,142,"Lincoln Square East - Manhattan",4451
+20240503,2024-05-03,161,"Midtown Center - Manhattan",5522
+20240503,2024-05-03,162,"Midtown East - Manhattan",3909
+20240503,2024-05-03,163,"Midtown North - Manhattan",3595
+20240503,2024-05-03,170,"Murray Hill - Manhattan",3589
+20240503,2024-05-03,186,"Penn Station/Madison Sq West - Manhattan",3729
+20240503,2024-05-03,230,"Times Sq/Theatre District - Manhattan",4022
+20240503,2024-05-03,234,"Union Sq - Manhattan",3412
+20240503,2024-05-03,236,"Upper East Side North - Manhattan",5930
+20240503,2024-05-03,237,"Upper East Side South - Manhattan",6069
+20240503,2024-05-03,239,"Upper West Side South - Manhattan",3656
+20240504,2024-05-04,48,"Clinton East - Manhattan",3541
+20240504,2024-05-04,68,"East Chelsea - Manhattan",3603
+20240504,2024-05-04,132,"JFK Airport - Queens",4794
+20240504,2024-05-04,138,"LaGuardia Airport - Queens",2506
+20240504,2024-05-04,142,"Lincoln Square East - Manhattan",4542
+20240504,2024-05-04,161,"Midtown Center - Manhattan",4554
+20240504,2024-05-04,162,"Midtown East - Manhattan",3508
+20240504,2024-05-04,163,"Midtown North - Manhattan",3272
+20240504,2024-05-04,170,"Murray Hill - Manhattan",3551
+20240504,2024-05-04,186,"Penn Station/Madison Sq West - Manhattan",3288
+20240504,2024-05-04,230,"Times Sq/Theatre District - Manhattan",3921
+20240504,2024-05-04,234,"Union Sq - Manhattan",3785
+20240504,2024-05-04,236,"Upper East Side North - Manhattan",5288
+20240504,2024-05-04,237,"Upper East Side South - Manhattan",5696
+20240504,2024-05-04,239,"Upper West Side South - Manhattan",3746
+20240505,2024-05-05,48,"Clinton East - Manhattan",3571
+20240505,2024-05-05,68,"East Chelsea - Manhattan",3550
+20240505,2024-05-05,132,"JFK Airport - Queens",5932
+20240505,2024-05-05,138,"LaGuardia Airport - Queens",4533
+20240505,2024-05-05,142,"Lincoln Square East - Manhattan",3761
+20240505,2024-05-05,161,"Midtown Center - Manhattan",3878
+20240505,2024-05-05,162,"Midtown East - Manhattan",3040
+20240505,2024-05-05,163,"Midtown North - Manhattan",2821
+20240505,2024-05-05,170,"Murray Hill - Manhattan",2739
+20240505,2024-05-05,186,"Penn Station/Madison Sq West - Manhattan",3475
+20240505,2024-05-05,230,"Times Sq/Theatre District - Manhattan",3871
+20240505,2024-05-05,234,"Union Sq - Manhattan",2862
+20240505,2024-05-05,236,"Upper East Side North - Manhattan",4397
+20240505,2024-05-05,237,"Upper East Side South - Manhattan",4095
+20240505,2024-05-05,239,"Upper West Side South - Manhattan",3629
+20240506,2024-05-06,48,"Clinton East - Manhattan",2062
+20240506,2024-05-06,68,"East Chelsea - Manhattan",2498
+20240506,2024-05-06,132,"JFK Airport - Queens",6597
+20240506,2024-05-06,138,"LaGuardia Airport - Queens",4690
+20240506,2024-05-06,142,"Lincoln Square East - Manhattan",2945
+20240506,2024-05-06,161,"Midtown Center - Manhattan",5224
+20240506,2024-05-06,162,"Midtown East - Manhattan",3757
+20240506,2024-05-06,163,"Midtown North - Manhattan",3180
+20240506,2024-05-06,170,"Murray Hill - Manhattan",3035
+20240506,2024-05-06,186,"Penn Station/Madison Sq West - Manhattan",3368
+20240506,2024-05-06,230,"Times Sq/Theatre District - Manhattan",3275
+20240506,2024-05-06,234,"Union Sq - Manhattan",2450
+20240506,2024-05-06,236,"Upper East Side North - Manhattan",5597
+20240506,2024-05-06,237,"Upper East Side South - Manhattan",5700
+20240506,2024-05-06,239,"Upper West Side South - Manhattan",2957
+20240507,2024-05-07,48,"Clinton East - Manhattan",2818
+20240507,2024-05-07,68,"East Chelsea - Manhattan",3185
+20240507,2024-05-07,132,"JFK Airport - Queens",5050
+20240507,2024-05-07,138,"LaGuardia Airport - Queens",4059
+20240507,2024-05-07,142,"Lincoln Square East - Manhattan",4384
+20240507,2024-05-07,161,"Midtown Center - Manhattan",6835
+20240507,2024-05-07,162,"Midtown East - Manhattan",4595
+20240507,2024-05-07,163,"Midtown North - Manhattan",3778
+20240507,2024-05-07,170,"Murray Hill - Manhattan",3741
+20240507,2024-05-07,186,"Penn Station/Madison Sq West - Manhattan",3777
+20240507,2024-05-07,230,"Times Sq/Theatre District - Manhattan",4100
+20240507,2024-05-07,234,"Union Sq - Manhattan",3193
+20240507,2024-05-07,236,"Upper East Side North - Manhattan",6209
+20240507,2024-05-07,237,"Upper East Side South - Manhattan",6896
+20240507,2024-05-07,239,"Upper West Side South - Manhattan",3217
+20240508,2024-05-08,48,"Clinton East - Manhattan",3117
+20240508,2024-05-08,68,"East Chelsea - Manhattan",3237
+20240508,2024-05-08,132,"JFK Airport - Queens",5040
+20240508,2024-05-08,138,"LaGuardia Airport - Queens",4317
+20240508,2024-05-08,142,"Lincoln Square East - Manhattan",4280
+20240508,2024-05-08,161,"Midtown Center - Manhattan",7304
+20240508,2024-05-08,162,"Midtown East - Manhattan",4966
+20240508,2024-05-08,163,"Midtown North - Manhattan",4091
+20240508,2024-05-08,170,"Murray Hill - Manhattan",4173
+20240508,2024-05-08,186,"Penn Station/Madison Sq West - Manhattan",3933
+20240508,2024-05-08,230,"Times Sq/Theatre District - Manhattan",4691
+20240508,2024-05-08,234,"Union Sq - Manhattan",3637
+20240508,2024-05-08,236,"Upper East Side North - Manhattan",6112
+20240508,2024-05-08,237,"Upper East Side South - Manhattan",7172
+20240508,2024-05-08,239,"Upper West Side South - Manhattan",3453
+20240509,2024-05-09,48,"Clinton East - Manhattan",3213
+20240509,2024-05-09,68,"East Chelsea - Manhattan",3470
+20240509,2024-05-09,132,"JFK Airport - Queens",5470
+20240509,2024-05-09,138,"LaGuardia Airport - Queens",4560
+20240509,2024-05-09,142,"Lincoln Square East - Manhattan",4584
+20240509,2024-05-09,161,"Midtown Center - Manhattan",7631
+20240509,2024-05-09,162,"Midtown East - Manhattan",5134
+20240509,2024-05-09,163,"Midtown North - Manhattan",4288
+20240509,2024-05-09,170,"Murray Hill - Manhattan",4224
+20240509,2024-05-09,186,"Penn Station/Madison Sq West - Manhattan",4213
+20240509,2024-05-09,230,"Times Sq/Theatre District - Manhattan",4621
+20240509,2024-05-09,234,"Union Sq - Manhattan",3971
+20240509,2024-05-09,236,"Upper East Side North - Manhattan",6597
+20240509,2024-05-09,237,"Upper East Side South - Manhattan",7940
+20240509,2024-05-09,239,"Upper West Side South - Manhattan",3664
+20240510,2024-05-10,48,"Clinton East - Manhattan",3262
+20240510,2024-05-10,68,"East Chelsea - Manhattan",3531
+20240510,2024-05-10,132,"JFK Airport - Queens",5334
+20240510,2024-05-10,138,"LaGuardia Airport - Queens",4380
+20240510,2024-05-10,142,"Lincoln Square East - Manhattan",4834
+20240510,2024-05-10,161,"Midtown Center - Manhattan",5838
+20240510,2024-05-10,162,"Midtown East - Manhattan",4218
+20240510,2024-05-10,163,"Midtown North - Manhattan",3942
+20240510,2024-05-10,170,"Murray Hill - Manhattan",3732
+20240510,2024-05-10,186,"Penn Station/Madison Sq West - Manhattan",3823
+20240510,2024-05-10,230,"Times Sq/Theatre District - Manhattan",4250
+20240510,2024-05-10,234,"Union Sq - Manhattan",3623
+20240510,2024-05-10,236,"Upper East Side North - Manhattan",6762
+20240510,2024-05-10,237,"Upper East Side South - Manhattan",7019
+20240510,2024-05-10,239,"Upper West Side South - Manhattan",4242
+20240511,2024-05-11,48,"Clinton East - Manhattan",3528
+20240511,2024-05-11,68,"East Chelsea - Manhattan",3599
+20240511,2024-05-11,132,"JFK Airport - Queens",4823
+20240511,2024-05-11,138,"LaGuardia Airport - Queens",2402
+20240511,2024-05-11,142,"Lincoln Square East - Manhattan",4566
+20240511,2024-05-11,161,"Midtown Center - Manhattan",4502
+20240511,2024-05-11,162,"Midtown East - Manhattan",2910
+20240511,2024-05-11,163,"Midtown North - Manhattan",3325
+20240511,2024-05-11,170,"Murray Hill - Manhattan",2998
+20240511,2024-05-11,186,"Penn Station/Madison Sq West - Manhattan",2981
+20240511,2024-05-11,230,"Times Sq/Theatre District - Manhattan",3960
+20240511,2024-05-11,234,"Union Sq - Manhattan",3512
+20240511,2024-05-11,236,"Upper East Side North - Manhattan",4754
+20240511,2024-05-11,237,"Upper East Side South - Manhattan",5534
+20240511,2024-05-11,239,"Upper West Side South - Manhattan",3798
+20240512,2024-05-12,48,"Clinton East - Manhattan",3179
+20240512,2024-05-12,68,"East Chelsea - Manhattan",3003
+20240512,2024-05-12,132,"JFK Airport - Queens",6126
+20240512,2024-05-12,138,"LaGuardia Airport - Queens",4436
+20240512,2024-05-12,142,"Lincoln Square East - Manhattan",3419
+20240512,2024-05-12,161,"Midtown Center - Manhattan",4068
+20240512,2024-05-12,162,"Midtown East - Manhattan",3201
+20240512,2024-05-12,163,"Midtown North - Manhattan",2748
+20240512,2024-05-12,170,"Murray Hill - Manhattan",2578
+20240512,2024-05-12,186,"Penn Station/Madison Sq West - Manhattan",3955
+20240512,2024-05-12,230,"Times Sq/Theatre District - Manhattan",3735
+20240512,2024-05-12,234,"Union Sq - Manhattan",2509
+20240512,2024-05-12,236,"Upper East Side North - Manhattan",3779
+20240512,2024-05-12,237,"Upper East Side South - Manhattan",4531
+20240512,2024-05-12,239,"Upper West Side South - Manhattan",3293
+20240513,2024-05-13,48,"Clinton East - Manhattan",2310
+20240513,2024-05-13,68,"East Chelsea - Manhattan",2902
+20240513,2024-05-13,132,"JFK Airport - Queens",6445
+20240513,2024-05-13,138,"LaGuardia Airport - Queens",5348
+20240513,2024-05-13,142,"Lincoln Square East - Manhattan",3537
+20240513,2024-05-13,161,"Midtown Center - Manhattan",6053
+20240513,2024-05-13,162,"Midtown East - Manhattan",4278
+20240513,2024-05-13,163,"Midtown North - Manhattan",3549
+20240513,2024-05-13,170,"Murray Hill - Manhattan",3247
+20240513,2024-05-13,186,"Penn Station/Madison Sq West - Manhattan",3892
+20240513,2024-05-13,230,"Times Sq/Theatre District - Manhattan",3500
+20240513,2024-05-13,234,"Union Sq - Manhattan",2662
+20240513,2024-05-13,236,"Upper East Side North - Manhattan",5587
+20240513,2024-05-13,237,"Upper East Side South - Manhattan",6316
+20240513,2024-05-13,239,"Upper West Side South - Manhattan",3067
+20240514,2024-05-14,48,"Clinton East - Manhattan",2962
+20240514,2024-05-14,68,"East Chelsea - Manhattan",3335
+20240514,2024-05-14,132,"JFK Airport - Queens",5185
+20240514,2024-05-14,138,"LaGuardia Airport - Queens",4857
+20240514,2024-05-14,142,"Lincoln Square East - Manhattan",4609
+20240514,2024-05-14,161,"Midtown Center - Manhattan",6935
+20240514,2024-05-14,162,"Midtown East - Manhattan",5098
+20240514,2024-05-14,163,"Midtown North - Manhattan",4203
+20240514,2024-05-14,170,"Murray Hill - Manhattan",4011
+20240514,2024-05-14,186,"Penn Station/Madison Sq West - Manhattan",3927
+20240514,2024-05-14,230,"Times Sq/Theatre District - Manhattan",4572
+20240514,2024-05-14,234,"Union Sq - Manhattan",3665
+20240514,2024-05-14,236,"Upper East Side North - Manhattan",6721
+20240514,2024-05-14,237,"Upper East Side South - Manhattan",7486
+20240514,2024-05-14,239,"Upper West Side South - Manhattan",3607
+20240515,2024-05-15,48,"Clinton East - Manhattan",3252
+20240515,2024-05-15,68,"East Chelsea - Manhattan",3388
+20240515,2024-05-15,132,"JFK Airport - Queens",5273
+20240515,2024-05-15,138,"LaGuardia Airport - Queens",4427
+20240515,2024-05-15,142,"Lincoln Square East - Manhattan",5050
+20240515,2024-05-15,161,"Midtown Center - Manhattan",7491
+20240515,2024-05-15,162,"Midtown East - Manhattan",5415
+20240515,2024-05-15,163,"Midtown North - Manhattan",4691
+20240515,2024-05-15,170,"Murray Hill - Manhattan",4338
+20240515,2024-05-15,186,"Penn Station/Madison Sq West - Manhattan",4059
+20240515,2024-05-15,230,"Times Sq/Theatre District - Manhattan",4951
+20240515,2024-05-15,234,"Union Sq - Manhattan",4078
+20240515,2024-05-15,236,"Upper East Side North - Manhattan",6494
+20240515,2024-05-15,237,"Upper East Side South - Manhattan",7694
+20240515,2024-05-15,239,"Upper West Side South - Manhattan",3575
+20240516,2024-05-16,48,"Clinton East - Manhattan",3334
+20240516,2024-05-16,68,"East Chelsea - Manhattan",3820
+20240516,2024-05-16,132,"JFK Airport - Queens",5725
+20240516,2024-05-16,138,"LaGuardia Airport - Queens",5141
+20240516,2024-05-16,142,"Lincoln Square East - Manhattan",4564
+20240516,2024-05-16,161,"Midtown Center - Manhattan",7652
+20240516,2024-05-16,162,"Midtown East - Manhattan",5256
+20240516,2024-05-16,163,"Midtown North - Manhattan",4476
+20240516,2024-05-16,170,"Murray Hill - Manhattan",4463
+20240516,2024-05-16,186,"Penn Station/Madison Sq West - Manhattan",4217
+20240516,2024-05-16,230,"Times Sq/Theatre District - Manhattan",4930
+20240516,2024-05-16,234,"Union Sq - Manhattan",4034
+20240516,2024-05-16,236,"Upper East Side North - Manhattan",7045
+20240516,2024-05-16,237,"Upper East Side South - Manhattan",7427
+20240516,2024-05-16,239,"Upper West Side South - Manhattan",3907
+20240517,2024-05-17,48,"Clinton East - Manhattan",3080
+20240517,2024-05-17,68,"East Chelsea - Manhattan",3378
+20240517,2024-05-17,132,"JFK Airport - Queens",5493
+20240517,2024-05-17,138,"LaGuardia Airport - Queens",4408
+20240517,2024-05-17,142,"Lincoln Square East - Manhattan",4336
+20240517,2024-05-17,161,"Midtown Center - Manhattan",6007
+20240517,2024-05-17,162,"Midtown East - Manhattan",4114
+20240517,2024-05-17,163,"Midtown North - Manhattan",3586
+20240517,2024-05-17,170,"Murray Hill - Manhattan",3806
+20240517,2024-05-17,186,"Penn Station/Madison Sq West - Manhattan",3852
+20240517,2024-05-17,230,"Times Sq/Theatre District - Manhattan",4108
+20240517,2024-05-17,234,"Union Sq - Manhattan",3475
+20240517,2024-05-17,236,"Upper East Side North - Manhattan",6283
+20240517,2024-05-17,237,"Upper East Side South - Manhattan",6591
+20240517,2024-05-17,239,"Upper West Side South - Manhattan",3838
+20240518,2024-05-18,48,"Clinton East - Manhattan",3521
+20240518,2024-05-18,68,"East Chelsea - Manhattan",3617
+20240518,2024-05-18,132,"JFK Airport - Queens",4883
+20240518,2024-05-18,138,"LaGuardia Airport - Queens",2464
+20240518,2024-05-18,142,"Lincoln Square East - Manhattan",4838
+20240518,2024-05-18,161,"Midtown Center - Manhattan",4671
+20240518,2024-05-18,162,"Midtown East - Manhattan",3561
+20240518,2024-05-18,163,"Midtown North - Manhattan",3388
+20240518,2024-05-18,170,"Murray Hill - Manhattan",3335
+20240518,2024-05-18,186,"Penn Station/Madison Sq West - Manhattan",3431
+20240518,2024-05-18,230,"Times Sq/Theatre District - Manhattan",3979
+20240518,2024-05-18,234,"Union Sq - Manhattan",3416
+20240518,2024-05-18,236,"Upper East Side North - Manhattan",5718
+20240518,2024-05-18,237,"Upper East Side South - Manhattan",5711
+20240518,2024-05-18,239,"Upper West Side South - Manhattan",3768
+20240519,2024-05-19,48,"Clinton East - Manhattan",2872
+20240519,2024-05-19,68,"East Chelsea - Manhattan",3288
+20240519,2024-05-19,132,"JFK Airport - Queens",6140
+20240519,2024-05-19,138,"LaGuardia Airport - Queens",4579
+20240519,2024-05-19,142,"Lincoln Square East - Manhattan",3373
+20240519,2024-05-19,161,"Midtown Center - Manhattan",3499
+20240519,2024-05-19,162,"Midtown East - Manhattan",2690
+20240519,2024-05-19,163,"Midtown North - Manhattan",2450
+20240519,2024-05-19,170,"Murray Hill - Manhattan",2591
+20240519,2024-05-19,186,"Penn Station/Madison Sq West - Manhattan",3730
+20240519,2024-05-19,230,"Times Sq/Theatre District - Manhattan",3500
+20240519,2024-05-19,234,"Union Sq - Manhattan",2553
+20240519,2024-05-19,236,"Upper East Side North - Manhattan",3887
+20240519,2024-05-19,237,"Upper East Side South - Manhattan",3862
+20240519,2024-05-19,239,"Upper West Side South - Manhattan",3195
+20240520,2024-05-20,48,"Clinton East - Manhattan",2232
+20240520,2024-05-20,68,"East Chelsea - Manhattan",2802
+20240520,2024-05-20,132,"JFK Airport - Queens",6086
+20240520,2024-05-20,138,"LaGuardia Airport - Queens",5079
+20240520,2024-05-20,142,"Lincoln Square East - Manhattan",3269
+20240520,2024-05-20,161,"Midtown Center - Manhattan",5610
+20240520,2024-05-20,162,"Midtown East - Manhattan",3814
+20240520,2024-05-20,163,"Midtown North - Manhattan",3378
+20240520,2024-05-20,170,"Murray Hill - Manhattan",3052
+20240520,2024-05-20,186,"Penn Station/Madison Sq West - Manhattan",3644
+20240520,2024-05-20,230,"Times Sq/Theatre District - Manhattan",3420
+20240520,2024-05-20,234,"Union Sq - Manhattan",2537
+20240520,2024-05-20,236,"Upper East Side North - Manhattan",5531
+20240520,2024-05-20,237,"Upper East Side South - Manhattan",5878
+20240520,2024-05-20,239,"Upper West Side South - Manhattan",2973
+20240521,2024-05-21,48,"Clinton East - Manhattan",2740
+20240521,2024-05-21,68,"East Chelsea - Manhattan",3283
+20240521,2024-05-21,132,"JFK Airport - Queens",4910
+20240521,2024-05-21,138,"LaGuardia Airport - Queens",4145
+20240521,2024-05-21,142,"Lincoln Square East - Manhattan",4079
+20240521,2024-05-21,161,"Midtown Center - Manhattan",6727
+20240521,2024-05-21,162,"Midtown East - Manhattan",5082
+20240521,2024-05-21,163,"Midtown North - Manhattan",3942
+20240521,2024-05-21,170,"Murray Hill - Manhattan",3835
+20240521,2024-05-21,186,"Penn Station/Madison Sq West - Manhattan",3788
+20240521,2024-05-21,230,"Times Sq/Theatre District - Manhattan",4179
+20240521,2024-05-21,234,"Union Sq - Manhattan",3171
+20240521,2024-05-21,236,"Upper East Side North - Manhattan",6300
+20240521,2024-05-21,237,"Upper East Side South - Manhattan",7005
+20240521,2024-05-21,239,"Upper West Side South - Manhattan",3405
+20240522,2024-05-22,48,"Clinton East - Manhattan",3125
+20240522,2024-05-22,68,"East Chelsea - Manhattan",3391
+20240522,2024-05-22,132,"JFK Airport - Queens",4781
+20240522,2024-05-22,138,"LaGuardia Airport - Queens",4282
+20240522,2024-05-22,142,"Lincoln Square East - Manhattan",4614
+20240522,2024-05-22,161,"Midtown Center - Manhattan",7006
+20240522,2024-05-22,162,"Midtown East - Manhattan",5038
+20240522,2024-05-22,163,"Midtown North - Manhattan",4085
+20240522,2024-05-22,170,"Murray Hill - Manhattan",4076
+20240522,2024-05-22,186,"Penn Station/Madison Sq West - Manhattan",4117
+20240522,2024-05-22,230,"Times Sq/Theatre District - Manhattan",4660
+20240522,2024-05-22,234,"Union Sq - Manhattan",3622
+20240522,2024-05-22,236,"Upper East Side North - Manhattan",6390
+20240522,2024-05-22,237,"Upper East Side South - Manhattan",7321
+20240522,2024-05-22,239,"Upper West Side South - Manhattan",3512
+20240523,2024-05-23,48,"Clinton East - Manhattan",2836
+20240523,2024-05-23,68,"East Chelsea - Manhattan",3127
+20240523,2024-05-23,132,"JFK Airport - Queens",5054
+20240523,2024-05-23,138,"LaGuardia Airport - Queens",4223
+20240523,2024-05-23,142,"Lincoln Square East - Manhattan",4330
+20240523,2024-05-23,161,"Midtown Center - Manhattan",6201
+20240523,2024-05-23,162,"Midtown East - Manhattan",4415
+20240523,2024-05-23,163,"Midtown North - Manhattan",3734
+20240523,2024-05-23,170,"Murray Hill - Manhattan",3761
+20240523,2024-05-23,186,"Penn Station/Madison Sq West - Manhattan",3701
+20240523,2024-05-23,230,"Times Sq/Theatre District - Manhattan",4111
+20240523,2024-05-23,234,"Union Sq - Manhattan",3327
+20240523,2024-05-23,236,"Upper East Side North - Manhattan",5953
+20240523,2024-05-23,237,"Upper East Side South - Manhattan",6212
+20240523,2024-05-23,239,"Upper West Side South - Manhattan",3410
+20240524,2024-05-24,48,"Clinton East - Manhattan",2736
+20240524,2024-05-24,68,"East Chelsea - Manhattan",2723
+20240524,2024-05-24,132,"JFK Airport - Queens",5474
+20240524,2024-05-24,138,"LaGuardia Airport - Queens",4057
+20240524,2024-05-24,142,"Lincoln Square East - Manhattan",3749
+20240524,2024-05-24,161,"Midtown Center - Manhattan",4275
+20240524,2024-05-24,162,"Midtown East - Manhattan",3347
+20240524,2024-05-24,163,"Midtown North - Manhattan",2833
+20240524,2024-05-24,170,"Murray Hill - Manhattan",3029
+20240524,2024-05-24,186,"Penn Station/Madison Sq West - Manhattan",3375
+20240524,2024-05-24,230,"Times Sq/Theatre District - Manhattan",3185
+20240524,2024-05-24,234,"Union Sq - Manhattan",2743
+20240524,2024-05-24,236,"Upper East Side North - Manhattan",4763
+20240524,2024-05-24,237,"Upper East Side South - Manhattan",4880
+20240524,2024-05-24,239,"Upper West Side South - Manhattan",3168
+20240525,2024-05-25,48,"Clinton East - Manhattan",3037
+20240525,2024-05-25,68,"East Chelsea - Manhattan",2495
+20240525,2024-05-25,132,"JFK Airport - Queens",4281
+20240525,2024-05-25,138,"LaGuardia Airport - Queens",2005
+20240525,2024-05-25,142,"Lincoln Square East - Manhattan",3103
+20240525,2024-05-25,161,"Midtown Center - Manhattan",3533
+20240525,2024-05-25,162,"Midtown East - Manhattan",2321
+20240525,2024-05-25,163,"Midtown North - Manhattan",2311
+20240525,2024-05-25,170,"Murray Hill - Manhattan",2090
+20240525,2024-05-25,186,"Penn Station/Madison Sq West - Manhattan",2573
+20240525,2024-05-25,230,"Times Sq/Theatre District - Manhattan",3238
+20240525,2024-05-25,234,"Union Sq - Manhattan",2312
+20240525,2024-05-25,236,"Upper East Side North - Manhattan",2392
+20240525,2024-05-25,237,"Upper East Side South - Manhattan",2945
+20240525,2024-05-25,239,"Upper West Side South - Manhattan",2338
+20240526,2024-05-26,48,"Clinton East - Manhattan",2798
+20240526,2024-05-26,68,"East Chelsea - Manhattan",2370
+20240526,2024-05-26,132,"JFK Airport - Queens",4760
+20240526,2024-05-26,138,"LaGuardia Airport - Queens",2707
+20240526,2024-05-26,142,"Lincoln Square East - Manhattan",2430
+20240526,2024-05-26,161,"Midtown Center - Manhattan",3156
+20240526,2024-05-26,162,"Midtown East - Manhattan",2194
+20240526,2024-05-26,163,"Midtown North - Manhattan",2146
+20240526,2024-05-26,170,"Murray Hill - Manhattan",1963
+20240526,2024-05-26,186,"Penn Station/Madison Sq West - Manhattan",2731
+20240526,2024-05-26,230,"Times Sq/Theatre District - Manhattan",3104
+20240526,2024-05-26,234,"Union Sq - Manhattan",1923
+20240526,2024-05-26,236,"Upper East Side North - Manhattan",2041
+20240526,2024-05-26,237,"Upper East Side South - Manhattan",2405
+20240526,2024-05-26,239,"Upper West Side South - Manhattan",2270
+20240527,2024-05-27,48,"Clinton East - Manhattan",1872
+20240527,2024-05-27,68,"East Chelsea - Manhattan",2525
+20240527,2024-05-27,132,"JFK Airport - Queens",6013
+20240527,2024-05-27,138,"LaGuardia Airport - Queens",3400
+20240527,2024-05-27,142,"Lincoln Square East - Manhattan",1844
+20240527,2024-05-27,161,"Midtown Center - Manhattan",3113
+20240527,2024-05-27,162,"Midtown East - Manhattan",2933
+20240527,2024-05-27,163,"Midtown North - Manhattan",1854
+20240527,2024-05-27,170,"Murray Hill - Manhattan",2039
+20240527,2024-05-27,186,"Penn Station/Madison Sq West - Manhattan",4447
+20240527,2024-05-27,230,"Times Sq/Theatre District - Manhattan",2481
+20240527,2024-05-27,234,"Union Sq - Manhattan",1471
+20240527,2024-05-27,236,"Upper East Side North - Manhattan",2163
+20240527,2024-05-27,237,"Upper East Side South - Manhattan",2292
+20240527,2024-05-27,239,"Upper West Side South - Manhattan",2072
+20240528,2024-05-28,48,"Clinton East - Manhattan",2294
+20240528,2024-05-28,68,"East Chelsea - Manhattan",2600
+20240528,2024-05-28,132,"JFK Airport - Queens",6459
+20240528,2024-05-28,138,"LaGuardia Airport - Queens",5323
+20240528,2024-05-28,142,"Lincoln Square East - Manhattan",3553
+20240528,2024-05-28,161,"Midtown Center - Manhattan",5609
+20240528,2024-05-28,162,"Midtown East - Manhattan",3885
+20240528,2024-05-28,163,"Midtown North - Manhattan",2909
+20240528,2024-05-28,170,"Murray Hill - Manhattan",3139
+20240528,2024-05-28,186,"Penn Station/Madison Sq West - Manhattan",3765
+20240528,2024-05-28,230,"Times Sq/Theatre District - Manhattan",3352
+20240528,2024-05-28,234,"Union Sq - Manhattan",2477
+20240528,2024-05-28,236,"Upper East Side North - Manhattan",5431
+20240528,2024-05-28,237,"Upper East Side South - Manhattan",5547
+20240528,2024-05-28,239,"Upper West Side South - Manhattan",2829
+20240529,2024-05-29,48,"Clinton East - Manhattan",2790
+20240529,2024-05-29,68,"East Chelsea - Manhattan",2996
+20240529,2024-05-29,132,"JFK Airport - Queens",4823
+20240529,2024-05-29,138,"LaGuardia Airport - Queens",3989
+20240529,2024-05-29,142,"Lincoln Square East - Manhattan",4468
+20240529,2024-05-29,161,"Midtown Center - Manhattan",6200
+20240529,2024-05-29,162,"Midtown East - Manhattan",4852
+20240529,2024-05-29,163,"Midtown North - Manhattan",3673
+20240529,2024-05-29,170,"Murray Hill - Manhattan",3775
+20240529,2024-05-29,186,"Penn Station/Madison Sq West - Manhattan",3762
+20240529,2024-05-29,230,"Times Sq/Theatre District - Manhattan",3826
+20240529,2024-05-29,234,"Union Sq - Manhattan",3257
+20240529,2024-05-29,236,"Upper East Side North - Manhattan",6171
+20240529,2024-05-29,237,"Upper East Side South - Manhattan",6963
+20240529,2024-05-29,239,"Upper West Side South - Manhattan",3614
+20240530,2024-05-30,48,"Clinton East - Manhattan",2811
+20240530,2024-05-30,68,"East Chelsea - Manhattan",3259
+20240530,2024-05-30,132,"JFK Airport - Queens",5310
+20240530,2024-05-30,138,"LaGuardia Airport - Queens",4411
+20240530,2024-05-30,142,"Lincoln Square East - Manhattan",4612
+20240530,2024-05-30,161,"Midtown Center - Manhattan",6531
+20240530,2024-05-30,162,"Midtown East - Manhattan",4545
+20240530,2024-05-30,163,"Midtown North - Manhattan",3735
+20240530,2024-05-30,170,"Murray Hill - Manhattan",3857
+20240530,2024-05-30,186,"Penn Station/Madison Sq West - Manhattan",3621
+20240530,2024-05-30,230,"Times Sq/Theatre District - Manhattan",4094
+20240530,2024-05-30,234,"Union Sq - Manhattan",3168
+20240530,2024-05-30,236,"Upper East Side North - Manhattan",6211
+20240530,2024-05-30,237,"Upper East Side South - Manhattan",6709
+20240530,2024-05-30,239,"Upper West Side South - Manhattan",3518
+20240531,2024-05-31,48,"Clinton East - Manhattan",2807
+20240531,2024-05-31,68,"East Chelsea - Manhattan",2894
+20240531,2024-05-31,132,"JFK Airport - Queens",5091
+20240531,2024-05-31,138,"LaGuardia Airport - Queens",3710
+20240531,2024-05-31,142,"Lincoln Square East - Manhattan",3881
+20240531,2024-05-31,161,"Midtown Center - Manhattan",4865
+20240531,2024-05-31,162,"Midtown East - Manhattan",3623
+20240531,2024-05-31,163,"Midtown North - Manhattan",3142
+20240531,2024-05-31,170,"Murray Hill - Manhattan",3129
+20240531,2024-05-31,186,"Penn Station/Madison Sq West - Manhattan",3389
+20240531,2024-05-31,230,"Times Sq/Theatre District - Manhattan",3472
+20240531,2024-05-31,234,"Union Sq - Manhattan",3000
+20240531,2024-05-31,236,"Upper East Side North - Manhattan",5742
+20240531,2024-05-31,237,"Upper East Side South - Manhattan",5487
+20240531,2024-05-31,239,"Upper West Side South - Manhattan",3757
+20240601,2024-06-01,48,"Clinton East - Manhattan",3494
+20240601,2024-06-01,68,"East Chelsea - Manhattan",3402
+20240601,2024-06-01,132,"JFK Airport - Queens",5120
+20240601,2024-06-01,138,"LaGuardia Airport - Queens",2423
+20240601,2024-06-01,142,"Lincoln Square East - Manhattan",4312
+20240601,2024-06-01,161,"Midtown Center - Manhattan",3871
+20240601,2024-06-01,162,"Midtown East - Manhattan",3177
+20240601,2024-06-01,163,"Midtown North - Manhattan",2882
+20240601,2024-06-01,170,"Murray Hill - Manhattan",3094
+20240601,2024-06-01,186,"Penn Station/Madison Sq West - Manhattan",3262
+20240601,2024-06-01,230,"Times Sq/Theatre District - Manhattan",3378
+20240601,2024-06-01,234,"Union Sq - Manhattan",3422
+20240601,2024-06-01,236,"Upper East Side North - Manhattan",4771
+20240601,2024-06-01,237,"Upper East Side South - Manhattan",5082
+20240601,2024-06-01,239,"Upper West Side South - Manhattan",3848
+20240602,2024-06-02,48,"Clinton East - Manhattan",2952
+20240602,2024-06-02,68,"East Chelsea - Manhattan",3149
+20240602,2024-06-02,132,"JFK Airport - Queens",6444
+20240602,2024-06-02,138,"LaGuardia Airport - Queens",4593
+20240602,2024-06-02,142,"Lincoln Square East - Manhattan",2895
+20240602,2024-06-02,161,"Midtown Center - Manhattan",2200
+20240602,2024-06-02,162,"Midtown East - Manhattan",2961
+20240602,2024-06-02,163,"Midtown North - Manhattan",1995
+20240602,2024-06-02,170,"Murray Hill - Manhattan",2419
+20240602,2024-06-02,186,"Penn Station/Madison Sq West - Manhattan",3713
+20240602,2024-06-02,230,"Times Sq/Theatre District - Manhattan",3192
+20240602,2024-06-02,234,"Union Sq - Manhattan",2410
+20240602,2024-06-02,236,"Upper East Side North - Manhattan",3641
+20240602,2024-06-02,237,"Upper East Side South - Manhattan",3551
+20240602,2024-06-02,239,"Upper West Side South - Manhattan",3334
+20240603,2024-06-03,48,"Clinton East - Manhattan",2371
+20240603,2024-06-03,68,"East Chelsea - Manhattan",2809
+20240603,2024-06-03,132,"JFK Airport - Queens",6442
+20240603,2024-06-03,138,"LaGuardia Airport - Queens",4892
+20240603,2024-06-03,142,"Lincoln Square East - Manhattan",3439
+20240603,2024-06-03,161,"Midtown Center - Manhattan",5658
+20240603,2024-06-03,162,"Midtown East - Manhattan",4181
+20240603,2024-06-03,163,"Midtown North - Manhattan",3369
+20240603,2024-06-03,170,"Murray Hill - Manhattan",3160
+20240603,2024-06-03,186,"Penn Station/Madison Sq West - Manhattan",3586
+20240603,2024-06-03,230,"Times Sq/Theatre District - Manhattan",3472
+20240603,2024-06-03,234,"Union Sq - Manhattan",2659
+20240603,2024-06-03,236,"Upper East Side North - Manhattan",5403
+20240603,2024-06-03,237,"Upper East Side South - Manhattan",5912
+20240603,2024-06-03,239,"Upper West Side South - Manhattan",3321
+20240604,2024-06-04,48,"Clinton East - Manhattan",2839
+20240604,2024-06-04,68,"East Chelsea - Manhattan",3095
+20240604,2024-06-04,132,"JFK Airport - Queens",5342
+20240604,2024-06-04,138,"LaGuardia Airport - Queens",4518
+20240604,2024-06-04,142,"Lincoln Square East - Manhattan",3956
+20240604,2024-06-04,161,"Midtown Center - Manhattan",6976
+20240604,2024-06-04,162,"Midtown East - Manhattan",4962
+20240604,2024-06-04,163,"Midtown North - Manhattan",4342
+20240604,2024-06-04,170,"Murray Hill - Manhattan",3662
+20240604,2024-06-04,186,"Penn Station/Madison Sq West - Manhattan",3863
+20240604,2024-06-04,230,"Times Sq/Theatre District - Manhattan",4272
+20240604,2024-06-04,234,"Union Sq - Manhattan",3502
+20240604,2024-06-04,236,"Upper East Side North - Manhattan",6337
+20240604,2024-06-04,237,"Upper East Side South - Manhattan",7011
+20240604,2024-06-04,239,"Upper West Side South - Manhattan",3529
+20240605,2024-06-05,48,"Clinton East - Manhattan",3202
+20240605,2024-06-05,68,"East Chelsea - Manhattan",3536
+20240605,2024-06-05,132,"JFK Airport - Queens",4741
+20240605,2024-06-05,138,"LaGuardia Airport - Queens",4128
+20240605,2024-06-05,142,"Lincoln Square East - Manhattan",4249
+20240605,2024-06-05,161,"Midtown Center - Manhattan",7457
+20240605,2024-06-05,162,"Midtown East - Manhattan",5064
+20240605,2024-06-05,163,"Midtown North - Manhattan",4338
+20240605,2024-06-05,170,"Murray Hill - Manhattan",4195
+20240605,2024-06-05,186,"Penn Station/Madison Sq West - Manhattan",4031
+20240605,2024-06-05,230,"Times Sq/Theatre District - Manhattan",4852
+20240605,2024-06-05,234,"Union Sq - Manhattan",3970
+20240605,2024-06-05,236,"Upper East Side North - Manhattan",6497
+20240605,2024-06-05,237,"Upper East Side South - Manhattan",7350
+20240605,2024-06-05,239,"Upper West Side South - Manhattan",3648
+20240606,2024-06-06,48,"Clinton East - Manhattan",3243
+20240606,2024-06-06,68,"East Chelsea - Manhattan",3806
+20240606,2024-06-06,132,"JFK Airport - Queens",5106
+20240606,2024-06-06,138,"LaGuardia Airport - Queens",5015
+20240606,2024-06-06,142,"Lincoln Square East - Manhattan",4288
+20240606,2024-06-06,161,"Midtown Center - Manhattan",7318
+20240606,2024-06-06,162,"Midtown East - Manhattan",5253
+20240606,2024-06-06,163,"Midtown North - Manhattan",4254
+20240606,2024-06-06,170,"Murray Hill - Manhattan",4313
+20240606,2024-06-06,186,"Penn Station/Madison Sq West - Manhattan",4171
+20240606,2024-06-06,230,"Times Sq/Theatre District - Manhattan",4684
+20240606,2024-06-06,234,"Union Sq - Manhattan",4066
+20240606,2024-06-06,236,"Upper East Side North - Manhattan",6932
+20240606,2024-06-06,237,"Upper East Side South - Manhattan",7374
+20240606,2024-06-06,239,"Upper West Side South - Manhattan",3936
+20240607,2024-06-07,48,"Clinton East - Manhattan",3042
+20240607,2024-06-07,68,"East Chelsea - Manhattan",3498
+20240607,2024-06-07,132,"JFK Airport - Queens",5107
+20240607,2024-06-07,138,"LaGuardia Airport - Queens",4427
+20240607,2024-06-07,142,"Lincoln Square East - Manhattan",4155
+20240607,2024-06-07,161,"Midtown Center - Manhattan",5414
+20240607,2024-06-07,162,"Midtown East - Manhattan",3897
+20240607,2024-06-07,163,"Midtown North - Manhattan",3453
+20240607,2024-06-07,170,"Murray Hill - Manhattan",3692
+20240607,2024-06-07,186,"Penn Station/Madison Sq West - Manhattan",3603
+20240607,2024-06-07,230,"Times Sq/Theatre District - Manhattan",3891
+20240607,2024-06-07,234,"Union Sq - Manhattan",3556
+20240607,2024-06-07,236,"Upper East Side North - Manhattan",5847
+20240607,2024-06-07,237,"Upper East Side South - Manhattan",5947
+20240607,2024-06-07,239,"Upper West Side South - Manhattan",3917
+20240608,2024-06-08,48,"Clinton East - Manhattan",3509
+20240608,2024-06-08,68,"East Chelsea - Manhattan",3568
+20240608,2024-06-08,132,"JFK Airport - Queens",4811
+20240608,2024-06-08,138,"LaGuardia Airport - Queens",2490
+20240608,2024-06-08,142,"Lincoln Square East - Manhattan",4191
+20240608,2024-06-08,161,"Midtown Center - Manhattan",4007
+20240608,2024-06-08,162,"Midtown East - Manhattan",3394
+20240608,2024-06-08,163,"Midtown North - Manhattan",2859
+20240608,2024-06-08,170,"Murray Hill - Manhattan",3547
+20240608,2024-06-08,186,"Penn Station/Madison Sq West - Manhattan",3566
+20240608,2024-06-08,230,"Times Sq/Theatre District - Manhattan",3395
+20240608,2024-06-08,234,"Union Sq - Manhattan",3717
+20240608,2024-06-08,236,"Upper East Side North - Manhattan",4216
+20240608,2024-06-08,237,"Upper East Side South - Manhattan",4808
+20240608,2024-06-08,239,"Upper West Side South - Manhattan",3841
+20240609,2024-06-09,48,"Clinton East - Manhattan",3035
+20240609,2024-06-09,68,"East Chelsea - Manhattan",3114
+20240609,2024-06-09,132,"JFK Airport - Queens",6292
+20240609,2024-06-09,138,"LaGuardia Airport - Queens",4522
+20240609,2024-06-09,142,"Lincoln Square East - Manhattan",2833
+20240609,2024-06-09,161,"Midtown Center - Manhattan",2222
+20240609,2024-06-09,162,"Midtown East - Manhattan",2852
+20240609,2024-06-09,163,"Midtown North - Manhattan",2112
+20240609,2024-06-09,170,"Murray Hill - Manhattan",2583
+20240609,2024-06-09,186,"Penn Station/Madison Sq West - Manhattan",3740
+20240609,2024-06-09,230,"Times Sq/Theatre District - Manhattan",3218
+20240609,2024-06-09,234,"Union Sq - Manhattan",2503
+20240609,2024-06-09,236,"Upper East Side North - Manhattan",3329
+20240609,2024-06-09,237,"Upper East Side South - Manhattan",3132
+20240609,2024-06-09,239,"Upper West Side South - Manhattan",3009
+20240610,2024-06-10,48,"Clinton East - Manhattan",2209
+20240610,2024-06-10,68,"East Chelsea - Manhattan",2734
+20240610,2024-06-10,132,"JFK Airport - Queens",5955
+20240610,2024-06-10,138,"LaGuardia Airport - Queens",4670
+20240610,2024-06-10,142,"Lincoln Square East - Manhattan",3133
+20240610,2024-06-10,161,"Midtown Center - Manhattan",5519
+20240610,2024-06-10,162,"Midtown East - Manhattan",3924
+20240610,2024-06-10,163,"Midtown North - Manhattan",3281
+20240610,2024-06-10,170,"Murray Hill - Manhattan",3085
+20240610,2024-06-10,186,"Penn Station/Madison Sq West - Manhattan",3595
+20240610,2024-06-10,230,"Times Sq/Theatre District - Manhattan",3539
+20240610,2024-06-10,234,"Union Sq - Manhattan",2624
+20240610,2024-06-10,236,"Upper East Side North - Manhattan",5182
+20240610,2024-06-10,237,"Upper East Side South - Manhattan",5419
+20240610,2024-06-10,239,"Upper West Side South - Manhattan",3166
+20240611,2024-06-11,48,"Clinton East - Manhattan",2640
+20240611,2024-06-11,68,"East Chelsea - Manhattan",3107
+20240611,2024-06-11,132,"JFK Airport - Queens",4574
+20240611,2024-06-11,138,"LaGuardia Airport - Queens",4133
+20240611,2024-06-11,142,"Lincoln Square East - Manhattan",3742
+20240611,2024-06-11,161,"Midtown Center - Manhattan",7005
+20240611,2024-06-11,162,"Midtown East - Manhattan",5000
+20240611,2024-06-11,163,"Midtown North - Manhattan",3929
+20240611,2024-06-11,170,"Murray Hill - Manhattan",3927
+20240611,2024-06-11,186,"Penn Station/Madison Sq West - Manhattan",3736
+20240611,2024-06-11,230,"Times Sq/Theatre District - Manhattan",4363
+20240611,2024-06-11,234,"Union Sq - Manhattan",3464
+20240611,2024-06-11,236,"Upper East Side North - Manhattan",6406
+20240611,2024-06-11,237,"Upper East Side South - Manhattan",6794
+20240611,2024-06-11,239,"Upper West Side South - Manhattan",3304
+20240612,2024-06-12,48,"Clinton East - Manhattan",2956
+20240612,2024-06-12,68,"East Chelsea - Manhattan",3285
+20240612,2024-06-12,132,"JFK Airport - Queens",4300
+20240612,2024-06-12,138,"LaGuardia Airport - Queens",4087
+20240612,2024-06-12,142,"Lincoln Square East - Manhattan",3713
+20240612,2024-06-12,161,"Midtown Center - Manhattan",7305
+20240612,2024-06-12,162,"Midtown East - Manhattan",4828
+20240612,2024-06-12,163,"Midtown North - Manhattan",3994
+20240612,2024-06-12,170,"Murray Hill - Manhattan",3836
+20240612,2024-06-12,186,"Penn Station/Madison Sq West - Manhattan",3822
+20240612,2024-06-12,230,"Times Sq/Theatre District - Manhattan",4506
+20240612,2024-06-12,234,"Union Sq - Manhattan",3538
+20240612,2024-06-12,236,"Upper East Side North - Manhattan",5937
+20240612,2024-06-12,237,"Upper East Side South - Manhattan",6637
+20240612,2024-06-12,239,"Upper West Side South - Manhattan",3379
+20240613,2024-06-13,48,"Clinton East - Manhattan",3119
+20240613,2024-06-13,68,"East Chelsea - Manhattan",3574
+20240613,2024-06-13,132,"JFK Airport - Queens",4378
+20240613,2024-06-13,138,"LaGuardia Airport - Queens",4087
+20240613,2024-06-13,142,"Lincoln Square East - Manhattan",3963
+20240613,2024-06-13,161,"Midtown Center - Manhattan",7456
+20240613,2024-06-13,162,"Midtown East - Manhattan",5147
+20240613,2024-06-13,163,"Midtown North - Manhattan",4134
+20240613,2024-06-13,170,"Murray Hill - Manhattan",4165
+20240613,2024-06-13,186,"Penn Station/Madison Sq West - Manhattan",3933
+20240613,2024-06-13,230,"Times Sq/Theatre District - Manhattan",4479
+20240613,2024-06-13,234,"Union Sq - Manhattan",3649
+20240613,2024-06-13,236,"Upper East Side North - Manhattan",5971
+20240613,2024-06-13,237,"Upper East Side South - Manhattan",6632
+20240613,2024-06-13,239,"Upper West Side South - Manhattan",3505
+20240614,2024-06-14,48,"Clinton East - Manhattan",3232
+20240614,2024-06-14,68,"East Chelsea - Manhattan",3287
+20240614,2024-06-14,132,"JFK Airport - Queens",4606
+20240614,2024-06-14,138,"LaGuardia Airport - Queens",3592
+20240614,2024-06-14,142,"Lincoln Square East - Manhattan",3812
+20240614,2024-06-14,161,"Midtown Center - Manhattan",5323
+20240614,2024-06-14,162,"Midtown East - Manhattan",4006
+20240614,2024-06-14,163,"Midtown North - Manhattan",3618
+20240614,2024-06-14,170,"Murray Hill - Manhattan",3584
+20240614,2024-06-14,186,"Penn Station/Madison Sq West - Manhattan",3684
+20240614,2024-06-14,230,"Times Sq/Theatre District - Manhattan",4327
+20240614,2024-06-14,234,"Union Sq - Manhattan",3428
+20240614,2024-06-14,236,"Upper East Side North - Manhattan",5167
+20240614,2024-06-14,237,"Upper East Side South - Manhattan",5439
+20240614,2024-06-14,239,"Upper West Side South - Manhattan",3677
+20240615,2024-06-15,48,"Clinton East - Manhattan",3172
+20240615,2024-06-15,68,"East Chelsea - Manhattan",3052
+20240615,2024-06-15,132,"JFK Airport - Queens",5108
+20240615,2024-06-15,138,"LaGuardia Airport - Queens",2764
+20240615,2024-06-15,142,"Lincoln Square East - Manhattan",3468
+20240615,2024-06-15,161,"Midtown Center - Manhattan",3851
+20240615,2024-06-15,162,"Midtown East - Manhattan",2651
+20240615,2024-06-15,163,"Midtown North - Manhattan",2751
+20240615,2024-06-15,170,"Murray Hill - Manhattan",3020
+20240615,2024-06-15,186,"Penn Station/Madison Sq West - Manhattan",3008
+20240615,2024-06-15,230,"Times Sq/Theatre District - Manhattan",3603
+20240615,2024-06-15,234,"Union Sq - Manhattan",3293
+20240615,2024-06-15,236,"Upper East Side North - Manhattan",3734
+20240615,2024-06-15,237,"Upper East Side South - Manhattan",4129
+20240615,2024-06-15,239,"Upper West Side South - Manhattan",3052
+20240616,2024-06-16,48,"Clinton East - Manhattan",2872
+20240616,2024-06-16,68,"East Chelsea - Manhattan",2965
+20240616,2024-06-16,132,"JFK Airport - Queens",5925
+20240616,2024-06-16,138,"LaGuardia Airport - Queens",4257
+20240616,2024-06-16,142,"Lincoln Square East - Manhattan",2806
+20240616,2024-06-16,161,"Midtown Center - Manhattan",3168
+20240616,2024-06-16,162,"Midtown East - Manhattan",3269
+20240616,2024-06-16,163,"Midtown North - Manhattan",2343
+20240616,2024-06-16,170,"Murray Hill - Manhattan",2622
+20240616,2024-06-16,186,"Penn Station/Madison Sq West - Manhattan",3540
+20240616,2024-06-16,230,"Times Sq/Theatre District - Manhattan",3233
+20240616,2024-06-16,234,"Union Sq - Manhattan",2573
+20240616,2024-06-16,236,"Upper East Side North - Manhattan",2943
+20240616,2024-06-16,237,"Upper East Side South - Manhattan",3062
+20240616,2024-06-16,239,"Upper West Side South - Manhattan",2570
+20240617,2024-06-17,48,"Clinton East - Manhattan",2253
+20240617,2024-06-17,68,"East Chelsea - Manhattan",2719
+20240617,2024-06-17,132,"JFK Airport - Queens",5556
+20240617,2024-06-17,138,"LaGuardia Airport - Queens",4140
+20240617,2024-06-17,142,"Lincoln Square East - Manhattan",3620
+20240617,2024-06-17,161,"Midtown Center - Manhattan",5731
+20240617,2024-06-17,162,"Midtown East - Manhattan",4161
+20240617,2024-06-17,163,"Midtown North - Manhattan",3117
+20240617,2024-06-17,170,"Murray Hill - Manhattan",3111
+20240617,2024-06-17,186,"Penn Station/Madison Sq West - Manhattan",3858
+20240617,2024-06-17,230,"Times Sq/Theatre District - Manhattan",3531
+20240617,2024-06-17,234,"Union Sq - Manhattan",2416
+20240617,2024-06-17,236,"Upper East Side North - Manhattan",4689
+20240617,2024-06-17,237,"Upper East Side South - Manhattan",5579
+20240617,2024-06-17,239,"Upper West Side South - Manhattan",2686
+20240618,2024-06-18,48,"Clinton East - Manhattan",2950
+20240618,2024-06-18,68,"East Chelsea - Manhattan",3360
+20240618,2024-06-18,132,"JFK Airport - Queens",4398
+20240618,2024-06-18,138,"LaGuardia Airport - Queens",3549
+20240618,2024-06-18,142,"Lincoln Square East - Manhattan",3808
+20240618,2024-06-18,161,"Midtown Center - Manhattan",7433
+20240618,2024-06-18,162,"Midtown East - Manhattan",5266
+20240618,2024-06-18,163,"Midtown North - Manhattan",3933
+20240618,2024-06-18,170,"Murray Hill - Manhattan",4222
+20240618,2024-06-18,186,"Penn Station/Madison Sq West - Manhattan",3652
+20240618,2024-06-18,230,"Times Sq/Theatre District - Manhattan",4155
+20240618,2024-06-18,234,"Union Sq - Manhattan",3685
+20240618,2024-06-18,236,"Upper East Side North - Manhattan",5945
+20240618,2024-06-18,237,"Upper East Side South - Manhattan",6554
+20240618,2024-06-18,239,"Upper West Side South - Manhattan",3141
+20240619,2024-06-19,48,"Clinton East - Manhattan",2576
+20240619,2024-06-19,68,"East Chelsea - Manhattan",2705
+20240619,2024-06-19,132,"JFK Airport - Queens",4985
+20240619,2024-06-19,138,"LaGuardia Airport - Queens",3803
+20240619,2024-06-19,142,"Lincoln Square East - Manhattan",3301
+20240619,2024-06-19,161,"Midtown Center - Manhattan",4957
+20240619,2024-06-19,162,"Midtown East - Manhattan",3387
+20240619,2024-06-19,163,"Midtown North - Manhattan",3124
+20240619,2024-06-19,170,"Murray Hill - Manhattan",3275
+20240619,2024-06-19,186,"Penn Station/Madison Sq West - Manhattan",3212
+20240619,2024-06-19,230,"Times Sq/Theatre District - Manhattan",3641
+20240619,2024-06-19,234,"Union Sq - Manhattan",2846
+20240619,2024-06-19,236,"Upper East Side North - Manhattan",4621
+20240619,2024-06-19,237,"Upper East Side South - Manhattan",5843
+20240619,2024-06-19,239,"Upper West Side South - Manhattan",3043
+20240620,2024-06-20,48,"Clinton East - Manhattan",2945
+20240620,2024-06-20,68,"East Chelsea - Manhattan",3375
+20240620,2024-06-20,132,"JFK Airport - Queens",4883
+20240620,2024-06-20,138,"LaGuardia Airport - Queens",3915
+20240620,2024-06-20,142,"Lincoln Square East - Manhattan",3821
+20240620,2024-06-20,161,"Midtown Center - Manhattan",7164
+20240620,2024-06-20,162,"Midtown East - Manhattan",5067
+20240620,2024-06-20,163,"Midtown North - Manhattan",4106
+20240620,2024-06-20,170,"Murray Hill - Manhattan",4148
+20240620,2024-06-20,186,"Penn Station/Madison Sq West - Manhattan",4169
+20240620,2024-06-20,230,"Times Sq/Theatre District - Manhattan",4558
+20240620,2024-06-20,234,"Union Sq - Manhattan",3527
+20240620,2024-06-20,236,"Upper East Side North - Manhattan",5435
+20240620,2024-06-20,237,"Upper East Side South - Manhattan",6168
+20240620,2024-06-20,239,"Upper West Side South - Manhattan",3248
+20240621,2024-06-21,48,"Clinton East - Manhattan",2999
+20240621,2024-06-21,68,"East Chelsea - Manhattan",3297
+20240621,2024-06-21,132,"JFK Airport - Queens",5084
+20240621,2024-06-21,138,"LaGuardia Airport - Queens",3597
+20240621,2024-06-21,142,"Lincoln Square East - Manhattan",3732
+20240621,2024-06-21,161,"Midtown Center - Manhattan",5344
+20240621,2024-06-21,162,"Midtown East - Manhattan",3783
+20240621,2024-06-21,163,"Midtown North - Manhattan",3277
+20240621,2024-06-21,170,"Murray Hill - Manhattan",3618
+20240621,2024-06-21,186,"Penn Station/Madison Sq West - Manhattan",3782
+20240621,2024-06-21,230,"Times Sq/Theatre District - Manhattan",3995
+20240621,2024-06-21,234,"Union Sq - Manhattan",3204
+20240621,2024-06-21,236,"Upper East Side North - Manhattan",4731
+20240621,2024-06-21,237,"Upper East Side South - Manhattan",5231
+20240621,2024-06-21,239,"Upper West Side South - Manhattan",3506
+20240622,2024-06-22,48,"Clinton East - Manhattan",3497
+20240622,2024-06-22,68,"East Chelsea - Manhattan",3305
+20240622,2024-06-22,132,"JFK Airport - Queens",5178
+20240622,2024-06-22,138,"LaGuardia Airport - Queens",2353
+20240622,2024-06-22,142,"Lincoln Square East - Manhattan",3399
+20240622,2024-06-22,161,"Midtown Center - Manhattan",4162
+20240622,2024-06-22,162,"Midtown East - Manhattan",3230
+20240622,2024-06-22,163,"Midtown North - Manhattan",2956
+20240622,2024-06-22,170,"Murray Hill - Manhattan",3044
+20240622,2024-06-22,186,"Penn Station/Madison Sq West - Manhattan",3611
+20240622,2024-06-22,230,"Times Sq/Theatre District - Manhattan",3850
+20240622,2024-06-22,234,"Union Sq - Manhattan",3561
+20240622,2024-06-22,236,"Upper East Side North - Manhattan",3236
+20240622,2024-06-22,237,"Upper East Side South - Manhattan",4143
+20240622,2024-06-22,239,"Upper West Side South - Manhattan",3119
+20240623,2024-06-23,48,"Clinton East - Manhattan",2989
+20240623,2024-06-23,68,"East Chelsea - Manhattan",3436
+20240623,2024-06-23,132,"JFK Airport - Queens",6114
+20240623,2024-06-23,138,"LaGuardia Airport - Queens",3979
+20240623,2024-06-23,142,"Lincoln Square East - Manhattan",2728
+20240623,2024-06-23,161,"Midtown Center - Manhattan",3729
+20240623,2024-06-23,162,"Midtown East - Manhattan",3195
+20240623,2024-06-23,163,"Midtown North - Manhattan",2639
+20240623,2024-06-23,170,"Murray Hill - Manhattan",2769
+20240623,2024-06-23,186,"Penn Station/Madison Sq West - Manhattan",4406
+20240623,2024-06-23,230,"Times Sq/Theatre District - Manhattan",3555
+20240623,2024-06-23,234,"Union Sq - Manhattan",2528
+20240623,2024-06-23,236,"Upper East Side North - Manhattan",2619
+20240623,2024-06-23,237,"Upper East Side South - Manhattan",3137
+20240623,2024-06-23,239,"Upper West Side South - Manhattan",2621
+20240624,2024-06-24,48,"Clinton East - Manhattan",2585
+20240624,2024-06-24,68,"East Chelsea - Manhattan",3234
+20240624,2024-06-24,132,"JFK Airport - Queens",7142
+20240624,2024-06-24,138,"LaGuardia Airport - Queens",5547
+20240624,2024-06-24,142,"Lincoln Square East - Manhattan",2813
+20240624,2024-06-24,161,"Midtown Center - Manhattan",6034
+20240624,2024-06-24,162,"Midtown East - Manhattan",4254
+20240624,2024-06-24,163,"Midtown North - Manhattan",3343
+20240624,2024-06-24,170,"Murray Hill - Manhattan",3329
+20240624,2024-06-24,186,"Penn Station/Madison Sq West - Manhattan",3970
+20240624,2024-06-24,230,"Times Sq/Theatre District - Manhattan",4050
+20240624,2024-06-24,234,"Union Sq - Manhattan",2707
+20240624,2024-06-24,236,"Upper East Side North - Manhattan",4585
+20240624,2024-06-24,237,"Upper East Side South - Manhattan",5069
+20240624,2024-06-24,239,"Upper West Side South - Manhattan",2863
+20240625,2024-06-25,48,"Clinton East - Manhattan",2964
+20240625,2024-06-25,68,"East Chelsea - Manhattan",3586
+20240625,2024-06-25,132,"JFK Airport - Queens",5540
+20240625,2024-06-25,138,"LaGuardia Airport - Queens",4401
+20240625,2024-06-25,142,"Lincoln Square East - Manhattan",3777
+20240625,2024-06-25,161,"Midtown Center - Manhattan",7569
+20240625,2024-06-25,162,"Midtown East - Manhattan",5241
+20240625,2024-06-25,163,"Midtown North - Manhattan",4190
+20240625,2024-06-25,170,"Murray Hill - Manhattan",4274
+20240625,2024-06-25,186,"Penn Station/Madison Sq West - Manhattan",4134
+20240625,2024-06-25,230,"Times Sq/Theatre District - Manhattan",4553
+20240625,2024-06-25,234,"Union Sq - Manhattan",3676
+20240625,2024-06-25,236,"Upper East Side North - Manhattan",5282
+20240625,2024-06-25,237,"Upper East Side South - Manhattan",6381
+20240625,2024-06-25,239,"Upper West Side South - Manhattan",3017
+20240626,2024-06-26,48,"Clinton East - Manhattan",3153
+20240626,2024-06-26,68,"East Chelsea - Manhattan",3601
+20240626,2024-06-26,132,"JFK Airport - Queens",5113
+20240626,2024-06-26,138,"LaGuardia Airport - Queens",3422
+20240626,2024-06-26,142,"Lincoln Square East - Manhattan",4234
+20240626,2024-06-26,161,"Midtown Center - Manhattan",7569
+20240626,2024-06-26,162,"Midtown East - Manhattan",5373
+20240626,2024-06-26,163,"Midtown North - Manhattan",4099
+20240626,2024-06-26,170,"Murray Hill - Manhattan",4567
+20240626,2024-06-26,186,"Penn Station/Madison Sq West - Manhattan",4393
+20240626,2024-06-26,230,"Times Sq/Theatre District - Manhattan",4678
+20240626,2024-06-26,234,"Union Sq - Manhattan",4186
+20240626,2024-06-26,236,"Upper East Side North - Manhattan",5675
+20240626,2024-06-26,237,"Upper East Side South - Manhattan",6837
+20240626,2024-06-26,239,"Upper West Side South - Manhattan",3464
+20240627,2024-06-27,48,"Clinton East - Manhattan",2960
+20240627,2024-06-27,68,"East Chelsea - Manhattan",3426
+20240627,2024-06-27,132,"JFK Airport - Queens",6520
+20240627,2024-06-27,138,"LaGuardia Airport - Queens",4513
+20240627,2024-06-27,142,"Lincoln Square East - Manhattan",3899
+20240627,2024-06-27,161,"Midtown Center - Manhattan",7125
+20240627,2024-06-27,162,"Midtown East - Manhattan",4726
+20240627,2024-06-27,163,"Midtown North - Manhattan",3891
+20240627,2024-06-27,170,"Murray Hill - Manhattan",4290
+20240627,2024-06-27,186,"Penn Station/Madison Sq West - Manhattan",3857
+20240627,2024-06-27,230,"Times Sq/Theatre District - Manhattan",4401
+20240627,2024-06-27,234,"Union Sq - Manhattan",3747
+20240627,2024-06-27,236,"Upper East Side North - Manhattan",4895
+20240627,2024-06-27,237,"Upper East Side South - Manhattan",5944
+20240627,2024-06-27,239,"Upper West Side South - Manhattan",3178
+20240628,2024-06-28,48,"Clinton East - Manhattan",3135
+20240628,2024-06-28,68,"East Chelsea - Manhattan",3050
+20240628,2024-06-28,132,"JFK Airport - Queens",5623
+20240628,2024-06-28,138,"LaGuardia Airport - Queens",3585
+20240628,2024-06-28,142,"Lincoln Square East - Manhattan",3442
+20240628,2024-06-28,161,"Midtown Center - Manhattan",4640
+20240628,2024-06-28,162,"Midtown East - Manhattan",3316
+20240628,2024-06-28,163,"Midtown North - Manhattan",2952
+20240628,2024-06-28,170,"Murray Hill - Manhattan",3211
+20240628,2024-06-28,186,"Penn Station/Madison Sq West - Manhattan",3349
+20240628,2024-06-28,230,"Times Sq/Theatre District - Manhattan",3440
+20240628,2024-06-28,234,"Union Sq - Manhattan",3033
+20240628,2024-06-28,236,"Upper East Side North - Manhattan",4090
+20240628,2024-06-28,237,"Upper East Side South - Manhattan",4540
+20240628,2024-06-28,239,"Upper West Side South - Manhattan",3056
+20240629,2024-06-29,48,"Clinton East - Manhattan",3710
+20240629,2024-06-29,68,"East Chelsea - Manhattan",3287
+20240629,2024-06-29,132,"JFK Airport - Queens",5089
+20240629,2024-06-29,138,"LaGuardia Airport - Queens",2039
+20240629,2024-06-29,142,"Lincoln Square East - Manhattan",3232
+20240629,2024-06-29,161,"Midtown Center - Manhattan",3708
+20240629,2024-06-29,162,"Midtown East - Manhattan",2707
+20240629,2024-06-29,163,"Midtown North - Manhattan",2539
+20240629,2024-06-29,170,"Murray Hill - Manhattan",2754
+20240629,2024-06-29,186,"Penn Station/Madison Sq West - Manhattan",3016
+20240629,2024-06-29,230,"Times Sq/Theatre District - Manhattan",3309
+20240629,2024-06-29,234,"Union Sq - Manhattan",2926
+20240629,2024-06-29,236,"Upper East Side North - Manhattan",2779
+20240629,2024-06-29,237,"Upper East Side South - Manhattan",3369
+20240629,2024-06-29,239,"Upper West Side South - Manhattan",2489
+20240630,2024-06-30,48,"Clinton East - Manhattan",3598
+20240630,2024-06-30,68,"East Chelsea - Manhattan",2933
+20240630,2024-06-30,132,"JFK Airport - Queens",6020
+20240630,2024-06-30,138,"LaGuardia Airport - Queens",2662
+20240630,2024-06-30,142,"Lincoln Square East - Manhattan",2413
+20240630,2024-06-30,161,"Midtown Center - Manhattan",3003
+20240630,2024-06-30,162,"Midtown East - Manhattan",2480
+20240630,2024-06-30,163,"Midtown North - Manhattan",2202
+20240630,2024-06-30,170,"Murray Hill - Manhattan",2352
+20240630,2024-06-30,186,"Penn Station/Madison Sq West - Manhattan",3334
+20240630,2024-06-30,230,"Times Sq/Theatre District - Manhattan",3168
+20240630,2024-06-30,234,"Union Sq - Manhattan",1324
+20240630,2024-06-30,236,"Upper East Side North - Manhattan",2282
+20240630,2024-06-30,237,"Upper East Side South - Manhattan",2455
+20240630,2024-06-30,239,"Upper West Side South - Manhattan",2348

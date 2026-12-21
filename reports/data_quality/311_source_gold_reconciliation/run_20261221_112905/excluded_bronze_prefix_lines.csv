@@ -1,0 +1,4 @@
+"line_number","line_content","disposition"
+1,"Get-ChildItem .\R -Recurse -File |","REMOVED_IN_RECOVERED_COPY"
+2,"    Where-Object { $_.Name -match ""key|coverage|quality"" } |","REMOVED_IN_RECOVERED_COPY"
+3,"    Select-Object FullName""request_date"",""borough"",""total_requests"",""closed_requests""","REMOVED_IN_RECOVERED_COPY"

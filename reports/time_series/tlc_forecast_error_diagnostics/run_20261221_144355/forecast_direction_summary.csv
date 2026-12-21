@@ -1,0 +1,17 @@
+"model","forecast_direction","observations"
+"ARIMA_Nonseasonal","Overforecast",24
+"ARIMA_Weekly_Seasonal","Overforecast",25
+"ETS","Overforecast",22
+"Naive","Overforecast",12
+"Seasonal_Naive","Overforecast",26
+"Weekday_ARIMA_Errors","Overforecast",24
+"Weekday_Mean","Overforecast",23
+"Weekday_Trend_Regression","Overforecast",24
+"ARIMA_Nonseasonal","Underforecast",18
+"ARIMA_Weekly_Seasonal","Underforecast",17
+"ETS","Underforecast",20
+"Naive","Underforecast",30
+"Seasonal_Naive","Underforecast",16
+"Weekday_ARIMA_Errors","Underforecast",18
+"Weekday_Mean","Underforecast",19
+"Weekday_Trend_Regression","Underforecast",18

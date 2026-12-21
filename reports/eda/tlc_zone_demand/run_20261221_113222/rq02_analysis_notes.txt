@@ -1,0 +1,25 @@
+RQ02 - TLC ZONE-LEVEL DEMAND EDA
+Run timestamp: 20261221_113222
+Calendar start: 2024-04-01
+Calendar end: 2024-06-30
+Calendar days: 91
+Zone dimension rows: 265
+Observed zone-date records: 21196
+Expected zone-date combinations: 24115
+Unobserved zone-date combinations: 2919
+NYC zone fact records: 20923
+NYC total trips: 10735497
+Top NYC zone: Upper East Side South
+Top NYC zone borough: Manhattan
+Top NYC zone total trips: 507945
+
+METHOD NOTES:
+- Zone ranking uses observed trip_count sums.
+- Active-day averages use dates with a fact record.
+- Calendar-day averages divide total trips by all 91 calendar days.
+- Missing zone-date combinations are not assumed to be validated zero records.
+- Zero completion in heatmaps and borough daily grids is a visualization assumption for absent fact combinations.
+- Borough analysis includes the five NYC boroughs only.
+- Non-NYC geography records are reported separately.
+- avg_fare and avg_trip_distance are not interpreted in this demand analysis.
+- This is descriptive exploratory analysis; no causal claims are made.

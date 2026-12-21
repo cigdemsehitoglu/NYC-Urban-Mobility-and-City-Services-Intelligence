@@ -1,0 +1,17 @@
+RQ02 - ZONE DEMAND CONCENTRATION
+Run: 20261221_114113
+NYC zones: 262
+Total NYC trips: 10735497
+Gini coefficient: 0.8514
+HHI: 251.82
+Zones accounting for 80% of trips: 31
+
+METHOD NOTES:
+- Only zones classified as NYC_BOROUGH are included in NYC concentration metrics.
+- Zone rankings use observed fact trip counts.
+- Missing zone-date combinations are not imputed as zero observations.
+- Monthly grid zeroes are used only for calculating descriptive monthly shares and rankings.
+- IQR flags are descriptive high-demand review candidates, not data errors.
+- Gini and HHI describe concentration, not causal mechanisms.
+- EWR, outside NYC and UNKNOWN records are kept separate.
+- No inferential tests or causal claims were performed.

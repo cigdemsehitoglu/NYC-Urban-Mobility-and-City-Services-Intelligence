@@ -1,0 +1,6 @@
+"borough_key","borough","zones_with_observations","borough_total_trips","mean_trips_per_zone","median_trips_per_zone","sd_trips_per_zone","q1_trips_per_zone","q3_trips_per_zone","min_trips_per_zone","max_trips_per_zone"
+"MANHATTAN","Manhattan",67,9551441,142558.820895522,113474,133410.01594162,21195.5,226933.5,2,507945
+"QUEENS","Queens",69,993372,14396.6956521739,826,71832.2730416662,323,2414,11,487037
+"BROOKLYN","Brooklyn",61,156338,2562.91803278689,1630,2332.0371301724,771,3591,18,8957
+"BRONX","Bronx",43,33906,788.511627906977,682,651.062222616791,493.5,974,2,3627
+"STATEN ISLAND","Staten Island",18,440,24.4444444444444,11.5,34.0626105562756,6,28,1,149

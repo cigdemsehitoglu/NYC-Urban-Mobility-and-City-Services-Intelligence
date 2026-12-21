@@ -1,0 +1,5 @@
+"zone_id","borough","borough_key","zone_name","service_zone","geography_type"
+99,"Staten Island","STATEN ISLAND","Freshkills Park","Boro Zone","NYC_BOROUGH"
+103,"Manhattan","MANHATTAN","Governor's Island/Ellis Island/Liberty Island","Yellow Zone","NYC_BOROUGH"
+104,"Manhattan","MANHATTAN","Governor's Island/Ellis Island/Liberty Island","Yellow Zone","NYC_BOROUGH"
+110,"Staten Island","STATEN ISLAND","Great Kills Park","Boro Zone","NYC_BOROUGH"

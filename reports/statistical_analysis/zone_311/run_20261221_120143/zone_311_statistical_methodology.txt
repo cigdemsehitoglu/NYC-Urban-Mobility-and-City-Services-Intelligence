@@ -1,0 +1,14 @@
+STATISTICAL ANALYSIS - ZONE AND 311 PROFILES
+Run: 20261221_120143
+
+METHODS:
+- Zone profile statistics use observed NYC zone-day records.
+- Borough zone distributions summarize 91-day zone totals.
+- Zones without fact observations are separately listed.
+- 311 daily distributions use observed borough-day records.
+- Unspecified remains a separate category.
+- Weighted closure rate is total closed divided by total requests.
+- Daily closure rate median is reported separately.
+- No missing borough-date combinations are imputed.
+- No formal hypothesis tests were performed.
+- Descriptive statistics do not establish causality.

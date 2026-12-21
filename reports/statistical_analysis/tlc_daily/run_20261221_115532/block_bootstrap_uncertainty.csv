@@ -1,0 +1,3 @@
+"statistic","point_estimate","lower_95_pct","upper_95_pct","bootstrap_replicates","block_length_days"
+"MEAN",118431.956043956,114528.46510989,121796.126373626,2000,7
+"MEDIAN",120618,117269,123884,2000,7

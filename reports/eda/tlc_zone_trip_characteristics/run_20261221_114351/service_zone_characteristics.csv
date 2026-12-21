@@ -1,0 +1,4 @@
+"service_zone","zone_count","observed_zone_days","total_trips","median_zone_day_distance","median_valid_zone_day_fare","negative_fare_days"
+"Yellow Zone",53,4731,9308434,2.47166826462128,16.1539534883721,0
+"Airports",2,182,841440,12.8634227773301,52.4033134693986,0
+"Boro Zone",203,16010,585623,6.04104278074866,30.2524675324675,17

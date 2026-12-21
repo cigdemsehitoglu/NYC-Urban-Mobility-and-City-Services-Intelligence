@@ -1,0 +1,4 @@
+"precipitation_group","observed_days","mean_precipitation_mm","mean_daily_tlc_trips","median_daily_tlc_trips","mean_daily_nyc_zone_trips","mean_daily_311_requests"
+"Dry (0 mm)",57,0,115906.140350877,117269,115454.298245614,9779.50877192982
+"Higher precipitation",19,11.6157894736842,125328.157894737,127473,124842.947368421,8771.31578947369
+"Wet up to IQR fence",15,1.02666666666667,119294.866666667,121929,118839.066666667,8923.53333333333

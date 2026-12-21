@@ -1,0 +1,35 @@
+CORE HYPOTHESIS TESTING
+Run: 20261221_120341
+
+H1:
+- Thirteen complete weeks are compared using paired weekly weekday and weekend means.
+- Shapiro-Wilk is a diagnostic for paired differences.
+- Paired t-test and paired Wilcoxon results are both retained.
+- The primary test is selected using the paired-difference normality diagnostic.
+
+H2:
+- Wet-day indicator is precipitation greater than zero.
+- Regression controls for weekday, month and maximum temperature.
+- Standard errors use a Newey-West Bartlett HAC estimator with maximum lag 7.
+
+H3:
+- 311 predictor is measured per 1,000 observed requests.
+- The one incomplete 311 borough-coverage date is excluded.
+- Regression controls for weekday, month, precipitation and maximum temperature.
+- Standard errors use Newey-West HAC with maximum lag 7.
+
+H4:
+- Friedman test compares five major boroughs using thirteen matched weekly totals.
+- Pairwise comparisons use matched weekly Wilcoxon signed-rank tests.
+- Pairwise p-values are adjusted using Benjamini-Hochberg.
+
+MULTIPLE TESTING:
+- Benjamini-Hochberg adjustment is applied across the four primary hypotheses.
+
+LIMITATIONS:
+- The study period contains one 91-day quarter.
+- Results are observational and do not establish causal effects.
+- HAC inference depends on the chosen maximum lag.
+- Thirteen weekly blocks provide limited power.
+- Borough counts are not normalized by population or service exposure.
+- No A/B test or randomized experiment was conducted.

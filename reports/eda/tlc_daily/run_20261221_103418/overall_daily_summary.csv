@@ -1,0 +1,2 @@
+"observation_days","total_trips_q2","mean_daily_trips","median_daily_trips","sd_daily_trips","min_daily_trips","q1_daily_trips","q3_daily_trips","max_daily_trips","cv_daily_trips_pct"
+91,10777308,118431.956043956,120618,14628.8625166614,72579,107854,130945,143801,12.3521243803757

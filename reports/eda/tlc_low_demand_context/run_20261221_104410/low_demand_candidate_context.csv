@@ -1,0 +1,6 @@
+"calendar_date","day_name","total_trips","taxi_weekday_median","taxi_deviation_vs_weekday_median_pct","precipitation_mm","precipitation_percentile","max_temperature_c","min_temperature_c","temperature_range_c","total_requests","weekday_311_median","requests_vs_weekday_median_pct","closed_requests","closure_rate_pct","holiday_context","is_federal_holiday","anomaly_reason"
+2024-05-25,"Saturday",90098,130704,-31.0671440812829,0,0,27.2,18.9,8.3,8425,8169,3.13379850654916,8291,98.4094955489614,"Memorial Day weekend",FALSE,"WEEKDAY_IQR_AND_MAD"
+2024-05-26,"Sunday",85651,105839,-19.0742542918962,0,0,27.8,18.3,9.5,8884,8880,0.0450450450450557,8761,98.6154885186853,"Memorial Day weekend",FALSE,"WEEKDAY_IQR"
+2024-05-27,"Monday",72579,101058,-28.1808466425221,24.4,0.988888888888889,22.8,18.9,3.9,7055,9921,-28.8882169136176,6913,97.9872430900071,"Memorial Day",TRUE,"GLOBAL_IQR_AND_WEEKDAY_IQR"
+2024-06-19,"Wednesday",103078,126607,-18.5842804900203,0,0,31.7,22.2,9.5,9188,9553,-3.82078928085419,9010,98.062690465825,"Juneteenth",TRUE,"WEEKDAY_IQR"
+2024-06-29,"Saturday",109627,130704,-16.1257497857755,1.5,0.755555555555556,26.1,18.9,7.2,9348,8169,14.4326110907088,9170,98.0958493795464,"No listed holiday context",FALSE,"WEEKDAY_MAD"

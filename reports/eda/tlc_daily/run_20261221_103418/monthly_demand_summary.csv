@@ -1,0 +1,4 @@
+"month","month_name","observed_days","total_trips_month","mean_daily_trips","median_daily_trips","sd_daily_trips","min_daily_trips","max_daily_trips"
+4,"April",30,3514295,117143.166666667,118580,15065.1015357219,90393,142640
+5,"May",31,3723843,120123.967741935,121929,16541.7647738159,72579,143801
+6,"June",30,3539170,117972.333333333,119323,12211.8484362477,91545,142060

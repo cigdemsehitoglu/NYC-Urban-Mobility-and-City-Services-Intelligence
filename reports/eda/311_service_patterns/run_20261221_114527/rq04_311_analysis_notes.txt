@@ -1,0 +1,16 @@
+RQ04 - NYC 311 BOROUGH AND SERVICE PATTERNS
+Run: 20261221_114527
+Calendar days: 91
+Observed date-borough pairs: 545
+Missing date-borough pairs: 1
+
+METHOD NOTES:
+- Unit of analysis is the borough-day record.
+- Borough summaries use observed source records.
+- The missing 2024-04-03 UNSPECIFIED pair is not converted to zero.
+- Daily city-wide totals aggregate the borough records observed on each date.
+- Closed-request share is calculated as total closed divided by total requests.
+- Borough closure shares are weighted by request volume.
+- A closed request in this aggregate is not interpreted as a measure of service quality.
+- No causal claims or inferential tests are made.
+- Gold source records are not modified.

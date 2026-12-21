@@ -1,0 +1,7 @@
+"fold","model","MAE"
+1,"Naive",13875.5714285714
+2,"Weekday_ARIMA_Errors",4723.51813743522
+3,"Weekday_ARIMA_Errors",7295.47173081354
+4,"Weekday_Trend_Regression",4440.49387755101
+5,"Seasonal_Naive",5754.14285714286
+6,"ETS",10230.3991181545
