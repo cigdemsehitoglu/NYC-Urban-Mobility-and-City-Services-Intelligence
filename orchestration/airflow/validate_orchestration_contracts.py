@@ -4,6 +4,7 @@ This is a static/local contract check. It does not execute ETL, dbt, or Airflow.
 """
 from __future__ import annotations
 
+import argparse
 import ast
 import os
 import re
@@ -138,6 +139,19 @@ def _check_schedule_and_retries(source: str, retries: int) -> list[str]:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Validate NYC Airflow orchestration contracts."
+    )
+    parser.add_argument(
+        "--skip-gold-inventory",
+        action="store_true",
+        help=(
+            "Skip local Gold Parquet presence checks when generated "
+            "data is unavailable, such as in GitHub Actions."
+        ),
+    )
+    args = parser.parse_args()
+
     failures: list[str] = []
     print("ORCHESTRATION CONTRACT VALIDATION (STATIC; NO TASK EXECUTION)")
     print(f"Project root: {ROOT}")
@@ -154,20 +168,33 @@ def main() -> int:
         if not ok:
             failures.append(f"Missing required project file: {path}")
 
-    gold_dir = ROOT / "data/gold/nyc_mobility_services_q2_2024"
-    gold_files = (
-        "dim_date.parquet",
-        "dim_zone.parquet",
-        "dim_borough.parquet",
-        "fact_tlc_daily.parquet",
-        "fact_tlc_zone_daily.parquet",
-        "fact_311_daily_borough.parquet",
-        "fact_weather_daily.parquet",
-    )
-    missing_gold = [name for name in gold_files if not (gold_dir / name).is_file()]
-    print(f"{'PASS' if not missing_gold else 'FAIL'} | Q2 Gold source inventory | {len(gold_files) - len(missing_gold)}/{len(gold_files)}")
-    if missing_gold:
-        failures.append(f"Missing Q2 Gold sources: {missing_gold}")
+    if args.skip_gold_inventory:
+        print(
+            "SKIP | Q2 Gold source inventory | "
+            "generated Parquet files are excluded from CI checkout"
+        )
+    else:
+        gold_dir = ROOT / "data/gold/nyc_mobility_services_q2_2024"
+        gold_files = (
+            "dim_date.parquet",
+            "dim_zone.parquet",
+            "dim_borough.parquet",
+            "fact_tlc_daily.parquet",
+            "fact_tlc_zone_daily.parquet",
+            "fact_311_daily_borough.parquet",
+            "fact_weather_daily.parquet",
+        )
+        missing_gold = [
+            name for name in gold_files
+            if not (gold_dir / name).is_file()
+        ]
+        print(
+            f"{'PASS' if not missing_gold else 'FAIL'} | "
+            f"Q2 Gold source inventory | "
+            f"{len(gold_files) - len(missing_gold)}/{len(gold_files)}"
+        )
+        if missing_gold:
+            failures.append(f"Missing Q2 Gold sources: {missing_gold}")
 
     for filename, spec in DAG_SPECS.items():
         path = DAGS_DIR / filename

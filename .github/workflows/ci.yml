@@ -50,4 +50,4 @@ jobs:
         run: python orchestration/airflow/validate_airflow_dags_static.py
 
       - name: Validate orchestration contracts
-        run: python orchestration/airflow/validate_orchestration_contracts.py
+        run: python orchestration/airflow/validate_orchestration_contracts.py --skip-gold-inventory
