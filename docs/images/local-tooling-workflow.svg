@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="700" viewBox="0 0 1500 700" role="img" aria-labelledby="title desc">
+<title id="title">NYC project local database and developer tools</title>
+<desc id="desc">Three distinct local tool roles: PostgreSQL for relational SQL work, RStudio Desktop with R for statistical analysis, and Google Cloud CLI for secure local access to BigQuery.</desc>
+<defs>
+  <style>
+    .h{font:700 30px Arial,sans-serif;fill:#10243f}.sub{font:400 16px Arial,sans-serif;fill:#4b5c70}.label{font:700 13px Arial,sans-serif;letter-spacing:1.2px}.name{font:700 27px Arial,sans-serif;fill:#152b46}.body{font:400 16px Arial,sans-serif;fill:#24364b}.small{font:400 13px Arial,sans-serif;fill:#58687b}.chip{font:700 13px Arial,sans-serif;fill:#17324f}
+  </style>
+</defs>
+<rect width="1500" height="700" fill="#ffffff"/>
+<text x="56" y="62" class="h">LOCAL DATABASE, ANALYSIS &amp; CLOUD ACCESS TOOLS</text>
+<text x="58" y="94" class="sub">Three supporting tools with separate responsibilities in the NYC project — not interchangeable processing engines.</text>
+<g transform="translate(55 135)">
+  <rect x="0" y="0" width="440" height="430" rx="18" fill="#ffffff" stroke="#cbd7e4" stroke-width="2"/>
+  <rect x="0" y="0" width="440" height="68" rx="18" fill="#eaf2ff"/><path d="M0 48H440V68H0Z" fill="#eaf2ff"/>
+  <circle cx="48" cy="34" r="20" fill="#4169e1"/><ellipse cx="48" cy="25" rx="11" ry="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M37 25v17c0 7 22 7 22 0V25M37 33c0 7 22 7 22 0" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="82" y="42" class="name">PostgreSQL</text>
+  <text x="28" y="106" class="label" fill="#4169e1">RELATIONAL DATABASE</text>
+  <text x="28" y="145" class="body">Why it was used</text>
+  <text x="42" y="176" class="small">• Persistent relational schemas and tables</text>
+  <text x="42" y="203" class="small">• SQL joins, constraints and transactions</text>
+  <text x="42" y="230" class="small">• A separate RDBMS role beside DuckDB</text>
+  <line x1="28" y1="258" x2="412" y2="258" stroke="#e1e8f0"/>
+  <text x="28" y="292" class="body">Project role</text>
+  <text x="42" y="324" class="small">Local relational SQL environment for database</text>
+  <text x="42" y="347" class="small">operations and inspection. Not the annual TLC</text>
+  <text x="42" y="370" class="small">Parquet ETL engine or Gold storage layer.</text>
+  <rect x="28" y="390" width="190" height="26" rx="13" fill="#edf3ff"/><text x="43" y="408" class="chip">Local relational SQL</text>
+</g>
+<g transform="translate(530 135)">
+  <rect x="0" y="0" width="440" height="430" rx="18" fill="#ffffff" stroke="#cbd7e4" stroke-width="2"/>
+  <rect x="0" y="0" width="440" height="68" rx="18" fill="#edf8f3"/><path d="M0 48H440V68H0Z" fill="#edf8f3"/>
+  <circle cx="48" cy="34" r="20" fill="#4b9b72"/><text x="36" y="42" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#fff">R</text>
+  <text x="82" y="42" class="name">RStudio Desktop + R</text>
+  <text x="28" y="106" class="label" fill="#3b8c65">STATISTICAL ANALYSIS IDE</text>
+  <text x="28" y="145" class="body">Why it was used</text>
+  <text x="42" y="176" class="small">• Dedicated R editor, console and plots</text>
+  <text x="42" y="203" class="small">• Reproducible script-based analysis</text>
+  <text x="42" y="230" class="small">• Manage analysis sessions and packages</text>
+  <line x1="28" y1="258" x2="412" y2="258" stroke="#e1e8f0"/>
+  <text x="28" y="292" class="body">Project role</text>
+  <text x="42" y="324" class="small">R 4.6.2 executes EDA, statistical and</text>
+  <text x="42" y="347" class="small">hypothesis-testing work, plus time-series</text>
+  <text x="42" y="370" class="small">analysis across the repository's R/ folders.</text>
+  <rect x="28" y="390" width="160" height="26" rx="13" fill="#edf8f3"/><text x="43" y="408" class="chip">R scripts + reports</text>
+</g>
+<g transform="translate(1005 135)">
+  <rect x="0" y="0" width="440" height="430" rx="18" fill="#ffffff" stroke="#cbd7e4" stroke-width="2"/>
+  <rect x="0" y="0" width="440" height="68" rx="18" fill="#edf4ff"/><path d="M0 48H440V68H0Z" fill="#edf4ff"/>
+  <circle cx="48" cy="34" r="20" fill="#4285f4"/><path d="M37 38l8-10 7 7 8-12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="82" y="42" class="name">Google Cloud CLI</text>
+  <text x="28" y="106" class="label" fill="#4285f4">WINDOWS CLOUD ACCESS</text>
+  <text x="28" y="145" class="body">Why it was used</text>
+  <text x="42" y="176" class="small">• Set local project context and authentication</text>
+  <text x="42" y="203" class="small">• Provide ADC to Python / warehouse tooling</text>
+  <text x="42" y="230" class="small">• Avoid credential files in the repository</text>
+  <line x1="28" y1="258" x2="412" y2="258" stroke="#e1e8f0"/>
+  <text x="28" y="292" class="body">Project role</text>
+  <text x="42" y="324" class="small">Local gcloud CLI accesses BigQuery project</text>
+  <text x="42" y="347" class="small">nyc-mobility-intel-2026 and validates dataset</text>
+  <text x="42" y="370" class="small">metadata through read-only API requests.</text>
+  <rect x="28" y="390" width="190" height="26" rx="13" fill="#edf4ff"/><text x="43" y="408" class="chip">gcloud + ADC</text>
+</g>
+<rect x="55" y="592" width="1390" height="60" rx="14" fill="#f6f8fb" stroke="#d9e2ec"/>
+<text x="82" y="628" class="body" font-weight="700">Role boundaries:</text>
+<text x="222" y="628" class="small">PostgreSQL = relational SQL  •  DuckDB = local Parquet analytics / ETL  •  Snowflake &amp; BigQuery = cloud warehouses  •  RStudio = IDE  •  gcloud = local CLI / authentication</text>
+<text x="58" y="680" class="small">Implementation note: no PostgreSQL version, database name, table inventory, or row total is asserted without a matching validation artifact.</text>
+</svg>

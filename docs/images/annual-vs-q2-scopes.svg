@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760" role="img" aria-labelledby="t d">
+<title id="t">Two distinct data scopes</title><desc id="d">Annual Yellow Taxi engineering and integrated Q2 2024 city intelligence are shown as separate scopes.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091321"/><stop offset="1" stop-color="#152A42"/></linearGradient></defs><rect width="1600" height="760" rx="28" fill="url(#bg)"/>
+<text x="70" y="80" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="800" fill="#F4F7FB">TWO DATA SCOPES — ONE PROJECT</text>
+<text x="72" y="118" font-family="Inter,Arial,sans-serif" font-size="17" fill="#A9B7C9">Related engineering and analytics tracks, with separate time windows and separate row-count definitions.</text>
+<rect x="70" y="165" width="700" height="475" rx="24" fill="#16283F" stroke="#F7C948" stroke-width="2"/>
+<rect x="830" y="165" width="700" height="475" rx="24" fill="#142D3D" stroke="#55D6C2" stroke-width="2"/>
+<g font-family="Inter,Arial,sans-serif">
+  <text x="110" y="215" font-size="14" font-weight="700" letter-spacing="1.5" fill="#F7C948">TRACK A · ANNUAL ENGINEERING</text>
+  <text x="110" y="260" font-size="30" font-weight="800" fill="#F4F7FB">Yellow Taxi 2024</text>
+  <text x="110" y="295" font-size="16" fill="#A9B7C9">12 monthly TLC source partitions</text>
+  <g transform="translate(110 330)"><rect x="0" y="0" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="31" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M01</text><rect x="78" y="0" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="109" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M02</text><rect x="156" y="0" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="187" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M03</text><rect x="234" y="0" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="265" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M04</text><rect x="312" y="0" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="343" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M05</text><rect x="390" y="0" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="421" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M06</text><rect x="0" y="55" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="31" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M07</text><rect x="78" y="55" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="109" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M08</text><rect x="156" y="55" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="187" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M09</text><rect x="234" y="55" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="265" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M10</text><rect x="312" y="55" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="343" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M11</text><rect x="390" y="55" width="62" height="36" rx="8" fill="#2F3F50" stroke="#8A7743"/><text x="421" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#F7C948">M12</text></g>
+  <rect x="110" y="455" width="620" height="145" rx="16" fill="#0D1A2A" stroke="#384F68"/>
+  <text x="138" y="490" font-size="13" font-weight="700" letter-spacing="1.2" fill="#A9B7C9">RECORDED ANNUAL PROCESSING BALANCE</text>
+  <text x="138" y="533" font-size="27" font-weight="800" fill="#F4F7FB">41,169,720</text><text x="138" y="558" font-size="14" fill="#A9B7C9">Input records</text>
+  <text x="360" y="533" font-size="27" font-weight="800" fill="#7BD88F">41,155,980</text><text x="360" y="558" font-size="14" fill="#A9B7C9">Accepted</text>
+  <text x="590" y="533" font-size="27" font-weight="800" fill="#FF9D66">13,740</text><text x="590" y="558" font-size="14" fill="#A9B7C9">Rejected</text>
+  <text x="110" y="615" font-size="13" fill="#A9B7C9">DuckDB/PyArrow baseline · Spark parity · Deequ annual validation</text>
+
+  <text x="870" y="215" font-size="14" font-weight="700" letter-spacing="1.5" fill="#55D6C2">TRACK B · INTEGRATED ANALYTICS</text>
+  <text x="870" y="260" font-size="30" font-weight="800" fill="#F4F7FB">Q2 2024 City Intelligence</text>
+  <text x="870" y="295" font-size="16" fill="#A9B7C9">1 April – 30 June 2024 · 91 calendar days</text>
+  <g transform="translate(870 340)">
+    <rect x="0" y="0" width="180" height="76" rx="14" fill="#2D3440" stroke="#F7C948"/><text x="22" y="31" font-size="14" font-weight="700" fill="#F7C948">TLC</text><text x="22" y="55" font-size="13" fill="#F4F7FB">Mobility</text>
+    <rect x="205" y="0" width="180" height="76" rx="14" fill="#203B3F" stroke="#55D6C2"/><text x="227" y="31" font-size="14" font-weight="700" fill="#55D6C2">NYC 311</text><text x="227" y="55" font-size="13" fill="#F4F7FB">City services</text>
+    <rect x="410" y="0" width="180" height="76" rx="14" fill="#1D334B" stroke="#70A7FF"/><text x="432" y="31" font-size="14" font-weight="700" fill="#70A7FF">NOAA</text><text x="432" y="55" font-size="13" fill="#F4F7FB">Weather</text>
+  </g>
+  <rect x="870" y="455" width="620" height="145" rx="16" fill="#0D1A2A" stroke="#384F68"/>
+  <text x="898" y="490" font-size="13" font-weight="700" letter-spacing="1.2" fill="#A9B7C9">Q2 GOLD DATA PRODUCT INVENTORY</text>
+  <text x="898" y="533" font-size="31" font-weight="800" fill="#F4F7FB">7</text><text x="898" y="558" font-size="14" fill="#A9B7C9">Parquet datasets</text>
+  <text x="1080" y="533" font-size="31" font-weight="800" fill="#55D6C2">22,285</text><text x="1080" y="558" font-size="14" fill="#A9B7C9">Combined table rows</text>
+  <text x="1300" y="533" font-size="31" font-weight="800" fill="#70A7FF">48</text><text x="1300" y="558" font-size="14" fill="#A9B7C9">Columns</text>
+  <text x="870" y="615" font-size="13" fill="#A9B7C9">Date / zone / borough dimensions · taxi / 311 / weather facts</text>
+</g>
+<rect x="220" y="682" width="1160" height="46" rx="14" fill="#382C21" stroke="#FF9D66"/><text x="800" y="711" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" fill="#FFE0BB">KEEP THE SCOPES SEPARATE — ANNUAL TLC RECORDS ARE NOT Q2 GOLD ROW COUNTS</text>
+</svg>

@@ -1,5 +1,17 @@
 # NYC Urban Mobility & City Services Intelligence
 
+<!-- NYC_PROJECT_ACTION_BUTTONS_START -->
+<p align="center">
+  <a href="https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/OPEN-LIVE_STREAMLIT_APP-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Live Streamlit App" />
+  </a>
+  &nbsp;
+  <a href="https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/OPEN-BUSINESS_INTERVIEW_STUDIO-173B65?style=for-the-badge&logo=streamlit&logoColor=white" alt="Open Business Interview Studio" />
+  </a>
+</p>
+<!-- NYC_PROJECT_ACTION_BUTTONS_END -->
+
 ## Detailed Technical Architecture, Engineering Methodology, Implementation Evidence & Delivery Guide
 
 *A completed end-to-end urban data engineering, analytical research, cloud warehousing, business intelligence, and interactive portfolio project.*
@@ -68,7 +80,7 @@ The delivered project includes:
 | Product | Delivery state | Destination |
 |---|---|---|
 | GitHub source repository | Public repository exists; current curated release changes still require reviewed publication | [GitHub repository](https://github.com/cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence) |
-| Streamlit application | Built and locally validated; Community Cloud entrypoint and app-specific dependencies prepared | `streamlit_app/app.py` |
+| Streamlit application | Built and locally validated; Community Cloud entrypoint and app-specific dependencies prepared | `streamlit_app.py` |
 | Looker Studio dashboard | Published | [Open Looker Studio report](https://datastudio.google.com/s/udTVowoxys8) |
 | Tableau Public dashboard | Published | [Open Tableau Public workbook](https://public.tableau.com/views/NYC_Urban_Mobility_2024_twbx/02-TripEconomicsPaymentIntelligence?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) |
 | Metabase analytical package | Exported, portable, SQLite integrity checked; not a hosted public service | `data/exports/visualization/metabase/` |
@@ -1342,13 +1354,13 @@ It is not a substitute for the underlying reproducible scripts, warehouse models
 
 The Community Cloud entrypoint is:
 
-`streamlit_app/app.py`
+`streamlit_app.py`
 
 The entrypoint loads the main application implementation from the repository root while preserving the existing page modules.
 
 The application-specific dependency file is:
 
-`streamlit_app/requirements.txt`
+`requirements-streamlit.txt`
 
 The pinned application dependencies are:
 
@@ -1452,7 +1464,7 @@ python -m pip install -r streamlit_app\requirements.txt
 python -m streamlit run streamlit_app\app.py
 ```
 
-The entrypoint is intentionally inside `streamlit_app/` so that Community Cloud can use the app-specific `requirements.txt` without replacing the broader root engineering requirements. The app reads the reviewed repository assets through the project structure; local secrets and warehouse profiles are not required for the public portfolio pages.
+The Streamlit Community Cloud entrypoint is the repository-root file `streamlit_app.py`. Its app-specific dependencies are declared in the repository-root `requirements-streamlit.txt`, while the broader root `requirements.txt` supports the wider engineering environment. The public portfolio pages use reviewed repository assets and do not require local secrets or warehouse profiles.
 
 ## 20.9 Community Cloud publication procedure
 
@@ -1462,13 +1474,13 @@ The app is prepared for Streamlit Community Cloud. The deployment configuration 
 |---|---|
 | Repository | `cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence` |
 | Branch | `main` |
-| App file path | `streamlit_app/app.py` |
+| App file path | `streamlit_app.py` |
 | Python version | 3.12 |
-| Dependency file | `streamlit_app/requirements.txt` |
+| Dependency file | `requirements-streamlit.txt` |
 
-The public GitHub release must contain the reviewed app files before Cloud deployment. After deployment, the assigned `*.streamlit.app` address should be added to the root README and this detailed README only after the deployment dashboard confirms success and the public app loads.
+The deployed Streamlit application is publicly accessible at [Live Streamlit App](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/). The [Business Interview Studio](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio) is available as a dedicated application page.
 
-Until that final external step is complete, the accurate status is **built, locally validated, and deployment-ready**—not “live” or “deployed.”
+The application status is **published and publicly accessible**. This does not imply that local-only infrastructure or cloud warehouse experiments are deployed as services.
 
 ## 20.9 Application data and privacy boundary
 
