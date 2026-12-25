@@ -1,0 +1,112 @@
+[
+  {
+    "id":"BC-01","title":"Processing a 41-million-row annual trip population","role":"Data Engineering","scope":"Annual TLC 2024","status":"Implemented and validated to documented scope",
+    "context":"The annual Yellow Taxi scope required a repeatable way to process twelve monthly Parquet files while preserving rejected records and run-level traceability.",
+    "problem":"A one-off monolithic transformation would make reprocessing, recovery and quality review difficult across a large annual population.",
+    "approach":["Inventory all twelve monthly files and capture source metadata.","Use DuckDB and PyArrow for the active incremental Parquet workflow.","Apply explicit transformation and acceptance rules.","Write accepted and rejected outputs separately and retain manifests.","Validate row reconciliation, output integrity and rerun behaviour."],
+    "solution":"The recorded workflow processed 41,169,720 input rows, accepted 41,155,980 and rejected 13,740. Accepted/rejected outputs and run evidence are retained for inspection.",
+    "validation":"The project includes ETL recovery tests, runtime override tests, Parquet integrity checks and monitoring artifacts. A recorded monitoring snapshot reports 24/24 Parquet outputs passing integrity checks.",
+    "outcome":"The project moved from raw monthly inputs to a reproducible annual Silver layer with inspectable record disposition and run metadata.",
+    "limitations":"These are run-specific counts. A file-integrity pass is not proof that every business interpretation is correct. Annual Gold analysis excludes 56 accepted Silver rows outside the 2024 calendar window.",
+    "evidence":["scripts/etl/tlc_incremental_pipeline.py","reports/","data/silver/tlc/yellow_trips_2024_incremental_v1/"]
+  },
+  {
+    "id":"BC-02","title":"Keeping annual Silver and annual Gold populations reconciled","role":"Data Engineering · Data Quality","scope":"Annual TLC 2024","status":"Investigation boundary documented",
+    "context":"Silver accepted rows and the annual Gold analytical population serve different boundaries.",
+    "problem":"The accepted Silver population is 41,155,980 while the annual Gold analytical population is 41,155,924, a difference of 56 rows.",
+    "approach":["Keep the Silver accepted count and Gold analysis count as separate metrics.","Identify the 56 accepted rows outside the 2024 date scope.","Preserve those rows in a separate exception output.","Check date boundaries, special/null zones and grouping keys before assigning any additional cause.","Keep the reconciliation report versioned with the Gold build."],
+    "solution":"The 56 out-of-year accepted rows are separated from the 2024 Gold analysis population. The annual Gold count is 41,155,924.",
+    "validation":"The documented arithmetic reconciles 41,155,980 accepted Silver rows minus 56 out-of-year exceptions to 41,155,924 annual Gold trips.",
+    "outcome":"The annual reporting population is explicitly defined rather than silently equated with the complete Silver accepted population.",
+    "limitations":"Do not infer other causes for the count difference without a matching source-run and grain-level reconciliation.",
+    "evidence":["data/gold/tlc_annual_2024_v1/build_manifest.json","data/gold/tlc_annual_2024_v1/validation_report.json","data/silver/tlc/"]
+  },
+  {
+    "id":"BC-03","title":"Using Spark and Deequ as independent quality evidence","role":"Data Engineering · Data Quality","scope":"Annual TLC 2024","status":"Executed and validated to documented scope",
+    "context":"The active annual Silver ETL uses DuckDB and PyArrow. A separate Spark path was retained for cross-engine comparison and large-scale quality validation.",
+    "problem":"The project needed independent evidence that the annual data population and quality contracts behaved consistently beyond the active local ETL engine.",
+    "approach":["Run Spark processing/parity checks against the monthly annual population.","Compare Spark and DuckDB Parquet outputs at the defined row-multiset scope.","Run monthly Deequ quality contracts for all twelve months.","Aggregate the constraint results into a full-year summary.","Keep the Spark workstream labelled as validation, not as the active Silver ETL engine."],
+    "solution":"The recorded evidence reports 12/12 monthly parity checks passing and 384 Deequ constraints with zero failed constraints in the full-year run.",
+    "validation":"Versioned monthly JSON reports, parity output and the Deequ runner logs provide the evidence trail.",
+    "outcome":"The project demonstrates tool selection by purpose: DuckDB/PyArrow for the active incremental ETL, Spark/Deequ for independent comparison and quality work.",
+    "limitations":"The result is specific to the tested files, schemas, contracts and execution date; it does not make Spark the production ETL engine.",
+    "evidence":["scripts/spark/validation/","scripts/spark/quality/deequ/","reports/spark/duckdb_comparison/","reports/spark/deequ/"]
+  },
+  {
+    "id":"BC-04","title":"Designing a separate Q2 integrated Gold model","role":"Analytics Engineering","scope":"Integrated Q2 2024","status":"Implemented and validated locally",
+    "context":"The project needed a shared daily reporting layer that aligned taxi activity, city-service requests and weather observations for one quarter.",
+    "problem":"Annual TLC trip-level volumes could easily be confused with a smaller integrated Gold inventory containing dimensions and daily/zone aggregates.",
+    "approach":["Fix the study window at 1 April–30 June 2024 (91 days).","Build date, borough and taxi-zone dimensions.","Create date-level taxi and weather facts and date-by-borough 311 facts.","Create a date-by-zone taxi fact for geographic drill-down.","Document each table's grain and validate row counts and relationships."],
+    "solution":"The Q2 Gold layer contains seven datasets and 22,285 rows: dim_borough (6), dim_date (91), dim_zone (265), fact_311_daily_borough (545), fact_tlc_daily (91), fact_tlc_zone_daily (21,196) and fact_weather_daily (91).",
+    "validation":"The evidence package contains Gold manifests, independent validation reports, dimension relationship checks and dbt source/model tests.",
+    "outcome":"A compact integrated analytical model supports quarter-specific borough, daily mobility, zone and weather questions.",
+    "limitations":"The 22,285 rows are not trip-level annual records. The 311 fact is date-by-borough, not complaint-category detail.",
+    "evidence":["data/gold/nyc_mobility_services_q2_2024/gold_build_manifest.json","data/gold/nyc_mobility_services_q2_2024/gold_validation.json","dbt/models/"]
+  },
+  {
+    "id":"BC-05","title":"Structuring dbt models for three warehouse targets","role":"Analytics Engineering · Data Engineering","scope":"Q2 2024","status":"Validated with target-specific snapshots",
+    "context":"The integrated Gold data needed consistent staging, intermediate transformations and stakeholder-facing marts across local DuckDB and cloud warehouse targets.",
+    "problem":"Without explicit model layers and tests, source typing, business logic and mart grain could drift between targets.",
+    "approach":["Declare seven sources in dbt.","Normalize seven staging models.","Enrich four intermediate models.","Publish three marts for daily mobility/weather, borough 311 service and zone activity.","Run tests per target and compare the outputs at the exact level validated."],
+    "solution":"The recorded dbt project contains 14 models: 7 staging, 4 intermediate and 3 marts, with 7 sources.",
+    "validation":"Historical snapshots show 34-test runs for earlier targets; the later BigQuery test-only run on 23 December 2026 records 35/35 PASS. Each count is shown with its run/target context.",
+    "outcome":"The project exposes an understandable transformation lineage and testable analytical contracts.",
+    "limitations":"A dbt test is not a dbt run/build. BigQuery's latest 35/35 result is a test-only run and does not imply new warehouse writes.",
+    "evidence":["dbt/dbt_project.yml","dbt/models/","reports/warehouse_validation/bigquery/20261223T183736Z/","reports/warehouse_validation/"]
+  },
+  {
+    "id":"BC-06","title":"Reconciling Q2 Gold files into Snowflake","role":"Data Engineering · Cloud Data","scope":"Q2 2024","status":"Validated to documented load scope",
+    "context":"The seven Q2 Gold Parquet products were transferred into Snowflake Landing for warehouse transformation work.",
+    "problem":"A cloud load needs evidence that files arrived intact and row counts reconcile with the source products.",
+    "approach":["Use the curated seven-file Q2 Gold set as the transfer population.","Capture SHA-256 hashes before/after the round trip.","Load the seven products into Snowflake Landing.","Compare source and target row counts.","Retain the ingestion audit and access/warehouse context."],
+    "solution":"The recorded Snowflake load contains seven Landing tables and 22,285 rows, with 7/7 SHA-256 round-trip checks and zero row-count delta.",
+    "validation":"The source/target audit and row-count reconciliation support file and count integrity for the documented run.",
+    "outcome":"The Q2 analytical products were made available for Snowflake dbt and advanced lab work.",
+    "limitations":"SHA-256 round-trip and row count checks do not by themselves prove every target field or row value is semantically identical.",
+    "evidence":["docs/cloud_warehouse/snowflake/","reports/warehouse_validation/snowflake/","documentation/validation/"]
+  },
+  {
+    "id":"BC-07","title":"Explaining BigQuery validation without overstating parity","role":"Data Engineering · Analytics Engineering","scope":"Q2 2024","status":"Test-only validation evidenced; complete parity pending",
+    "context":"BigQuery Sandbox was used as a limited comparative warehouse target for the Q2 dbt models.",
+    "problem":"A successful test run or matching mart row counts can be misrepresented as full warehouse parity or a complete production deployment.",
+    "approach":["Verify the BigQuery project/dataset location and Landing coverage.","Inspect dbt compile/debug/test artifacts.","Record the exact test-only run separately from earlier build/test evidence.","Compare the three mart row counts with the other target.","Track outstanding column, type, null, key and row-value parity checks."],
+    "solution":"The latest recorded BigQuery test-only run reports 35/35 tests passing. Documented mart row counts match at 91, 545 and 261.",
+    "validation":"Run logs and manifests support test status and row-count comparisons for the documented snapshot.",
+    "outcome":"BigQuery is presented as a bounded comparative implementation with transparent evidence limits.",
+    "limitations":"Full Snowflake–BigQuery row-value parity remains outstanding; the latest test-only run did not execute dbt run/build or warehouse writes.",
+    "evidence":["reports/warehouse_validation/bigquery/20261223T183736Z/","reports/warehouse_validation/","dbt/target/"]
+  },
+  {
+    "id":"BC-08","title":"Turning pickup-zone concentration into a defensible finding","role":"Data Analyst · Business Analyst","scope":"Annual TLC 2024","status":"Executed analytical result",
+    "context":"Annual pickup activity was aggregated by known pickup location ID to examine how trip volume is distributed across zones.",
+    "problem":"A ranked list alone does not quantify concentration or explain whether high-volume areas reflect population-normalized demand.",
+    "approach":["Use the annual known-zone analytical population of 41,155,924 trips.","Rank 263 known pickup location IDs by trip count.","Calculate top-1/top-10/top-20 shares, HHI and Gini.","Check adjacent-month ranking stability.","Retain unknown, EWR and special geography as separate interpretive categories."],
+    "solution":"The top 20 known pickup IDs account for 62.35% of trips; HHI is about 252 and Gini is 0.851. Pickup ID 132 has 1,989,261 trips.",
+    "validation":"The annual zone concentration CSV, enriched zone summary and monthly rank-stability report provide reproducible aggregates.",
+    "outcome":"The finding provides a measurable view of pickup-ID concentration and supports follow-up geographic exploration.",
+    "limitations":"This is concentration across known pickup IDs, not resident population-normalized demand or an explanation of why trips occur in those locations.",
+    "evidence":["reports/r_analytics/advanced/2024/zone_concentration_annual.csv","reports/r_analytics/advanced/2024/zone_monthly_rank_stability.csv","data/exports/visualization/lookerstudio/20261224T083558Z/tlc_zone_summary_enriched_2024.csv"]
+  },
+  {
+    "id":"BC-09","title":"Finding semantic defects in dashboard outputs","role":"Data Analyst · BI Analyst","scope":"Looker Studio and Tableau review exports","status":"Review findings documented; live fixes must be rechecked",
+    "context":"Dashboard pages were reviewed not only for visual appearance but also for metric definitions, date filters, grain and reconciliation.",
+    "problem":"A chart can render successfully while showing the wrong aggregation, an incomplete hour domain or a field that does not match its title.",
+    "approach":["Compare every displayed KPI with its source export and expected grain.","Review filters and the date window against the underlying Gold facts.","Verify chart dimensions and hour domains.","Check 311 page fields against the date-by-borough fact schema.","Compare weather labels with the actual precipitation aggregation and unit."],
+    "solution":"The review documented issues including an hour filter limited to 0–9, 311 category/title and control mismatches, a precipitation total labelled as an average, and a Q2 trip total mismatch.",
+    "validation":"The organized visualization review pack contains screenshots, SVG/PNG exports, data exports and an initial findings report.",
+    "outcome":"The review demonstrates metric-level dashboard QA and establishes a correction checklist for stakeholder-facing publication.",
+    "limitations":"These are review findings; do not claim every live dashboard issue is fixed unless a refreshed screenshot and reconciled metric verify the correction.",
+    "evidence":["docs/visualization_review/current/03_Review_Notes/INITIAL_REVIEW_FINDINGS.md","docs/visualization_review/current/01_Looker_Studio/","docs/visualization_review/current/02_Tableau/"]
+  },
+  {
+    "id":"BC-10","title":"Validating experimental design through simulation","role":"Data Analyst · Experimentation","scope":"Annual pickup-zone simulation","status":"Simulation executed; no live field experiment",
+    "context":"Historical public taxi records do not contain a real randomized treatment assignment. The project therefore used a controlled simulation to test an experimental design workflow.",
+    "problem":"A historical observational dataset cannot be described as a randomized A/B experiment without an actual assignment mechanism and intervention.",
+    "approach":["Define a zone-based assignment design using 263 pickup-zone units.","Apply a synthetic treatment effect for simulation rather than claiming real exposure.","Evaluate the primary effect and a permutation-based inference procedure.","Calibrate null behaviour and error rates through repeated simulation.","Compute prospective sample-size scenarios under explicit assumptions."],
+    "solution":"The project contains assignment, group summary, permutation, calibration and prospective power outputs. Power scenarios include d=0.2 requiring approximately 394 independent units per arm under the stated two-sided t-test assumptions.",
+    "validation":"Versioned run manifests, input quality, primary effect, permutation and calibration outputs are retained.",
+    "outcome":"The work demonstrates experimental planning, inference checks and the discipline to distinguish simulation from field experimentation.",
+    "limitations":"No operational treatment, real exposure or live randomized intervention occurred. Power scenarios omit clustering, attrition and serial-dependence adjustments.",
+    "evidence":["analytics/experimentation/ab_testing/README.md","analytics/experimentation/ab_testing/docs/METHODOLOGY.md","analytics/experimentation/ab_testing/reports/"]
+  }
+]

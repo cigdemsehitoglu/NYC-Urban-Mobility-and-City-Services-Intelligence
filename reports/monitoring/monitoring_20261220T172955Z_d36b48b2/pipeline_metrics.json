@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-12-20T17:29:55.981202+00:00",
+  "pipeline": "NYC TLC Yellow Taxi Incremental Silver ETL",
+  "pipeline_version": "1.0.0",
+  "monitoring_status": "PASS",
+  "source_artifacts": {
+    "manifest": "data\\silver\\tlc\\yellow_trips_2024_incremental_v1\\manifest.json",
+    "run_log": "data\\silver\\tlc\\yellow_trips_2024_incremental_v1\\runs\\run_log.jsonl"
+  },
+  "record_totals": {
+    "input": 41169720,
+    "accepted": 41155980,
+    "rejected": 13740
+  },
+  "rates": {
+    "acceptance_rate_pct": 99.9666,
+    "rejection_rate_pct": 0.0334
+  },
+  "manifest": {
+    "monthly_entries": 12,
+    "months_passed": 12,
+    "months_failed": 0,
+    "validation_flags_passed": 48,
+    "validation_flags_failed": 0
+  },
+  "parquet": {
+    "files_checked": 24,
+    "files_passed": 24,
+    "files_failed": 0,
+    "total_bytes": 1071176573
+  },
+  "runs": {
+    "run_count": 2,
+    "status_counts": {
+      "SUCCESS": 2
+    },
+    "failed_runs": 0,
+    "incomplete_runs": 0
+  },
+  "events": {
+    "total_events": 40,
+    "event_counts": {
+      "FILE_STARTED": 12,
+      "FILE_SUCCESS": 12,
+      "RUN_COMPLETED": 2,
+      "RUN_STARTED": 2,
+      "SKIPPED_UNCHANGED": 12
+    }
+  },
+  "quality_status_counts": {
+    "CLEAN": 36007650,
+    "HIGH_PRIORITY_REVIEW": 1022,
+    "REVIEW": 5147308
+  },
+  "reject_reason_counts": {
+    "DURATION_OVER_24_HOURS": 230,
+    "INVALID_TIME_ORDER": 13510
+  },
+  "validation_issues": [],
+  "interpretation": {
+    "skipped_unchanged_is_not_failure": true,
+    "source_artifacts_modified": false,
+    "output_snapshot_is_timestamped": true
+  }
+}

@@ -1,0 +1,144 @@
+﻿Issue Type,Summary,Description,Priority,Labels,Components,Proposed Epic,Evidence State
+Task,"Freeze project scope, periods, and grains","Record the annual TLC analytical population and the separate Q2-only 311/NOAA integrated domain.
+
+Acceptance criteria:
+- Annual TLC and Q2 integrated domains are explicitly separated.
+- Each data source period and grain is stated.
+- Observational and non-causal limitations are visible.",High,"scope,governance",Project Governance,Governance and Lineage,Completed
+Task,Publish source inventory and provenance register,"Maintain Bronze source manifest and reference exact source URLs, acquisition dates, hashes, schemas, and row counts from the local source manifest.
+
+Acceptance criteria:
+- Source metadata is sourced from data/bronze/source_manifest.csv.
+- No retrieval URL or date is invented.
+- Raw/accepted/rejected/out-of-scope populations are defined.",High,"source,lineage,provenance",Source & Lineage,Governance and Lineage,Completed
+Task,Establish evidence and decision traceability,"Maintain evidence register and decision log with paths, date-stamped outputs, status, and limitations.
+
+Acceptance criteria:
+- Each major result links to an artifact or report.
+- Completed, prepared, and pending work are distinguished.
+- Secrets and credential material are excluded.",High,"evidence,decision-log,reproducibility",Project Governance,Governance and Lineage,Prepared
+Task,Review project security and credential handling,"Document approved local key storage and secret exclusions for scripts, Git, Jira, and Confluence.
+
+Acceptance criteria:
+- No .p8, .dpapi, password, token, or private key content is published.
+- Only high-level authentication outcome is documented.
+- Credential paths are not included in public portfolio pages.",High,"security,credentials",Project Governance,Governance and Lineage,Completed
+Task,Inventory the 2024 TLC Bronze input set,"Record all twelve monthly yellow taxi Parquet inputs and reconcile the source row count.
+
+Acceptance criteria:
+- Exactly 12 2024 monthly source files are accounted for.
+- Raw population is documented as 41,169,720 rows.
+- File-level source inventory is retained.",High,"bronze,tlc,inventory",Source & Lineage,Bronze and Silver,Completed
+Task,Maintain DuckDB Silver ETL and accepted/rejected outputs,"Maintain the local DuckDB Silver pipeline, deterministic outputs, and rejected-row reasons.
+
+Acceptance criteria:
+- Accepted count is documented as 41,155,980.
+- Rejected count is documented as 13,740.
+- Output contract and reject categories remain traceable.",High,"duckdb,silver,etl",DuckDB ETL,Bronze and Silver,Completed
+Task,Maintain Spark Silver parity and physical validation,"Retain the independent Spark Silver implementation and its monthly count, row-multiset, and physical Parquet checks.
+
+Acceptance criteria:
+- 12/12 monthly partitions pass.
+- Accepted/rejected totals reconcile to DuckDB.
+- Row-multiset parity and physical Parquet validation evidence is retained.",High,"spark,silver,parity",Spark ETL,Bronze and Silver,Completed
+Task,Document out-of-year accepted exceptions,"Keep accepted records outside calendar-year 2024 separate from the annual TLC Gold facts.
+
+Acceptance criteria:
+- 56 out-of-year accepted records remain separately retained.
+- Annual in-scope facts are not inflated by the exceptions.
+- Pickup-date scope rule is documented.",Medium,"exceptions,gold,scope",Gold Model,Bronze and Silver,Completed
+Task,Build and validate annual TLC Gold facts,"Maintain four annual facts and reconcile each to the in-scope 2024 trip population.
+
+Acceptance criteria:
+- Annual in-scope population is 41,155,924.
+- Four annual facts each reconcile to 41,155,924 trips.
+- Independent post-build validation report is 44/44 PASS.",High,"gold,annual-tlc,contracts",Gold Model,Gold and Quality,Completed
+Task,Maintain Q2 integrated Gold subject area,"Maintain the seven-table Q2 model integrating TLC, 311, date/zone/borough dimensions, and NOAA weather.
+
+Acceptance criteria:
+- Q2 scope is 2024-04-01 through 2024-06-30.
+- Seven table row counts are documented.
+- No annual 311/NOAA coverage is claimed.",High,"gold,q2,311,noaa",Gold Model,Gold and Quality,Completed
+Task,Maintain annual Deequ quality contracts,"Retain full-year monthly Deequ constraints and reports for Spark outputs.
+
+Acceptance criteria:
+- 12/12 monthly reports pass.
+- 32 constraints per month and 384 applications are recorded.
+- Zero failures are reported; duplicate validations are not run without a gap.",High,"deequ,spark,data-quality",Data Quality,Gold and Quality,Completed
+Task,Document anomaly and metric interpretation policy,"Keep negative fare anomalies, payment-code ambiguity, and 311 creation-cohort semantics explicit.
+
+Acceptance criteria:
+- Negative fare anomalies are not universally filtered as invalid.
+- Raw payment codes remain raw without a validated dictionary.
+- 311 resolution measures state cohort/window definitions.",High,"anomalies,metric-governance",Data Quality,Gold and Quality,Completed
+Task,Publish Base R annual descriptive analytics,"Maintain the annual Base R analysis, aggregates, plots, and run-specific report.
+
+Acceptance criteria:
+- Annual population and daily/hourly grains reconcile to Gold.
+- Key descriptive results cite the timestamped report.
+- Raw payment codes are not semantically decoded without a dictionary.",Medium,"r,descriptive-analytics",R Analytics,R Analytics,Completed
+Task,Publish advanced R diagnostics and concentration analysis,"Maintain OLS diagnostics, residual tests, concentration measures, and caveat wording.
+
+Acceptance criteria:
+- R-squared and diagnostics are reported with caveats.
+- Residual autocorrelation and heteroskedasticity are disclosed.
+- No randomized or causal effect is claimed.",High,"r,advanced-analytics,statistics",R Analytics,R Analytics,Completed
+Task,"Maintain dbt model inventory, sources, and mart contracts","Document 14 dbt models, seven declared sources, and three Q2 mart grains/expected counts.
+
+Acceptance criteria:
+- 7 staging, 4 intermediate, and 3 mart models are documented.
+- Mart contracts identify 91, 545, and 261 rows.
+- Q2 integrated scope remains explicit.",High,"dbt,models,marts",dbt,dbt and Warehouses,Completed
+Task,Retain BigQuery dbt validation evidence,"Retain the 2026-12-23 BigQuery debug, compile, tests, stored failures, and mart row count result.
+
+Acceptance criteria:
+- dbt debug and compile pass.
+- 35/35 tests pass and stored failures equal zero.
+- Mart row counts are 91/545/261.
+- No dbt run/build or warehouse writes are claimed for this validation execution.",High,"bigquery,dbt,validation",BigQuery,dbt and Warehouses,Completed
+Task,Maintain Snowflake key-pair authentication and local parse evidence,"Document the role-scoped key-pair authentication result and local dbt parse from the dbt project directory.
+
+Acceptance criteria:
+- Authentication result is PASS for NYC_DBT_ROLE.
+- Local dbt parse is PASS with Snowflake adapter registered.
+- No secret material is recorded.
+- No remote SQL or warehouse start is attributed to the connection-only check.",High,"snowflake,key-pair,dbt-parse",Snowflake,dbt and Warehouses,Completed
+Task,Complete Snowflake dbt validation after cost review,"Only after explicit compute-cost acceptance, review warehouse behavior and decide whether to run dbt debug/compile/test.
+
+Acceptance criteria:
+- Warehouse and cost boundary are reviewed before query-generating commands.
+- Any executed debug/compile/test result is stored with timestamp and target.
+- No dbt run/build is performed without separate approval.",High,"snowflake,dbt,cost-review",Snowflake,dbt and Warehouses,Pending
+Task,Create Confluence home and technical page tree,"Publish the approved page drafts to the intended Confluence space and maintain links between technical pages.
+
+Acceptance criteria:
+- Home links all approved child pages.
+- Evidence paths and platform statuses are reviewed.
+- Pages are published only after reviewer approval.",Medium,"confluence,documentation",Documentation,Documentation and BI,Prepared
+Task,Create Jira project and import the reviewed backlog,"Create the project, configure components/workflow, import Epics and Tasks, and link tasks to Epics.
+
+Acceptance criteria:
+- Project key availability is confirmed.
+- Epics import before Tasks.
+- No duplicate issues or invented assignees/sprints are created.
+- Actual Jira keys are recorded after import.",Medium,"jira,backlog,governance",Documentation,Documentation and BI,Prepared
+Task,Build Power BI semantic model from validated Gold outputs,"Create a BI model that separates annual TLC from Q2 integrated city-services/weather subject areas.
+
+Acceptance criteria:
+- Annual TLC facts reconcile to 41,155,924.
+- Q2-only 311/weather is not presented as annual.
+- Measures, grains, units, and date scope are documented.",High,"powerbi,semantic-model,gold",Power BI,Documentation and BI,Pending
+Task,Build Power BI report pages and data-quality views,"Build executive, temporal, zone, payment, Q2 services/weather, and lineage/quality report pages.
+
+Acceptance criteria:
+- Every page states period and grain.
+- Payment codes remain raw until mapped.
+- Q2 associations are described as non-causal.
+- PBIX and reviewed screenshots are retained as evidence.",High,"powerbi,dashboard,visualization",Power BI,Documentation and BI,Pending
+Task,Complete portfolio reproducibility and release review,"Perform final documentation, evidence, secret-exclusion, and output reproducibility review before portfolio release.
+
+Acceptance criteria:
+- All major claims link to a report or artifact.
+- Completed/prepared/pending states are accurate.
+- No credentials are committed or published.
+- Power BI deliverables and screenshots are included only after completion.",High,"portfolio-release,reproducibility,security",Documentation,Documentation and BI,Pending

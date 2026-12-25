@@ -5,7 +5,7 @@ sources:
     description: >
       Validated Gold-layer Parquet datasets from the NYC Urban Mobility
       and City Services Intelligence project.
-    schema: main
+    schema: "{{ 'LANDING' if target.type == 'snowflake' else 'landing_nyc_mobility' if target.type == 'bigquery' else 'main' }}"
     tables:
       - name: dim_date
         description: Calendar dimension for Q2 2024.

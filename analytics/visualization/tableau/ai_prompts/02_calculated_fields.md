@@ -1,0 +1,1 @@
+Validate every proposed Tableau calculated field against the supplied CSV column list. Return exact Tableau syntax, required aggregation, expected result, and a simple reconciliation test. Flag table-calculation partitioning or grain mismatches. Never use a raw zone ID as latitude/longitude. Never label total_amount_sum as profit or net revenue.

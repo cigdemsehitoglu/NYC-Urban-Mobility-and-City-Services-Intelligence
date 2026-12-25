@@ -1,0 +1,1 @@
+"""Storage adapter contracts and local test utilities."""

@@ -1,0 +1,204 @@
+{
+  "contract_schema_version": "1.0.0",
+  "model_name": "NYC TLC Yellow Taxi Annual Gold Model",
+  "model_version": "v2",
+  "lifecycle_status": "FINALIZED_AND_INDEPENDENTLY_VALIDATED",
+  "calendar_year": 2024,
+  "gold_root": "data/gold/tlc_annual_2024_v1",
+  "source": {
+    "bronze_root": "data/bronze/tlc/yellow_tripdata_2024_raw",
+    "bronze_monthly_files": 12,
+    "bronze_rows": 41169720,
+    "silver_root": "data/silver/tlc/yellow_trips_2024_spark_incremental_v1",
+    "accepted_parquet_files": 24,
+    "accepted_rows": 41155980,
+    "rejected_rows_not_read": 13740,
+    "silver_access_mode": "READ_ONLY",
+    "source_scope_note": "Monthly 2024 filenames identify the source snapshot, not the pickup date of every contained row."
+  },
+  "scope": {
+    "date_column": "pickup_date",
+    "timestamp_column": "tpep_pickup_datetime",
+    "in_scope_predicate": "pickup_date >= DATE '2024-01-01' AND pickup_date < DATE '2025-01-01' AND pickup_date = CAST(tpep_pickup_datetime AS DATE)",
+    "invalid_or_null_pickup_timestamps": 0,
+    "invalid_or_null_pickup_dates": 0,
+    "pickup_date_timestamp_date_mismatches": 0,
+    "in_scope_rows": 41155924,
+    "out_of_year_exception_rows": 56,
+    "out_of_year_distribution_by_pickup_year": {
+      "2002": 11,
+      "2008": 10,
+      "2009": 18,
+      "2023": 10,
+      "2025": 5,
+      "2026": 2
+    },
+    "out_of_year_rows_by_bronze_month": {
+      "2024-01": 15,
+      "2024-02": 2,
+      "2024-03": 2,
+      "2024-04": 4,
+      "2024-05": 7,
+      "2024-06": 6,
+      "2024-07": 3,
+      "2024-08": 2,
+      "2024-09": 3,
+      "2024-10": 1,
+      "2024-11": 3,
+      "2024-12": 8
+    },
+    "exception_reason": "OUT_OF_CALENDAR_YEAR_2024",
+    "exception_source_file_count": 12
+  },
+  "reconciliation": {
+    "accepted_rows_equal_in_scope_plus_exceptions": true,
+    "expression": "41,155,980 = 41,155,924 + 56",
+    "fact_trip_count_sums": {
+      "fact_tlc_daily_2024": 41155924,
+      "fact_tlc_hourly_2024": 41155924,
+      "fact_tlc_zone_daily_2024": 41155924,
+      "fact_tlc_payment_daily_2024": 41155924
+    },
+    "dim_date_rows": 366,
+    "daily_fact_rows": 366,
+    "hourly_fact_rows": 8784,
+    "hourly_grid": "366 dates x 24 hours",
+    "zero_trip_hours": 1,
+    "zero_trip_hour_measure_rule": "trip_count=0; additive sums=0; averages=NULL"
+  },
+  "outputs": {
+    "parquet": [
+      {
+        "name": "dim_date_2024.parquet",
+        "model": "dim_date_2024",
+        "grain": "calendar_date",
+        "expected_rows": 366
+      },
+      {
+        "name": "fact_tlc_daily_2024.parquet",
+        "model": "fact_tlc_daily_2024",
+        "grain": "calendar_date",
+        "expected_rows": 366,
+        "trip_count_sum": 41155924
+      },
+      {
+        "name": "fact_tlc_hourly_2024.parquet",
+        "model": "fact_tlc_hourly_2024",
+        "grain": "calendar_date + pickup_hour",
+        "expected_rows": 8784,
+        "trip_count_sum": 41155924
+      },
+      {
+        "name": "fact_tlc_zone_daily_2024.parquet",
+        "model": "fact_tlc_zone_daily_2024",
+        "grain": "calendar_date + pickup_location_id",
+        "expected_rows": "data-dependent grouped grain",
+        "trip_count_sum": 41155924
+      },
+      {
+        "name": "fact_tlc_payment_daily_2024.parquet",
+        "model": "fact_tlc_payment_daily_2024",
+        "grain": "calendar_date + payment_type",
+        "expected_rows": "data-dependent grouped grain",
+        "trip_count_sum": 41155924
+      },
+      {
+        "name": "exception_tlc_out_of_scope_2024.parquet",
+        "model": "exception_tlc_out_of_scope_2024",
+        "grain": "one row per accepted out-of-year source record",
+        "expected_rows": 56
+      }
+    ],
+    "json": [
+      "validation_report.json",
+      "build_manifest.json"
+    ]
+  },
+  "grain_and_quality_contracts": {
+    "date_dimension": {
+      "unique_key": "date_key",
+      "distinct_calendar_dates": 366,
+      "date_range": [
+        "2024-01-01",
+        "2024-12-31"
+      ]
+    },
+    "daily_fact": {
+      "unique_key": "calendar_date",
+      "rows": 366,
+      "includes_zero_trip_dates": true
+    },
+    "hourly_fact": {
+      "unique_key": [
+        "calendar_date",
+        "pickup_hour"
+      ],
+      "rows": 8784,
+      "hour_range": [
+        0,
+        23
+      ],
+      "dense_calendar": true
+    },
+    "zone_daily_fact": {
+      "unique_key": [
+        "calendar_date",
+        "pickup_location_id"
+      ],
+      "duplicate_keys_allowed": false,
+      "null_dimension_group_retained": true
+    },
+    "payment_daily_fact": {
+      "unique_key": [
+        "calendar_date",
+        "payment_type"
+      ],
+      "duplicate_keys_allowed": false,
+      "null_dimension_group_retained": true
+    },
+    "negative_fare": {
+      "filtered": false,
+      "monitored_in_daily_fact": true
+    },
+    "averages": "Calculated over non-NULL input values; NULL where no denominator exists."
+  },
+  "independent_post_build_validation": {
+    "validator": "validate_tlc_annual_gold_outputs_v2.py",
+    "status": "PASS",
+    "checks_total": 44,
+    "checks_passed": 44,
+    "checks_failed": 0,
+    "duckdb_version": "2.0.1",
+    "report_json": "reports/gold/annual_tlc_gold_postbuild_validation_20261223T172450Z/postbuild_validation.json",
+    "table_inventory_csv": "reports/gold/annual_tlc_gold_postbuild_validation_20261223T172450Z/table_inventory.csv",
+    "inventory_contains_sha256": true,
+    "date_comparison_normalized_before_assertion": true,
+    "zero_trip_hour_measure_integrity_passed": true,
+    "strict_cross_table_date_type_conformance_checked": false,
+    "scope_note": "44/44 checks validate required column presence, file/report reconciliation, grain, date scope, trip counts, grouped-key uniqueness, exception integrity, and physical-vs-build metrics; they do not enforce cross-table calendar_date physical type equality."
+  },
+  "guardrails": {
+    "silver_modified": false,
+    "existing_q2_gold_modified": false,
+    "dbt_modified": false,
+    "refuse_to_overwrite_existing_gold_target": true,
+    "rejected_silver_rows_read": false,
+    "out_of_year_accepted_rows_silently_dropped": false,
+    "negative_fare_values_filtered": false,
+    "null_payment_type_and_pickup_location_groups_retained": true,
+    "causal_claims_from_descriptive_aggregates_permitted": false
+  },
+  "next_roadmap_stage": "R and advanced analytics; use explicit research design and assumptions for inferential/quasi-experimental work.",
+  "physical_schema_notes": {
+    "calendar_date_types": {
+      "dim_date_2024": "TIMESTAMP (midnight 00:00:00)",
+      "fact_tlc_daily_2024": "TIMESTAMP (midnight 00:00:00)",
+      "fact_tlc_hourly_2024": "TIMESTAMP (midnight 00:00:00)",
+      "fact_tlc_zone_daily_2024": "DATE",
+      "fact_tlc_payment_daily_2024": "DATE"
+    },
+    "reason": "DuckDB generate_series output is TIMESTAMP in the date-dimension path; grouped facts derive calendar_date from the DATE-typed Silver pickup_date.",
+    "downstream_requirement": "Normalize calendar_date to DATE in downstream warehouse staging or semantic models before conformed date joins.",
+    "future_change_policy": "Publish a new Gold model version for physical type harmonization; do not mutate the validated v2 dataset in place."
+  }
+}

@@ -1,0 +1,4 @@
+source_file,row_count,column_count,size_bytes,sha256
+dim_date.parquet,91,21,5140,27045621bed4a5225ad631bf3021ecc5141d2e46155271fd03eaa80ee8a01532
+dim_zone.parquet,265,6,4684,d8e0aacd82cfb4bad59bd29124b0b4779048e43b9d9aa80b1c6875e6c22b6fc4
+dim_borough.parquet,6,3,723,4fe28d63f990d612cc7693d5838eabee2b99cdfbdcb9267eb466e7f9bbe94638

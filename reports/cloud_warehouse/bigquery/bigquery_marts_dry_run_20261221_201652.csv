@@ -1,0 +1,4 @@
+﻿model,target_dataset,status,sql_file,bytes_processed,error,verified_at_utc
+mart_borough_311_service,dbt_marts,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\marts\analytics\mart_borough_311_service.sql,24205,,2026-12-21T20:16:54.577052+00:00
+mart_daily_mobility_weather,dbt_marts,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\marts\analytics\mart_daily_mobility_weather.sql,10932,,2026-12-21T20:16:55.198710+00:00
+mart_zone_activity_quarterly,dbt_marts,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\marts\analytics\mart_zone_activity_quarterly.sql,528543,,2026-12-21T20:16:55.847749+00:00

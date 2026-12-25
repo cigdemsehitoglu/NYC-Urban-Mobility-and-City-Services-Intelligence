@@ -1,0 +1,52 @@
+﻿model,column,data_type,definition,grain_or_key,notes
+dim_date_2024,date_key,INTEGER,Date key formatted as YYYYMMDD.,Primary key,Unique; 366 values.
+dim_date_2024,calendar_date,TIMESTAMP,Calendar date.,Primary key,2024-01-01 through 2024-12-31. Stored at midnight (00:00:00) in the current v2 Parquet output; DuckDB generate_series emits timestamp values.
+dim_date_2024,calendar_year,INTEGER,Calendar year.,Attribute,Always 2024.
+dim_date_2024,calendar_quarter,INTEGER,Calendar quarter.,Attribute,1 through 4.
+dim_date_2024,calendar_month,INTEGER,Calendar month number.,Attribute,1 through 12.
+dim_date_2024,month_name,VARCHAR,English month name.,Attribute,Derived from calendar_date.
+dim_date_2024,iso_week_number,INTEGER,Week number extracted from calendar_date.,Attribute,Derived using DuckDB EXTRACT(WEEK).
+dim_date_2024,day_of_month,INTEGER,Day of month.,Attribute,1 through 31 as applicable.
+dim_date_2024,day_of_week_sunday_zero,INTEGER,Day-of-week index.,Attribute,0 Sunday through 6 Saturday.
+dim_date_2024,day_name,VARCHAR,English weekday name.,Attribute,Derived from calendar_date.
+dim_date_2024,is_weekend,BOOLEAN,Weekend indicator.,Attribute,TRUE for Saturday or Sunday.
+fact_tlc_daily_2024,calendar_date,TIMESTAMP,Pickup calendar date.,One row per date,366 rows; unique date grain. Stored at midnight (00:00:00) in the current v2 Parquet output; DuckDB generate_series emits timestamp values.
+fact_tlc_daily_2024,trip_count,BIGINT,Number of accepted 2024 trips on the date.,Measure,"Sum across the year = 41,155,924."
+fact_tlc_daily_2024,passenger_count_sum,DOUBLE,Sum of non-NULL passenger_count values.,Measure,Zero-filled on dates with no trips.
+fact_tlc_daily_2024,avg_passenger_count,DOUBLE,Average of non-NULL passenger_count values.,Measure,NULL when no denominator exists.
+fact_tlc_daily_2024,trip_distance_sum,DOUBLE,Sum of non-NULL trip_distance values.,Measure,Zero-filled on dates with no trips.
+fact_tlc_daily_2024,avg_trip_distance,DOUBLE,Average of non-NULL trip_distance values.,Measure,NULL when no denominator exists.
+fact_tlc_daily_2024,fare_amount_sum,DOUBLE,Sum of fare_amount values.,Measure,Negative fares are retained; zero-filled on no-trip dates.
+fact_tlc_daily_2024,avg_fare_amount,DOUBLE,Average of non-NULL fare_amount values.,Measure,Negative fares are retained; NULL when no denominator exists.
+fact_tlc_daily_2024,tip_amount_sum,DOUBLE,Sum of tip_amount values.,Measure,Zero-filled on dates with no trips.
+fact_tlc_daily_2024,total_amount_sum,DOUBLE,Sum of total_amount values.,Measure,Zero-filled on dates with no trips.
+fact_tlc_daily_2024,avg_total_amount,DOUBLE,Average of non-NULL total_amount values.,Measure,NULL when no denominator exists.
+fact_tlc_daily_2024,negative_fare_trip_count,BIGINT,Number of trips with fare_amount below zero.,Quality/measure,"Negative fares are monitored, not filtered."
+fact_tlc_hourly_2024,calendar_date,TIMESTAMP,Pickup calendar date.,Date-hour composite grain,Part of unique key. Stored at midnight (00:00:00) in the current v2 Parquet output; DuckDB generate_series emits timestamp values.
+fact_tlc_hourly_2024,pickup_hour,BIGINT,Hour extracted from pickup timestamp.,Date-hour composite grain,0 through 23; part of unique key.
+fact_tlc_hourly_2024,trip_count,BIGINT,Number of accepted 2024 trips in the date/hour bucket.,Measure,"Sum across the year = 41,155,924; dense grid has 8,784 rows."
+fact_tlc_hourly_2024,total_amount_sum,DOUBLE,Sum of total_amount values.,Measure,Zero for zero-trip hour.
+fact_tlc_hourly_2024,avg_total_amount,DOUBLE,Average of non-NULL total_amount values.,Measure,NULL for zero-trip hour or no denominator.
+fact_tlc_hourly_2024,trip_distance_sum,DOUBLE,Sum of trip_distance values.,Measure,Zero for zero-trip hour.
+fact_tlc_hourly_2024,avg_trip_distance,DOUBLE,Average of non-NULL trip_distance values.,Measure,NULL for zero-trip hour or no denominator.
+fact_tlc_zone_daily_2024,calendar_date,DATE,Pickup calendar date.,Date + pickup_location_id,Part of unique grain. Physical type is DATE in current v2 output.
+fact_tlc_zone_daily_2024,pickup_location_id,INTEGER,TLC pickup zone/location identifier.,Date + pickup_location_id,NULL bucket is retained as a group.
+fact_tlc_zone_daily_2024,trip_count,BIGINT,Number of accepted 2024 trips for date and pickup location.,Measure,"Sum across all groups = 41,155,924."
+fact_tlc_zone_daily_2024,total_amount_sum,DOUBLE,Sum of total_amount values.,Measure,Based on accepted Silver source values.
+fact_tlc_zone_daily_2024,avg_total_amount,DOUBLE,Average of non-NULL total_amount values.,Measure,NULL when no denominator exists.
+fact_tlc_zone_daily_2024,trip_distance_sum,DOUBLE,Sum of trip_distance values.,Measure,Based on accepted Silver source values.
+fact_tlc_zone_daily_2024,avg_trip_distance,DOUBLE,Average of non-NULL trip_distance values.,Measure,NULL when no denominator exists.
+fact_tlc_payment_daily_2024,calendar_date,DATE,Pickup calendar date.,Date + payment_type,Part of unique grain. Physical type is DATE in current v2 output.
+fact_tlc_payment_daily_2024,payment_type,INTEGER,TLC payment type code.,Date + payment_type,NULL bucket is retained as a group.
+fact_tlc_payment_daily_2024,trip_count,BIGINT,Number of accepted 2024 trips for date and payment type.,Measure,"Sum across all groups = 41,155,924."
+fact_tlc_payment_daily_2024,total_amount_sum,DOUBLE,Sum of total_amount values.,Measure,Based on accepted Silver source values.
+fact_tlc_payment_daily_2024,avg_total_amount,DOUBLE,Average of non-NULL total_amount values.,Measure,NULL when no denominator exists.
+fact_tlc_payment_daily_2024,fare_amount_sum,DOUBLE,Sum of fare_amount values.,Measure,Negative values retained.
+fact_tlc_payment_daily_2024,tip_amount_sum,DOUBLE,Sum of tip_amount values.,Measure,Based on accepted Silver source values.
+exception_tlc_out_of_scope_2024,*,Source-native columns,All accepted Silver columns are carried through unchanged.,One row per out-of-scope accepted record,Also includes the DuckDB filename virtual column as `filename`; source provenance column `source_file` is retained.
+exception_tlc_out_of_scope_2024,exception_reason,VARCHAR,Reason the accepted row is excluded from the 2024 fact scope.,Exception attribute,All 56 validated records = OUT_OF_CALENDAR_YEAR_2024.
+exception_tlc_out_of_scope_2024,target_calendar_year,INTEGER,Calendar year requested by this Gold model.,Exception attribute,Always 2024.
+exception_tlc_out_of_scope_2024,filename,VARCHAR,Physical accepted Silver Parquet file path supplied by DuckDB filename=true.,Provenance,Additional file-level lineage; `source_file` is the Bronze source-file provenance field.
+exception_tlc_out_of_scope_2024,source_file,VARCHAR,Bronze monthly source file path carried from accepted Silver.,Provenance,12 distinct source files represented among the 56 exceptions.
+exception_tlc_out_of_scope_2024,tpep_pickup_datetime,TIMESTAMP,Original pickup timestamp.,Source field,Date part is consistent with pickup_date for all accepted rows.
+exception_tlc_out_of_scope_2024,pickup_date,DATE,Pickup date carried from Silver.,Scope field,Used for annual scope and must equal CAST(tpep_pickup_datetime AS DATE).

@@ -1,0 +1,9 @@
+evidence_id,artifact,expected_content,status_at_package_creation,notes
+AB-001,experiment_config.json,pre-registered periods seed metric and synthetic effects,PREPARED,Configuration only; not an executed experiment
+AB-002,experiment_assignments.csv,zone-level random assignment and strata,PENDING_GOLD_RUN,Created only after local Gold run
+AB-003,input_quality.json,source grain and completeness validation,PENDING_GOLD_RUN,Created only after local Gold run
+AB-004,primary_effect_estimate.json,synthetic scenario estimate and Welch interval,PENDING_GOLD_RUN,Not a real intervention effect
+AB-005,permutation_test.json,stratified randomization p-value,PENDING_GOLD_RUN,Simulation output only
+AB-006,power_curve.csv,Monte Carlo estimated power and MDE,PENDING_GOLD_RUN,Conditional on simulation assumptions
+AB-007,run_manifest.json,input hashes seed and runtime configuration,PENDING_GOLD_RUN,Created only after local Gold run
+AB-008,summary.md,run summary and claim boundary,PENDING_GOLD_RUN,Created only after local Gold run

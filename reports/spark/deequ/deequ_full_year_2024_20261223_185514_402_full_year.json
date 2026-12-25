@@ -1,0 +1,41 @@
+{
+  "project": "NYC Urban Mobility & City Services Intelligence",
+  "year": 2024,
+  "batch_run_id": "20261223_185514_402_full_year",
+  "application": "NYC_TLC_Deequ_Full_Year_2024_20261223_185514_402_full_year",
+  "execution_mode": "single_spark_session",
+  "started_at_utc": "2026-12-23T15:58:58.202713+00:00",
+  "finished_at_utc": "2026-12-23T16:01:27.554371+00:00",
+  "status": "INCOMPLETE",
+  "months_planned": 12,
+  "months_completed": 0,
+  "months_passed": 0,
+  "months_with_quality_failures": 0,
+  "fatal_error": "Py4JError: An error occurred while calling None.org.apache.spark.api.java.JavaSparkContext",
+  "spark_shutdown_warning": null,
+  "production_data_modified": false,
+  "contract": {
+    "script": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\scripts\\spark\\quality\\deequ\\run_monthly_quality_contract.py",
+    "sha256": "e1354cb84000db2b446a569ea31f23429caadf9193132b1fb401a9fe667db98e",
+    "allowed_reject_reason_count": 8
+  },
+  "quality_contract": {
+    "accepted_constraints_per_month": 26,
+    "rejected_constraints_per_month": 6,
+    "constraints_per_month": 32,
+    "expected_constraint_applications": 384,
+    "actual_constraint_applications": 0,
+    "failed_constraints": 0,
+    "passed": false
+  },
+  "annual_reconciliation": {
+    "accepted_rows": 0,
+    "expected_accepted_rows": 41155980,
+    "rejected_rows": 0,
+    "expected_rejected_rows": 13740,
+    "total_rows": 0,
+    "expected_total_rows": 41169720,
+    "passed": false
+  },
+  "results": []
+}

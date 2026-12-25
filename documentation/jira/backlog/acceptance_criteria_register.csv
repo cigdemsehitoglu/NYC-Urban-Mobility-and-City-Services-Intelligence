@@ -1,0 +1,75 @@
+﻿Proposed Epic,Task Summary,Criterion ID,Acceptance Criterion,Evidence State
+Governance and Lineage,"Freeze project scope, periods, and grains",AC-001,Annual TLC and Q2 integrated domains are explicitly separated.,Completed
+Governance and Lineage,"Freeze project scope, periods, and grains",AC-002,Each data source period and grain is stated.,Completed
+Governance and Lineage,"Freeze project scope, periods, and grains",AC-003,Observational and non-causal limitations are visible.,Completed
+Governance and Lineage,Publish source inventory and provenance register,AC-004,Source metadata is sourced from data/bronze/source_manifest.csv.,Completed
+Governance and Lineage,Publish source inventory and provenance register,AC-005,No retrieval URL or date is invented.,Completed
+Governance and Lineage,Publish source inventory and provenance register,AC-006,Raw/accepted/rejected/out-of-scope populations are defined.,Completed
+Governance and Lineage,Establish evidence and decision traceability,AC-007,Each major result links to an artifact or report.,Prepared
+Governance and Lineage,Establish evidence and decision traceability,AC-008,"Completed, prepared, and pending work are distinguished.",Prepared
+Governance and Lineage,Establish evidence and decision traceability,AC-009,Secrets and credential material are excluded.,Prepared
+Governance and Lineage,Review project security and credential handling,AC-010,"No .p8, .dpapi, password, token, or private key content is published.",Completed
+Governance and Lineage,Review project security and credential handling,AC-011,Only high-level authentication outcome is documented.,Completed
+Governance and Lineage,Review project security and credential handling,AC-012,Credential paths are not included in public portfolio pages.,Completed
+Bronze and Silver,Inventory the 2024 TLC Bronze input set,AC-013,Exactly 12 2024 monthly source files are accounted for.,Completed
+Bronze and Silver,Inventory the 2024 TLC Bronze input set,AC-014,"Raw population is documented as 41,169,720 rows.",Completed
+Bronze and Silver,Inventory the 2024 TLC Bronze input set,AC-015,File-level source inventory is retained.,Completed
+Bronze and Silver,Maintain DuckDB Silver ETL and accepted/rejected outputs,AC-016,"Accepted count is documented as 41,155,980.",Completed
+Bronze and Silver,Maintain DuckDB Silver ETL and accepted/rejected outputs,AC-017,"Rejected count is documented as 13,740.",Completed
+Bronze and Silver,Maintain DuckDB Silver ETL and accepted/rejected outputs,AC-018,Output contract and reject categories remain traceable.,Completed
+Bronze and Silver,Maintain Spark Silver parity and physical validation,AC-019,12/12 monthly partitions pass.,Completed
+Bronze and Silver,Maintain Spark Silver parity and physical validation,AC-020,Accepted/rejected totals reconcile to DuckDB.,Completed
+Bronze and Silver,Maintain Spark Silver parity and physical validation,AC-021,Row-multiset parity and physical Parquet validation evidence is retained.,Completed
+Bronze and Silver,Document out-of-year accepted exceptions,AC-022,56 out-of-year accepted records remain separately retained.,Completed
+Bronze and Silver,Document out-of-year accepted exceptions,AC-023,Annual in-scope facts are not inflated by the exceptions.,Completed
+Bronze and Silver,Document out-of-year accepted exceptions,AC-024,Pickup-date scope rule is documented.,Completed
+Gold and Quality,Build and validate annual TLC Gold facts,AC-025,"Annual in-scope population is 41,155,924.",Completed
+Gold and Quality,Build and validate annual TLC Gold facts,AC-026,"Four annual facts each reconcile to 41,155,924 trips.",Completed
+Gold and Quality,Build and validate annual TLC Gold facts,AC-027,Independent post-build validation report is 44/44 PASS.,Completed
+Gold and Quality,Maintain Q2 integrated Gold subject area,AC-028,Q2 scope is 2024-04-01 through 2024-06-30.,Completed
+Gold and Quality,Maintain Q2 integrated Gold subject area,AC-029,Seven table row counts are documented.,Completed
+Gold and Quality,Maintain Q2 integrated Gold subject area,AC-030,No annual 311/NOAA coverage is claimed.,Completed
+Gold and Quality,Maintain annual Deequ quality contracts,AC-031,12/12 monthly reports pass.,Completed
+Gold and Quality,Maintain annual Deequ quality contracts,AC-032,32 constraints per month and 384 applications are recorded.,Completed
+Gold and Quality,Maintain annual Deequ quality contracts,AC-033,Zero failures are reported; duplicate validations are not run without a gap.,Completed
+Gold and Quality,Document anomaly and metric interpretation policy,AC-034,Negative fare anomalies are not universally filtered as invalid.,Completed
+Gold and Quality,Document anomaly and metric interpretation policy,AC-035,Raw payment codes remain raw without a validated dictionary.,Completed
+Gold and Quality,Document anomaly and metric interpretation policy,AC-036,311 resolution measures state cohort/window definitions.,Completed
+R Analytics,Publish Base R annual descriptive analytics,AC-037,Annual population and daily/hourly grains reconcile to Gold.,Completed
+R Analytics,Publish Base R annual descriptive analytics,AC-038,Key descriptive results cite the timestamped report.,Completed
+R Analytics,Publish Base R annual descriptive analytics,AC-039,Raw payment codes are not semantically decoded without a dictionary.,Completed
+R Analytics,Publish advanced R diagnostics and concentration analysis,AC-040,R-squared and diagnostics are reported with caveats.,Completed
+R Analytics,Publish advanced R diagnostics and concentration analysis,AC-041,Residual autocorrelation and heteroskedasticity are disclosed.,Completed
+R Analytics,Publish advanced R diagnostics and concentration analysis,AC-042,No randomized or causal effect is claimed.,Completed
+dbt and Warehouses,"Maintain dbt model inventory, sources, and mart contracts",AC-043,"7 staging, 4 intermediate, and 3 mart models are documented.",Completed
+dbt and Warehouses,"Maintain dbt model inventory, sources, and mart contracts",AC-044,"Mart contracts identify 91, 545, and 261 rows.",Completed
+dbt and Warehouses,"Maintain dbt model inventory, sources, and mart contracts",AC-045,Q2 integrated scope remains explicit.,Completed
+dbt and Warehouses,Retain BigQuery dbt validation evidence,AC-046,dbt debug and compile pass.,Completed
+dbt and Warehouses,Retain BigQuery dbt validation evidence,AC-047,35/35 tests pass and stored failures equal zero.,Completed
+dbt and Warehouses,Retain BigQuery dbt validation evidence,AC-048,Mart row counts are 91/545/261.,Completed
+dbt and Warehouses,Retain BigQuery dbt validation evidence,AC-049,No dbt run/build or warehouse writes are claimed for this validation execution.,Completed
+dbt and Warehouses,Maintain Snowflake key-pair authentication and local parse evidence,AC-050,Authentication result is PASS for NYC_DBT_ROLE.,Completed
+dbt and Warehouses,Maintain Snowflake key-pair authentication and local parse evidence,AC-051,Local dbt parse is PASS with Snowflake adapter registered.,Completed
+dbt and Warehouses,Maintain Snowflake key-pair authentication and local parse evidence,AC-052,No secret material is recorded.,Completed
+dbt and Warehouses,Maintain Snowflake key-pair authentication and local parse evidence,AC-053,No remote SQL or warehouse start is attributed to the connection-only check.,Completed
+dbt and Warehouses,Complete Snowflake dbt validation after cost review,AC-054,Warehouse and cost boundary are reviewed before query-generating commands.,Pending
+dbt and Warehouses,Complete Snowflake dbt validation after cost review,AC-055,Any executed debug/compile/test result is stored with timestamp and target.,Pending
+dbt and Warehouses,Complete Snowflake dbt validation after cost review,AC-056,No dbt run/build is performed without separate approval.,Pending
+Documentation and BI,Create Confluence home and technical page tree,AC-057,Home links all approved child pages.,Prepared
+Documentation and BI,Create Confluence home and technical page tree,AC-058,Evidence paths and platform statuses are reviewed.,Prepared
+Documentation and BI,Create Confluence home and technical page tree,AC-059,Pages are published only after reviewer approval.,Prepared
+Documentation and BI,Create Jira project and import the reviewed backlog,AC-060,Project key availability is confirmed.,Prepared
+Documentation and BI,Create Jira project and import the reviewed backlog,AC-061,Epics import before Tasks.,Prepared
+Documentation and BI,Create Jira project and import the reviewed backlog,AC-062,No duplicate issues or invented assignees/sprints are created.,Prepared
+Documentation and BI,Create Jira project and import the reviewed backlog,AC-063,Actual Jira keys are recorded after import.,Prepared
+Documentation and BI,Build Power BI semantic model from validated Gold outputs,AC-064,"Annual TLC facts reconcile to 41,155,924.",Pending
+Documentation and BI,Build Power BI semantic model from validated Gold outputs,AC-065,Q2-only 311/weather is not presented as annual.,Pending
+Documentation and BI,Build Power BI semantic model from validated Gold outputs,AC-066,"Measures, grains, units, and date scope are documented.",Pending
+Documentation and BI,Build Power BI report pages and data-quality views,AC-067,Every page states period and grain.,Pending
+Documentation and BI,Build Power BI report pages and data-quality views,AC-068,Payment codes remain raw until mapped.,Pending
+Documentation and BI,Build Power BI report pages and data-quality views,AC-069,Q2 associations are described as non-causal.,Pending
+Documentation and BI,Build Power BI report pages and data-quality views,AC-070,PBIX and reviewed screenshots are retained as evidence.,Pending
+Documentation and BI,Complete portfolio reproducibility and release review,AC-071,All major claims link to a report or artifact.,Pending
+Documentation and BI,Complete portfolio reproducibility and release review,AC-072,Completed/prepared/pending states are accurate.,Pending
+Documentation and BI,Complete portfolio reproducibility and release review,AC-073,No credentials are committed or published.,Pending
+Documentation and BI,Complete portfolio reproducibility and release review,AC-074,Power BI deliverables and screenshots are included only after completion.,Pending

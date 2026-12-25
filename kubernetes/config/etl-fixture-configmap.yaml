@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nyc-mobility-etl-fixture-config
+  namespace: nyc-mobility
+  labels:
+    app.kubernetes.io/name: nyc-mobility-etl
+    app.kubernetes.io/component: configuration
+    app.kubernetes.io/part-of: nyc-urban-mobility-intelligence
+data:
+  PROJECT_ROOT: "/workspace"
+  RAW_DATA_DIR: "/workspace/data/bronze/tlc/yellow_tripdata_2024_raw"
+  OUTPUT_DIR: "/workspace/data/silver/tlc/yellow_trips_2024_k8s_fixture"
+  DUCKDB_TEMP_DIR: "/scratch/duckdb_temp"
+  DUCKDB_MEMORY_LIMIT: "256MB"
+  DUCKDB_THREADS: "2"
+  TMPDIR: "/tmp"

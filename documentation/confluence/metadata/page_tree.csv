@@ -1,0 +1,17 @@
+﻿Order,Title,Filename,Suggested Parent,Publication State
+0,NYC Urban Mobility & City Services Intelligence,pages/00_Home.md,,Draft - not published
+1,Project Overview and Scope,pages/01_Project_Overview_and_Scope.md,Home,Draft - not published
+2,Architecture and Data Flow,pages/02_Architecture_and_Data_Flow.md,Home,Draft - not published
+3,Source Inventory and Provenance,pages/03_Source_Inventory_and_Provenance.md,Home,Draft - not published
+4,Bronze and Silver Engineering,pages/04_Bronze_and_Silver_Engineering.md,Home,Draft - not published
+5,Gold Data Products,pages/05_Gold_Data_Products.md,Home,Draft - not published
+6,Data Quality and Validation,pages/06_Data_Quality_and_Validation.md,Home,Draft - not published
+7,R Analytics and Findings,pages/07_R_Analytics_and_Findings.md,Home,Draft - not published
+8,dbt Model Layer,pages/08_dbt_Model_Layer.md,Home,Draft - not published
+9,BigQuery Validation,pages/09_BigQuery_Validation.md,Home,Draft - not published
+10,Snowflake Status and Cost Gate,pages/10_Snowflake_Status_and_Cost_Gate.md,Home,Draft - not published
+11,Warehouse Comparison,pages/11_Warehouse_Comparison.md,Home,Draft - not published
+12,"Governance, Risks, and Decisions",pages/12_Governance_Risks_and_Decisions.md,Home,Draft - not published
+13,Power BI Handoff,pages/13_Power_BI_Handoff.md,Home,Draft - not published
+14,Runbook and Reproducibility,pages/14_Runbook_and_Reproducibility.md,Home,Draft - not published
+15,Evidence Register,pages/15_Evidence_Register.md,Home,Draft - not published

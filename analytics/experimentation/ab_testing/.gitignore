@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+reports/ab_testing/*
+!reports/ab_testing/.gitkeep
+
+# BEGIN NYC PUBLICATION A-B EVIDENCE
+
+# Publish only the reviewed simulation run used by the BI exports.
+!reports/ab_testing/20261223T205521Z/
+
+# END NYC PUBLICATION A-B EVIDENCE

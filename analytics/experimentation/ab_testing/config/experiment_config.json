@@ -1,0 +1,85 @@
+{
+    "experiment_id":  "NYC-TLC-ZONE-AB-SIM-001",
+    "experiment_name":  "Taxi pickup-zone demand-management A/B simulation",
+    "status":  "SIMULATION_ONLY_NOT_A_LIVE_EXPERIMENT",
+    "source_table":  "fact_tlc_zone_daily_2024",
+    "source_gold_root":  "data/gold/tlc_annual_2024_v1",
+    "year":  2024,
+    "baseline_period":  {
+                            "start":  "2024-01-01",
+                            "end":  "2024-06-30"
+                        },
+    "evaluation_period":  {
+                              "start":  "2024-07-01",
+                              "end":  "2024-12-31"
+                          },
+    "data_columns":  {
+                         "date":  "calendar_date",
+                         "zone":  "pickup_location_id",
+                         "trip_count":  "trip_count"
+                     },
+    "column_candidates":  {
+                              "date":  [
+                                           "calendar_date",
+                                           "pickup_date",
+                                           "date",
+                                           "trip_date",
+                                           "service_date"
+                                       ],
+                              "zone":  [
+                                           "pickup_location_id",
+                                           "pulocationid",
+                                           "pu_location_id",
+                                           "pickup_zone_id",
+                                           "zone_id",
+                                           "location_id"
+                                       ],
+                              "trip_count":  [
+                                                 "trip_count",
+                                                 "trips",
+                                                 "total_trips",
+                                                 "ride_count",
+                                                 "record_count"
+                                             ]
+                          },
+    "randomization":  {
+                          "unit":  "pickup_zone",
+                          "allocation_ratio":  "1:1",
+                          "strata_count":  4,
+                          "stratification_variable":  "baseline_mean_daily_pickup_trips",
+                          "seed":  20261223
+                      },
+    "primary_metric":  {
+                           "name":  "mean_daily_pickup_trips_per_zone",
+                           "unit":  "trips_per_zone_per_calendar_day",
+                           "direction":  "reduction",
+                           "alpha":  0.05,
+                           "analysis":  "stratified_randomization_permutation_test_on_baseline_adjusted_change_scores"
+                       },
+    "simulation":  {
+                       "illustrative_treatment_effect_pct":  5.0,
+                       "effect_scenarios_pct":  [
+                                                    0.0,
+                                                    2.0,
+                                                    5.0,
+                                                    8.0,
+                                                    10.0
+                                                ],
+                       "permutations":  10000,
+                       "power_simulations_per_effect":  2000,
+                       "minimum_target_power":  0.8,
+                       "mde_max_pct":  20.0,
+                       "mde_step_pct":  1.0,
+                       "power_method":  "stratified_satterthwaite_t_test_on_baseline_adjusted_change_scores"
+                   },
+    "data_assumptions":  {
+                             "missing_zone_day_policy":  "zero_fill_assumption",
+                             "interpret_absent_zone_day_as_zero_trips":  true,
+                             "allow_duplicate_zone_date_grain":  false,
+                             "require_all_dates_in_year_at_least_once":  true
+                         },
+    "provenance":  {
+                       "hash_input_files_sha256":  true,
+                       "max_input_file_hashes":  500
+                   }
+}

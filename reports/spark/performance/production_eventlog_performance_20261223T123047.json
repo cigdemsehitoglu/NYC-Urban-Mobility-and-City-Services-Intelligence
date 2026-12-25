@@ -1,0 +1,792 @@
+{
+  "status": "PASS",
+  "analysis_type": "Spark production event log performance analysis",
+  "generated_at_utc": "2026-12-23T12:30:47.321348+00:00",
+  "spark_version": "4.1.4",
+  "execution_mode": "local[2]",
+  "selected_event_log": {
+    "path": "D:\\NYC_Mobility_Deequ_Cluster\\event-logs\\eventlog_v2_local-1798024131721\\events_1_local-1798024131721.zstd",
+    "file_size_bytes": 297258,
+    "event_count": 367,
+    "malformed_lines": 0,
+    "event_counts": {
+      "SparkListenerLogStart": 1,
+      "SparkListenerResourceProfileAdded": 1,
+      "SparkListenerExecutorAdded": 1,
+      "SparkListenerBlockManagerAdded": 1,
+      "SparkListenerEnvironmentUpdate": 1,
+      "SparkListenerApplicationStart": 1,
+      "SparkListenerJobStart": 36,
+      "SparkListenerStageSubmitted": 36,
+      "SparkListenerTaskStart": 60,
+      "SparkListenerTaskEnd": 60,
+      "SparkListenerStageCompleted": 36,
+      "SparkListenerJobEnd": 36,
+      "org.apache.spark.sql.execution.ui.SparkListenerSQLExecutionStart": 24,
+      "org.apache.spark.sql.execution.ui.SparkListenerDriverAccumUpdates": 48,
+      "org.apache.spark.sql.execution.ui.SparkListenerSQLExecutionEnd": 24,
+      "SparkListenerApplicationEnd": 1
+    },
+    "application_name": "NYC-TLC-Spark-Engineering",
+    "application_id": "local-1798024131721",
+    "start_timestamp_ms": 1798024130707,
+    "end_timestamp_ms": 1798024337079,
+    "start_utc": "2026-12-23T11:08:50.707000+00:00",
+    "end_utc": "2026-12-23T11:12:17.079000+00:00",
+    "duration_ms": 206372,
+    "duration_seconds": 206.372
+  },
+  "candidate_inventory": [
+    {
+      "path": "D:\\NYC_Mobility_Deequ_Cluster\\event-logs\\eventlog_v2_local-1798023116739\\events_1_local-1798023116739.zstd",
+      "file_size_bytes": 24880,
+      "event_count": 7,
+      "malformed_lines": 0,
+      "event_counts": {
+        "SparkListenerLogStart": 1,
+        "SparkListenerResourceProfileAdded": 1,
+        "SparkListenerExecutorAdded": 1,
+        "SparkListenerBlockManagerAdded": 1,
+        "SparkListenerEnvironmentUpdate": 1,
+        "SparkListenerApplicationStart": 1,
+        "SparkListenerApplicationEnd": 1
+      },
+      "application_name": "NYC-TLC-Spark-Engineering",
+      "application_id": "local-1798023116739",
+      "start_timestamp_ms": 1798023115626,
+      "end_timestamp_ms": 1798023120837,
+      "start_utc": "2026-12-23T10:51:55.626000+00:00",
+      "end_utc": "2026-12-23T10:52:00.837000+00:00",
+      "duration_ms": 5211,
+      "duration_seconds": 5.211
+    },
+    {
+      "path": "D:\\NYC_Mobility_Deequ_Cluster\\event-logs\\eventlog_v2_local-1798024131721\\events_1_local-1798024131721.zstd",
+      "file_size_bytes": 297258,
+      "event_count": 367,
+      "malformed_lines": 0,
+      "event_counts": {
+        "SparkListenerLogStart": 1,
+        "SparkListenerResourceProfileAdded": 1,
+        "SparkListenerExecutorAdded": 1,
+        "SparkListenerBlockManagerAdded": 1,
+        "SparkListenerEnvironmentUpdate": 1,
+        "SparkListenerApplicationStart": 1,
+        "SparkListenerJobStart": 36,
+        "SparkListenerStageSubmitted": 36,
+        "SparkListenerTaskStart": 60,
+        "SparkListenerTaskEnd": 60,
+        "SparkListenerStageCompleted": 36,
+        "SparkListenerJobEnd": 36,
+        "org.apache.spark.sql.execution.ui.SparkListenerSQLExecutionStart": 24,
+        "org.apache.spark.sql.execution.ui.SparkListenerDriverAccumUpdates": 48,
+        "org.apache.spark.sql.execution.ui.SparkListenerSQLExecutionEnd": 24,
+        "SparkListenerApplicationEnd": 1
+      },
+      "application_name": "NYC-TLC-Spark-Engineering",
+      "application_id": "local-1798024131721",
+      "start_timestamp_ms": 1798024130707,
+      "end_timestamp_ms": 1798024337079,
+      "start_utc": "2026-12-23T11:08:50.707000+00:00",
+      "end_utc": "2026-12-23T11:12:17.079000+00:00",
+      "duration_ms": 206372,
+      "duration_seconds": 206.372
+    }
+  ],
+  "event_counts": {
+    "SparkListenerLogStart": 1,
+    "SparkListenerResourceProfileAdded": 1,
+    "SparkListenerExecutorAdded": 1,
+    "SparkListenerBlockManagerAdded": 1,
+    "SparkListenerEnvironmentUpdate": 1,
+    "SparkListenerApplicationStart": 1,
+    "SparkListenerJobStart": 36,
+    "SparkListenerStageSubmitted": 36,
+    "SparkListenerTaskStart": 60,
+    "SparkListenerTaskEnd": 60,
+    "SparkListenerStageCompleted": 36,
+    "SparkListenerJobEnd": 36,
+    "org.apache.spark.sql.execution.ui.SparkListenerSQLExecutionStart": 24,
+    "org.apache.spark.sql.execution.ui.SparkListenerDriverAccumUpdates": 48,
+    "org.apache.spark.sql.execution.ui.SparkListenerSQLExecutionEnd": 24,
+    "SparkListenerApplicationEnd": 1
+  },
+  "application_metrics": {
+    "duration_seconds": 206.372,
+    "start_utc": "2026-12-23T11:08:50.707000+00:00",
+    "end_utc": "2026-12-23T11:12:17.079000+00:00"
+  },
+  "job_metrics": {
+    "job_count": 36,
+    "jobs": [
+      {
+        "job_id": 4,
+        "submission_time_ms": 1798024163610,
+        "stage_ids": [
+          4
+        ],
+        "completion_time_ms": 1798024186068,
+        "result": "JobSucceeded",
+        "duration_ms": 22458,
+        "start_utc": "2026-12-23T11:09:23.610000+00:00",
+        "end_utc": "2026-12-23T11:09:46.068000+00:00"
+      },
+      {
+        "job_id": 10,
+        "submission_time_ms": 1798024210473,
+        "stage_ids": [
+          10
+        ],
+        "completion_time_ms": 1798024231919,
+        "result": "JobSucceeded",
+        "duration_ms": 21446,
+        "start_utc": "2026-12-23T11:10:10.473000+00:00",
+        "end_utc": "2026-12-23T11:10:31.919000+00:00"
+      },
+      {
+        "job_id": 7,
+        "submission_time_ms": 1798024188937,
+        "stage_ids": [
+          7
+        ],
+        "completion_time_ms": 1798024207918,
+        "result": "JobSucceeded",
+        "duration_ms": 18981,
+        "start_utc": "2026-12-23T11:09:48.937000+00:00",
+        "end_utc": "2026-12-23T11:10:07.918000+00:00"
+      },
+      {
+        "job_id": 1,
+        "submission_time_ms": 1798024143741,
+        "stage_ids": [
+          1
+        ],
+        "completion_time_ms": 1798024161361,
+        "result": "JobSucceeded",
+        "duration_ms": 17620,
+        "start_utc": "2026-12-23T11:09:03.741000+00:00",
+        "end_utc": "2026-12-23T11:09:21.361000+00:00"
+      },
+      {
+        "job_id": 16,
+        "submission_time_ms": 1798024246206,
+        "stage_ids": [
+          16
+        ],
+        "completion_time_ms": 1798024258400,
+        "result": "JobSucceeded",
+        "duration_ms": 12194,
+        "start_utc": "2026-12-23T11:10:46.206000+00:00",
+        "end_utc": "2026-12-23T11:10:58.400000+00:00"
+      },
+      {
+        "job_id": 19,
+        "submission_time_ms": 1798024259630,
+        "stage_ids": [
+          19
+        ],
+        "completion_time_ms": 1798024271790,
+        "result": "JobSucceeded",
+        "duration_ms": 12160,
+        "start_utc": "2026-12-23T11:10:59.630000+00:00",
+        "end_utc": "2026-12-23T11:11:11.790000+00:00"
+      },
+      {
+        "job_id": 25,
+        "submission_time_ms": 1798024285633,
+        "stage_ids": [
+          25
+        ],
+        "completion_time_ms": 1798024297532,
+        "result": "JobSucceeded",
+        "duration_ms": 11899,
+        "start_utc": "2026-12-23T11:11:25.633000+00:00",
+        "end_utc": "2026-12-23T11:11:37.532000+00:00"
+      },
+      {
+        "job_id": 34,
+        "submission_time_ms": 1798024324496,
+        "stage_ids": [
+          34
+        ],
+        "completion_time_ms": 1798024336365,
+        "result": "JobSucceeded",
+        "duration_ms": 11869,
+        "start_utc": "2026-12-23T11:12:04.496000+00:00",
+        "end_utc": "2026-12-23T11:12:16.365000+00:00"
+      },
+      {
+        "job_id": 31,
+        "submission_time_ms": 1798024311531,
+        "stage_ids": [
+          31
+        ],
+        "completion_time_ms": 1798024323386,
+        "result": "JobSucceeded",
+        "duration_ms": 11855,
+        "start_utc": "2026-12-23T11:11:51.531000+00:00",
+        "end_utc": "2026-12-23T11:12:03.386000+00:00"
+      },
+      {
+        "job_id": 22,
+        "submission_time_ms": 1798024272982,
+        "stage_ids": [
+          22
+        ],
+        "completion_time_ms": 1798024284568,
+        "result": "JobSucceeded",
+        "duration_ms": 11586,
+        "start_utc": "2026-12-23T11:11:12.982000+00:00",
+        "end_utc": "2026-12-23T11:11:24.568000+00:00"
+      },
+      {
+        "job_id": 28,
+        "submission_time_ms": 1798024298685,
+        "stage_ids": [
+          28
+        ],
+        "completion_time_ms": 1798024310227,
+        "result": "JobSucceeded",
+        "duration_ms": 11542,
+        "start_utc": "2026-12-23T11:11:38.685000+00:00",
+        "end_utc": "2026-12-23T11:11:50.227000+00:00"
+      },
+      {
+        "job_id": 13,
+        "submission_time_ms": 1798024233924,
+        "stage_ids": [
+          13
+        ],
+        "completion_time_ms": 1798024244998,
+        "result": "JobSucceeded",
+        "duration_ms": 11074,
+        "start_utc": "2026-12-23T11:10:33.924000+00:00",
+        "end_utc": "2026-12-23T11:10:44.998000+00:00"
+      },
+      {
+        "job_id": 5,
+        "submission_time_ms": 1798024186203,
+        "stage_ids": [
+          5
+        ],
+        "completion_time_ms": 1798024187906,
+        "result": "JobSucceeded",
+        "duration_ms": 1703,
+        "start_utc": "2026-12-23T11:09:46.203000+00:00",
+        "end_utc": "2026-12-23T11:09:47.906000+00:00"
+      },
+      {
+        "job_id": 2,
+        "submission_time_ms": 1798024161545,
+        "stage_ids": [
+          2
+        ],
+        "completion_time_ms": 1798024162987,
+        "result": "JobSucceeded",
+        "duration_ms": 1442,
+        "start_utc": "2026-12-23T11:09:21.545000+00:00",
+        "end_utc": "2026-12-23T11:09:22.987000+00:00"
+      },
+      {
+        "job_id": 8,
+        "submission_time_ms": 1798024208058,
+        "stage_ids": [
+          8
+        ],
+        "completion_time_ms": 1798024209450,
+        "result": "JobSucceeded",
+        "duration_ms": 1392,
+        "start_utc": "2026-12-23T11:10:08.058000+00:00",
+        "end_utc": "2026-12-23T11:10:09.450000+00:00"
+      },
+      {
+        "job_id": 11,
+        "submission_time_ms": 1798024232045,
+        "stage_ids": [
+          11
+        ],
+        "completion_time_ms": 1798024233226,
+        "result": "JobSucceeded",
+        "duration_ms": 1181,
+        "start_utc": "2026-12-23T11:10:32.045000+00:00",
+        "end_utc": "2026-12-23T11:10:33.226000+00:00"
+      },
+      {
+        "job_id": 0,
+        "submission_time_ms": 1798024138519,
+        "stage_ids": [
+          0
+        ],
+        "completion_time_ms": 1798024139544,
+        "result": "JobSucceeded",
+        "duration_ms": 1025,
+        "start_utc": "2026-12-23T11:08:58.519000+00:00",
+        "end_utc": "2026-12-23T11:08:59.544000+00:00"
+      },
+      {
+        "job_id": 29,
+        "submission_time_ms": 1798024310296,
+        "stage_ids": [
+          29
+        ],
+        "completion_time_ms": 1798024311022,
+        "result": "JobSucceeded",
+        "duration_ms": 726,
+        "start_utc": "2026-12-23T11:11:50.296000+00:00",
+        "end_utc": "2026-12-23T11:11:51.022000+00:00"
+      },
+      {
+        "job_id": 17,
+        "submission_time_ms": 1798024258465,
+        "stage_ids": [
+          17
+        ],
+        "completion_time_ms": 1798024259188,
+        "result": "JobSucceeded",
+        "duration_ms": 723,
+        "start_utc": "2026-12-23T11:10:58.465000+00:00",
+        "end_utc": "2026-12-23T11:10:59.188000+00:00"
+      },
+      {
+        "job_id": 20,
+        "submission_time_ms": 1798024271852,
+        "stage_ids": [
+          20
+        ],
+        "completion_time_ms": 1798024272543,
+        "result": "JobSucceeded",
+        "duration_ms": 691,
+        "start_utc": "2026-12-23T11:11:11.852000+00:00",
+        "end_utc": "2026-12-23T11:11:12.543000+00:00"
+      },
+      {
+        "job_id": 26,
+        "submission_time_ms": 1798024297595,
+        "stage_ids": [
+          26
+        ],
+        "completion_time_ms": 1798024298273,
+        "result": "JobSucceeded",
+        "duration_ms": 678,
+        "start_utc": "2026-12-23T11:11:37.595000+00:00",
+        "end_utc": "2026-12-23T11:11:38.273000+00:00"
+      },
+      {
+        "job_id": 14,
+        "submission_time_ms": 1798024245071,
+        "stage_ids": [
+          14
+        ],
+        "completion_time_ms": 1798024245748,
+        "result": "JobSucceeded",
+        "duration_ms": 677,
+        "start_utc": "2026-12-23T11:10:45.071000+00:00",
+        "end_utc": "2026-12-23T11:10:45.748000+00:00"
+      },
+      {
+        "job_id": 32,
+        "submission_time_ms": 1798024323449,
+        "stage_ids": [
+          32
+        ],
+        "completion_time_ms": 1798024324124,
+        "result": "JobSucceeded",
+        "duration_ms": 675,
+        "start_utc": "2026-12-23T11:12:03.449000+00:00",
+        "end_utc": "2026-12-23T11:12:04.124000+00:00"
+      },
+      {
+        "job_id": 23,
+        "submission_time_ms": 1798024284632,
+        "stage_ids": [
+          23
+        ],
+        "completion_time_ms": 1798024285245,
+        "result": "JobSucceeded",
+        "duration_ms": 613,
+        "start_utc": "2026-12-23T11:11:24.632000+00:00",
+        "end_utc": "2026-12-23T11:11:25.245000+00:00"
+      },
+      {
+        "job_id": 35,
+        "submission_time_ms": 1798024336424,
+        "stage_ids": [
+          35
+        ],
+        "completion_time_ms": 1798024337029,
+        "result": "JobSucceeded",
+        "duration_ms": 605,
+        "start_utc": "2026-12-23T11:12:16.424000+00:00",
+        "end_utc": "2026-12-23T11:12:17.029000+00:00"
+      },
+      {
+        "job_id": 9,
+        "submission_time_ms": 1798024209614,
+        "stage_ids": [
+          9
+        ],
+        "completion_time_ms": 1798024209659,
+        "result": "JobSucceeded",
+        "duration_ms": 45,
+        "start_utc": "2026-12-23T11:10:09.614000+00:00",
+        "end_utc": "2026-12-23T11:10:09.659000+00:00"
+      },
+      {
+        "job_id": 12,
+        "submission_time_ms": 1798024233377,
+        "stage_ids": [
+          12
+        ],
+        "completion_time_ms": 1798024233412,
+        "result": "JobSucceeded",
+        "duration_ms": 35,
+        "start_utc": "2026-12-23T11:10:33.377000+00:00",
+        "end_utc": "2026-12-23T11:10:33.412000+00:00"
+      },
+      {
+        "job_id": 30,
+        "submission_time_ms": 1798024311132,
+        "stage_ids": [
+          30
+        ],
+        "completion_time_ms": 1798024311165,
+        "result": "JobSucceeded",
+        "duration_ms": 33,
+        "start_utc": "2026-12-23T11:11:51.132000+00:00",
+        "end_utc": "2026-12-23T11:11:51.165000+00:00"
+      },
+      {
+        "job_id": 3,
+        "submission_time_ms": 1798024163096,
+        "stage_ids": [
+          3
+        ],
+        "completion_time_ms": 1798024163126,
+        "result": "JobSucceeded",
+        "duration_ms": 30,
+        "start_utc": "2026-12-23T11:09:23.096000+00:00",
+        "end_utc": "2026-12-23T11:09:23.126000+00:00"
+      },
+      {
+        "job_id": 6,
+        "submission_time_ms": 1798024188052,
+        "stage_ids": [
+          6
+        ],
+        "completion_time_ms": 1798024188082,
+        "result": "JobSucceeded",
+        "duration_ms": 30,
+        "start_utc": "2026-12-23T11:09:48.052000+00:00",
+        "end_utc": "2026-12-23T11:09:48.082000+00:00"
+      },
+      {
+        "job_id": 15,
+        "submission_time_ms": 1798024245835,
+        "stage_ids": [
+          15
+        ],
+        "completion_time_ms": 1798024245865,
+        "result": "JobSucceeded",
+        "duration_ms": 30,
+        "start_utc": "2026-12-23T11:10:45.835000+00:00",
+        "end_utc": "2026-12-23T11:10:45.865000+00:00"
+      },
+      {
+        "job_id": 24,
+        "submission_time_ms": 1798024285337,
+        "stage_ids": [
+          24
+        ],
+        "completion_time_ms": 1798024285362,
+        "result": "JobSucceeded",
+        "duration_ms": 25,
+        "start_utc": "2026-12-23T11:11:25.337000+00:00",
+        "end_utc": "2026-12-23T11:11:25.362000+00:00"
+      },
+      {
+        "job_id": 27,
+        "submission_time_ms": 1798024298380,
+        "stage_ids": [
+          27
+        ],
+        "completion_time_ms": 1798024298404,
+        "result": "JobSucceeded",
+        "duration_ms": 24,
+        "start_utc": "2026-12-23T11:11:38.380000+00:00",
+        "end_utc": "2026-12-23T11:11:38.404000+00:00"
+      },
+      {
+        "job_id": 18,
+        "submission_time_ms": 1798024259292,
+        "stage_ids": [
+          18
+        ],
+        "completion_time_ms": 1798024259314,
+        "result": "JobSucceeded",
+        "duration_ms": 22,
+        "start_utc": "2026-12-23T11:10:59.292000+00:00",
+        "end_utc": "2026-12-23T11:10:59.314000+00:00"
+      },
+      {
+        "job_id": 33,
+        "submission_time_ms": 1798024324219,
+        "stage_ids": [
+          33
+        ],
+        "completion_time_ms": 1798024324241,
+        "result": "JobSucceeded",
+        "duration_ms": 22,
+        "start_utc": "2026-12-23T11:12:04.219000+00:00",
+        "end_utc": "2026-12-23T11:12:04.241000+00:00"
+      },
+      {
+        "job_id": 21,
+        "submission_time_ms": 1798024272636,
+        "stage_ids": [
+          21
+        ],
+        "completion_time_ms": 1798024272657,
+        "result": "JobSucceeded",
+        "duration_ms": 21,
+        "start_utc": "2026-12-23T11:11:12.636000+00:00",
+        "end_utc": "2026-12-23T11:11:12.657000+00:00"
+      }
+    ]
+  },
+  "stage_metrics": {
+    "stage_attempts": 36,
+    "completed_stage_attempts": 36,
+    "failed_stage_attempts": 0,
+    "incomplete_stage_attempts": 0,
+    "sum_of_stage_durations_ms": 187058,
+    "longest_stages": [
+      {
+        "stage_id": 4,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024163611,
+        "completion_time_ms": 1798024186067,
+        "failure_reason": null,
+        "duration_ms": 22456,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 10,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024210474,
+        "completion_time_ms": 1798024231919,
+        "failure_reason": null,
+        "duration_ms": 21445,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 7,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024188939,
+        "completion_time_ms": 1798024207917,
+        "failure_reason": null,
+        "duration_ms": 18978,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 1,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024143746,
+        "completion_time_ms": 1798024161360,
+        "failure_reason": null,
+        "duration_ms": 17614,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 16,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024246207,
+        "completion_time_ms": 1798024258400,
+        "failure_reason": null,
+        "duration_ms": 12193,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 19,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024259630,
+        "completion_time_ms": 1798024271790,
+        "failure_reason": null,
+        "duration_ms": 12160,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 25,
+        "attempt": 0,
+        "name": "parquet at <unknown>:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024285634,
+        "completion_time_ms": 1798024297532,
+        "failure_reason": null,
+        "duration_ms": 11898,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 34,
+        "attempt": 0,
+        "name": "parquet at <unknown>:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024324497,
+        "completion_time_ms": 1798024336365,
+        "failure_reason": null,
+        "duration_ms": 11868,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 31,
+        "attempt": 0,
+        "name": "parquet at <unknown>:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024311532,
+        "completion_time_ms": 1798024323386,
+        "failure_reason": null,
+        "duration_ms": 11854,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 22,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024272982,
+        "completion_time_ms": 1798024284568,
+        "failure_reason": null,
+        "duration_ms": 11586,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 28,
+        "attempt": 0,
+        "name": "parquet at <unknown>:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024298685,
+        "completion_time_ms": 1798024310227,
+        "failure_reason": null,
+        "duration_ms": 11542,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 13,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024233925,
+        "completion_time_ms": 1798024244998,
+        "failure_reason": null,
+        "duration_ms": 11073,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 5,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024186205,
+        "completion_time_ms": 1798024187905,
+        "failure_reason": null,
+        "duration_ms": 1700,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 2,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024161546,
+        "completion_time_ms": 1798024162987,
+        "failure_reason": null,
+        "duration_ms": 1441,
+        "status": "COMPLETED"
+      },
+      {
+        "stage_id": 8,
+        "attempt": 0,
+        "name": "parquet at NativeMethodAccessorImpl.java:0",
+        "number_of_tasks": 2,
+        "submission_time_ms": 1798024208058,
+        "completion_time_ms": 1798024209449,
+        "failure_reason": null,
+        "duration_ms": 1391,
+        "status": "COMPLETED"
+      }
+    ]
+  },
+  "task_and_executor_metrics": {
+    "executor_run_time_ms": 306269,
+    "executor_cpu_time_ns": 277265625000,
+    "executor_deserialize_time_ms": 1703,
+    "jvm_gc_time_ms": 2881,
+    "result_serialization_time_ms": 17,
+    "memory_bytes_spilled": 0,
+    "disk_bytes_spilled": 0,
+    "input_bytes_read": 408464,
+    "input_records_read": 82339440,
+    "output_bytes_written": 1358278945,
+    "output_records_written": 41169720,
+    "shuffle_remote_bytes_read": 0,
+    "shuffle_local_bytes_read": 0,
+    "shuffle_records_read": 0,
+    "shuffle_fetch_wait_time_ms": 0,
+    "shuffle_bytes_written": 0,
+    "shuffle_records_written": 0,
+    "shuffle_write_time_ns": 0,
+    "executor_cpu_time_seconds": 277.266,
+    "shuffle_write_time_ms": 0.0,
+    "memory_bytes_spilled_mb": 0.0,
+    "disk_bytes_spilled_mb": 0.0,
+    "input_bytes_read_mb": 0.39,
+    "output_bytes_written_mb": 1295.356,
+    "shuffle_read_bytes_total": 0,
+    "shuffle_read_mb": 0.0,
+    "shuffle_write_mb": 0.0,
+    "task_attempts": 60,
+    "successful_task_attempts": 60,
+    "failed_task_attempts": 0,
+    "task_duration_ms": {
+      "minimum": 11,
+      "median": 986.5,
+      "maximum": 22414,
+      "average": 5138.133
+    }
+  },
+  "spark_properties": {},
+  "production_parity_reference": {
+    "report_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\reports\\spark\\production_parity\\production_parity_all_20261223T121301.json",
+    "status": "PASS",
+    "totals": {
+      "months_requested": 12,
+      "months_passed": 12,
+      "months_failed_or_error": 0,
+      "input_records": 41169720,
+      "spark_input_reconciled": 41169720,
+      "duckdb_output_reconciled": 41169720
+    },
+    "annual_checks": {
+      "All requested months completed successfully": true,
+      "Spark input reconciliation matches DuckDB input": true,
+      "DuckDB output reconciliation matches DuckDB input": true
+    }
+  },
+  "limitations": [
+    "Stage durations overlap when stages execute concurrently; their sum is not application wall-clock duration.",
+    "Executor runtime is summed across task attempts and is not equivalent to application elapsed time.",
+    "Task metrics may include failed or retried attempts.",
+    "Event log metrics describe the recorded Spark application, not all system-level CPU or memory utilization."
+  ]
+}

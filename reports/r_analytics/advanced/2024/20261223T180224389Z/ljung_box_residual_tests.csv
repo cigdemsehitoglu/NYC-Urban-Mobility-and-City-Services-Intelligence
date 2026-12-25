@@ -1,0 +1,6 @@
+"lag","statistic","df","p_value","note"
+7,361.382708177599,7,0,"Residual serial-correlation diagnostic; interpret alongside model specification."
+14,492.391329112041,14,0,"Residual serial-correlation diagnostic; interpret alongside model specification."
+21,558.402660996575,21,0,"Residual serial-correlation diagnostic; interpret alongside model specification."
+28,575.962429351209,28,0,"Residual serial-correlation diagnostic; interpret alongside model specification."
+42,584.531762924409,42,0,"Residual serial-correlation diagnostic; interpret alongside model specification."

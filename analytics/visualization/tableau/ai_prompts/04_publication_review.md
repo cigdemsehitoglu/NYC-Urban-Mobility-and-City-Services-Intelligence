@@ -1,0 +1,1 @@
+Audit this Tableau Public workbook plan/screenshot before publication. Check data disclosure, workbook extract privacy, hidden sheets, field aliases, row count, date scope, calculated field grain, map joins, chart readability and unsupported claims. Return blockers first. Assume published data is public and downloadable.

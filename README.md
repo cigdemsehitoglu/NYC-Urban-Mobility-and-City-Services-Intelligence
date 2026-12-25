@@ -1,347 +1,336 @@
 # NYC Urban Mobility & City Services Intelligence
 
-**A multi-source data engineering, cloud data warehousing, statistical analytics, and urban intelligence project.**
+**An end-to-end data engineering, analytics, cloud warehousing, and business intelligence portfolio project built with NYC public data.**
 
-## 1. Project Overview
+The project integrates Yellow Taxi mobility, NYC 311 service requests, and NOAA weather observations. It demonstrates a complete analytical workflow—from source acquisition and data quality to cloud warehouses, statistical research, BI products, and an interactive Streamlit application.
 
-NYC Urban Mobility & City Services Intelligence integrates public transportation, municipal service-request, and weather datasets to develop a reproducible analytical environment for urban mobility and city-service research.
-
-The project combines data engineering, data quality, SQL-based analytical modeling, statistical research, and business intelligence.
-
-Its primary objective is to transform heterogeneous public datasets into reliable analytical products and investigate temporal, geographic, and cross-source patterns using evidence-based methods.
-
-### Research Domains
-
-- NYC Yellow Taxi mobility and demand patterns.
-- NYC 311 service-request activity and borough-level comparisons.
-- Weather observations and environmental variation.
-- Integrated mobility, municipal service, and weather analysis.
-
-## 2. Study Scope and Data Sources
-
-The integrated analytical study covers Q2 2024.
-
-| Parameter | Definition |
-|---|---|
-| Integrated study period | April 1 – June 30, 2024 |
-| Calendar days | 91 |
-| Mobility source | NYC Yellow Taxi |
-| Municipal service source | NYC 311 |
-| Weather source | NOAA NCEI |
-| Weather station | GHCND:USW00094728 |
-| Geographic reference | NYC Taxi Zone Lookup |
-
-**Important scope distinction:** The TLC data-engineering pipeline retains annual 2024 coverage, while the integrated TLC–311–NOAA analytical outputs use the common Q2 2024 period.
-
-The two processing scopes are maintained separately.
-
-## 3. Data Engineering Architecture
-
-The project follows a layered data architecture:
-
-```text
-Public Data Sources
-        |
-        v
-Python Data Ingestion
-        |
-        v
-      BRONZE
-        |
-        v
-      SILVER
-        |
-        v
-       GOLD
-        |
-        v
-    DuckDB + dbt
-        |
-        v
-Staging / Intermediate / Marts
-        |
-        v
-Exploratory Data Analysis
-        |
-        v
-Statistical Research
-        |
-        v
-Advanced Analytics
-        |
-        v
-      Power BI
-```
-
-### Data Layers
-
-| Layer | Responsibility | Implementation |
-|---|---|---|
-| Bronze | Source-oriented data preservation | Implemented |
-| Silver | Standardization, transformation, and validation | Implemented |
-| Gold | Integrated analytical datasets | Implemented |
-| dbt | SQL transformations, tests, documentation, and lineage | Implemented and validated |
-
-The active TLC incremental Silver pipeline uses DuckDB and PyArrow. PySpark is not currently part of the validated execution workflow.
-
-## 4. Current Implementation
-
-### Incremental TLC Pipeline
-
-The annual 2024 TLC pipeline currently processes 12 monthly Parquet source files.
-
-Latest recorded processing evidence:
-
-| Metric | Result |
-|---|---:|
-| Input records | 41,169,720 |
-| Accepted records | 41,155,980 |
-| Rejected records | 13,740 |
-| Monthly source files | 12 |
-
-The pipeline includes:
-
-- SHA-256 source checksums.
-- Incremental processing and idempotent reruns.
-- Accepted and rejected record separation.
-- Schema fingerprinting.
-- Manifest-based processing history.
-- JSONL execution logging.
-- Failure recovery and staging cleanup.
-
-### dbt Analytical Modeling
-
-The current dbt project uses dbt Core and dbt-duckdb.
-
-| Component | Count |
-|---|---:|
-| Gold sources | 7 |
-| Staging models | 7 |
-| Intermediate models | 4 |
-| Analytical marts | 3 |
-| Data tests | 34 |
-
-Current analytical marts:
-
-- `mart_daily_mobility_weather`
-- `mart_borough_311_service`
-- `mart_zone_activity_quarterly`
-
-Latest recorded validation includes 34 successful data tests and 48 successful dbt build nodes.
-
-### Pipeline Monitoring
-
-A separate monitoring workflow validates execution history, manifests, and Parquet outputs.
-
-Latest recorded monitoring evidence:
-
-- 2 pipeline runs summarized.
-- 12 monthly manifest entries.
-- 24 Parquet files validated.
-- 48 manifest validation flags passed.
-- 0 failed Parquet validations.
-
-## 5. Technology Stack
-
-| Area | Technology | Status |
-|---|---|---|
-| Data processing | Python, Pandas | Implemented |
-| Parquet processing | PyArrow | Implemented |
-| Local analytical warehouse | DuckDB | Implemented |
-| Storage | Parquet | Implemented |
-| Transformation | dbt Core, dbt-duckdb, SQL | Implemented |
-| Data validation | Python, SQL, dbt tests | Implemented |
-| Workflow orchestration | Apache Airflow | DAG design and static validation |
-| CI automation | GitHub Actions | Workflow prepared; remote execution pending |
-| Cloud warehouse | Snowflake | Planned |
-| Comparative warehouse | BigQuery | Planned |
-| Advanced data quality | Great Expectations, Soda | Planned |
-| Statistical analysis | R | Planned |
-| Predictive modeling | Scikit-learn | Planned |
-| Business intelligence | Power BI, DAX | Planned |
-
-## 6. Exploratory Data Analysis
-
-EDA will be conducted after the core data-engineering and validation work.
-
-Planned investigations include:
-
-- Descriptive statistics and distributions.
-- Missing-value and outlier analysis.
-- Temporal demand patterns.
-- Weekday and weekend comparisons.
-- Geographic and borough-level patterns.
-- Mobility and weather relationships.
-- Municipal service-request distributions.
-- Cross-source exploratory relationships.
-
-R will be used for statistical exploration, visual analysis, and reproducible analytical reporting.
-
-## 7. Statistical Research and Hypothesis Testing
-
-The statistical research phase will use R and, where appropriate, Python.
-
-Potential methods include:
-
-- Welch's t-test.
-- Mann–Whitney U test.
-- ANOVA and Kruskal–Wallis test.
-- Chi-square and Fisher's exact tests.
-- Pearson and Spearman correlation.
-- Confidence intervals and effect-size estimation.
-- Regression and time-series analysis.
-
-Tests will be selected according to variable types, distributions, independence assumptions, sample sizes, and temporal structure.
-
-R code will also be validated using automated tests, including `testthat`, where appropriate.
-
-Software tests and statistical hypothesis tests will be treated as separate validation activities.
-
-## 8. A/B Testing and Experimental Design
-
-A/B testing is an important planned component of the advanced analytics phase, but it must be applied where a genuine experimental design is possible.
-
-The historical TLC, 311, and NOAA datasets are observational. They do not independently provide randomized treatment and control assignments. Therefore, comparing two boroughs, months, zones, or complaint categories does not automatically constitute an A/B test.
-
-### Recommended A/B Testing Applications
-
-**1. Power BI dashboard usability experiment**
-
-This is the most practical first A/B testing application within the project.
-
-Two dashboard designs will be compared:
-
-- Group A: baseline dashboard design.
-- Group B: redesigned dashboard with improved visual hierarchy and KPI presentation.
-
-Participants will be randomly assigned to one version and asked to complete equivalent analytical tasks.
-
-Potential outcome measures:
-
-- Task completion rate.
-- Task completion time.
-- Interpretation accuracy.
-- User error rate.
-
-R will be used to compare outcomes using appropriate statistical tests, confidence intervals, and effect sizes.
-
-**2. NYC 311 reporting or service-routing intervention**
-
-A future controlled pilot could compare:
-
-- Group A: existing reporting guidance.
-- Group B: improved complaint-category guidance or reporting workflow.
-
-Potential outcomes include first-time correct categorization, routing accuracy, reassignment frequency, and reporting errors.
-
-This requires an authorized experiment, valid random assignment, and anonymized treatment-exposure and outcome data. Existing public 311 records alone are insufficient.
-
-### Research Design Alternatives
-
-Where randomization is unavailable, a real and documented intervention may support a quasi-experimental design.
-
-Depending on the available data and assumptions, potential methods include:
-
-- Difference-in-Differences.
-- Interrupted Time Series.
-- Matched comparison groups.
-
-No causal conclusions will be drawn from simple observational correlations.
-
-## 9. Advanced Analytics and Predictive Modeling
-
-Predictive modeling will be introduced only when a clear analytical target and sufficient data are available.
-
-Potential applications include:
-
-- Daily mobility demand estimation.
-- Time-dependent activity analysis.
-- Interpretable baseline models.
-- Decision Tree modeling.
-
-Model development will include chronological validation where appropriate, baseline comparisons, performance evaluation, and interpretation of limitations.
-
-## 10. Cloud Data Warehousing
-
-Snowflake is the primary planned cloud warehouse.
-
-BigQuery will be used for a limited comparative implementation.
-
-The comparison may cover:
-
-- Data loading.
-- SQL transformations.
-- Analytical queries.
-- Storage and compute behavior.
-- Query performance and cost considerations.
-
-Neither platform will be described as deployed until its integration has been implemented and validated.
-
-## 11. Final Business Intelligence
-
-Power BI is the final reporting stage.
-
-Planned dashboard areas:
-
-- **Mobility Intelligence:** taxi activity, trip patterns, fares, and geographic distribution.
-- **City Services Intelligence:** 311 demand, borough comparisons, and closure indicators.
-- **Weather Intelligence:** temperature and precipitation patterns.
-- **Integrated Urban Intelligence:** cross-source analytical findings.
-
-The final semantic model will include documented relationships, table grains, DAX measures, and KPI definitions.
-
-## 12. Engineering, Quality, and Reproducibility
-
-The project emphasizes:
-
-- Source preservation and provenance.
-- Reproducible transformations.
-- Explicit data-quality rules.
-- Incremental and idempotent processing.
-- Automated code validation.
-- Workflow monitoring.
-- SQL documentation and lineage.
-- Version control and CI automation.
-- Transparent research assumptions and limitations.
-
-Existing source data and validated outputs must not be overwritten without appropriate safeguards and review.
-
-## 13. Project Status and Roadmap
-
-| Phase | Scope | Status |
-|---|---|---|
-| Data ingestion | Public source acquisition | Implemented |
-| Bronze | Source inventory and profiling | Implemented |
-| Silver | DuckDB and PyArrow ETL | Implemented |
-| Gold | Integrated analytical datasets | Implemented |
-| dbt Core | Models, tests, documentation, lineage | Implemented and validated |
-| Pipeline monitoring | Execution history and output validation | Implemented |
-| Airflow | DAG design and static validation | Implemented; runtime pending |
-| GitHub Actions | CI workflow and local validation | Prepared; remote execution pending |
-| Advanced data quality | Great Expectations and Soda | Planned |
-| R / EDA | Exploratory and descriptive analysis | Planned |
-| R / Statistics | Hypothesis testing and time-series research | Planned |
-| Experimental research | A/B testing and justified quasi-experiments | Planned |
-| Snowflake | Primary cloud warehouse | Planned |
-| BigQuery | Comparative warehouse implementation | Planned |
-| Predictive analytics | Scikit-learn and interpretable modeling | Planned |
-| Power BI | Semantic model, DAX, dashboards | Planned |
-
-## 14. Documentation
-
-Further technical details are available in:
-
-- `README_DETAILED.md` — Detailed technical architecture and methodology.
-- `docs/ARCHITECTURE.md` — System architecture.
-- `docs/DATA_SOURCES.md` — Source provenance.
-- `docs/DATA_DICTIONARY.md` — Data definitions.
-- `docs/LIMITATIONS.md` — Data limitations.
-- `docs/etl/README.md` — ETL methodology.
-- `docs/etl/pipeline_observability.md` — Pipeline monitoring.
-- `docs/eda/README.md` — EDA methodology.
-- `docs/intelligence_research/README.md` — Research methodology.
-- `dbt/README.md` — dbt implementation.
+> **Project evidence date:** 25 December 2026  
+> **Integrated analytical scope:** Q2 2024 (1 April–30 June 2024; 91 days)  
+> **Annual mobility scope:** 2024 Yellow Taxi data
 
 ---
 
-**Project principle:** Build reliable data foundations, validate every transformation, apply appropriate statistical methods, and make analytical and causal claims only when supported by evidence.
+## Project highlights
+
+- **Annual data engineering:** incremental DuckDB/PyArrow ETL, accepted/rejected records, manifests, checksums, and recovery tests.
+- **Independent validation:** Apache Spark annual processing, 12/12 monthly parity checks against DuckDB outputs, and Deequ validation across 384 constraints.
+- **Analytical modeling:** dbt Core with 14 models across staging, intermediate, and mart layers.
+- **Cloud warehouses:** Snowflake implementation and a comparative BigQuery Sandbox implementation.
+- **Research:** R/Python EDA, statistical analysis, time-series evaluation, and a clearly labeled A/B simulation study.
+- **Business intelligence:** published Looker Studio and Tableau Public dashboards, plus a portable local Metabase package.
+- **Interactive portfolio:** a 17-page Streamlit application with engineering, analytics, business case studies, Q&A, visual evidence, presentations, and interview content.
+
+## Explore the project
+
+| Deliverable | Status | Link |
+|---|---|---|
+| Looker Studio dashboard | Published | [Open report](https://datastudio.google.com/s/udTVowoxys8) |
+| Tableau Public dashboard | Published | [Open workbook](https://public.tableau.com/views/NYC_Urban_Mobility_2024_twbx/02-TripEconomicsPaymentIntelligence?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) |
+| Metabase | Local package; not a hosted service | `data/exports/visualization/metabase/` |
+| Streamlit application | Built and locally validated; Community Cloud deployment-ready | `streamlit_app/app.py` |
+| Detailed technical documentation | Available in the companion document | [`README_DETAILED.md`](README_DETAILED.md) |
+
+The Streamlit Community Cloud URL will be added here after the app is deployed successfully and its public URL has been verified.
+
+---
+
+## Data scope
+
+The project keeps two data scopes separate:
+
+**Annual TLC 2024 engineering**
+
+Twelve monthly Yellow Taxi source files are processed through the annual Bronze/Silver workflow and annual Gold outputs.
+
+**Integrated Q2 2024 city intelligence**
+
+TLC Yellow Taxi, NYC 311, NOAA station `GHCND:USW00094728`, and Taxi Zone Lookup are aligned to the 91-day Q2 period.
+
+Annual TLC record counts are not Q2 integrated Gold counts.
+
+## Architecture
+
+```text
+Public Sources
+  TLC | NYC 311 | NOAA | Taxi Zone Lookup
+                 |
+                 v
+          Source Acquisition
+                 |
+                 v
+       Bronze -> Silver -> Gold
+                 |
+       +---------+----------+
+       |                    |
+       v                    v
+ DuckDB / PyArrow       Spark / Deequ
+ Incremental ETL        Independent validation
+       |                    |
+       +---------+----------+
+                 |
+                 v
+              dbt Core
+      Sources / Staging / Intermediate / Marts
+                 |
+       +---------+----------+
+       |                    |
+       v                    v
+ Cloud Warehouses      R / Python Research
+ Snowflake / BigQuery  EDA / Statistics / Time Series
+       |
+       v
+ BI Products and Streamlit
+ Looker Studio / Tableau / Metabase / Streamlit
+```
+
+## Key implementation evidence
+
+| Area | Recorded evidence |
+|---|---|
+| Annual TLC ETL | 41,169,720 input; 41,155,980 accepted; 13,740 rejected |
+| Spark regression | 70/70 checks passed |
+| Spark vs DuckDB parity | 12/12 monthly partitions passed |
+| Deequ | 384 constraints across 12 monthly partitions; 0 failures |
+| Annual Gold | 366 days and 8,784 hourly cells |
+| Q2 Gold | 7 datasets and 22,285 combined table rows |
+| dbt | 7 sources and 14 models |
+| BigQuery latest test-only validation | 35/35 tests passed; 0 stored failures |
+| Snowflake Landing reconciliation | 7/7 tables; 22,285 expected and loaded rows |
+| BI export integrity | 3 manifests; 49/49 output hashes and sizes matched |
+| Metabase SQLite | Integrity check `ok`; 16 tables |
+| Streamlit | 17/17 page renders; 17/17 local routes returned HTTP 200 |
+
+These are run-specific results, not guarantees about future source updates or runtime environments. The latest BigQuery test-only validation did not run `dbt run` or `dbt build`.
+
+## Streamlit application
+
+The application contains 17 pages:
+
+1. Overview
+2. Questions
+3. Data Sources
+4. Annual Mobility
+5. City Services
+6. Environment
+7. Statistical Research
+8. Data Engineering
+9. Data Quality
+10. Cloud Delivery
+11. Executive Portfolio Brief
+12. Business Casebook
+13. Questions & Answers
+14. Visual Evidence Library
+15. Dashboards & BI Products
+16. Presentations & Documentation
+17. Interview Studio
+
+The business-facing section includes 10 case studies, a 155-question evidence catalogue, 38 visual assets, and six presentation files (three PowerPoint files and three PDF versions). The Interview Studio contains 15 role-focused questions and answers.
+
+### Run locally
+
+Python 3.12 is recommended. From the repository root:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r streamlit_app/requirements.txt
+streamlit run streamlit_app/app.py
+```
+
+The Cloud entrypoint is `streamlit_app/app.py`; app dependencies are pinned in `streamlit_app/requirements.txt`.
+
+### Streamlit Community Cloud configuration
+
+| Setting | Value |
+|---|---|
+| Repository | `cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence` |
+| Branch | `main` |
+| App file path | `streamlit_app/app.py` |
+| Python | 3.12 |
+| Requirements file | `streamlit_app/requirements.txt` |
+
+The public application link should be added only after a successful Community Cloud deployment.
+
+---
+
+## Technology stack
+
+| Domain | Technologies |
+|---|---|
+| Data engineering | Python, DuckDB, PyArrow, Parquet, Apache Spark |
+| Data quality | Pandera, Deequ, dbt tests, SQL, SHA-256 reconciliation |
+| Transformation | dbt Core, SQL |
+| Cloud warehousing | Snowflake, BigQuery Sandbox |
+| Analytics | R, Python, statistical methods, time-series evaluation |
+| BI and presentation | Looker Studio, Tableau Public, Metabase, Streamlit, Plotly |
+| Orchestration and CI design | Airflow DAGs, GitHub Actions, Docker, Kubernetes, Kustomize |
+
+## Important implementation boundaries
+
+The project is complete within its documented engineering, analytical, and BI scope. The following distinctions remain explicit:
+
+- Streamlit is locally validated and prepared for Community Cloud; a public Cloud URL is pending successful deployment.
+- Looker Studio and Tableau Public are published. Metabase is a portable local package, not a hosted service.
+- Airflow DAGs are defined and statically validated; an operational scheduler is not claimed.
+- Dockerfiles and Kubernetes manifests passed local validation; image builds and live cluster execution are not claimed.
+- GitHub Actions workflow contracts passed local checks; a successful remote workflow run is not claimed.
+- The object-storage contract has a local test adapter; no production cloud object-storage backend is claimed.
+- The A/B workstream is a simulation/design-validation study, not a real-world randomized intervention.
+- Observational associations are not described as causal effects.
+- Snowflake/BigQuery mart row-count parity is not full row-value parity.
+
+## Repository guide
+
+| Path | Contents |
+|---|---|
+| `analytics/` | Visualization preparation and experiment work |
+| `data/gold/` | Reviewed annual and Q2 analytical datasets |
+| `data/exports/visualization/` | BI export packages and portable manifests |
+| `dbt/` | Models, tests, macros, and documentation |
+| `docs/` | Architecture, methodology, data, validation, and application documentation |
+| `documentation/` | Jira and Confluence documentation/import packs |
+| [Kubernetes guide](kubernetes/README.md) and `docker/` | Container and Kubernetes implementation materials |
+| `R/` and `reports/` | Statistical analysis and versioned evidence |
+| `scripts/` and `src/` | Reproducible pipelines and reusable code |
+| `streamlit_app/` | Streamlit application entrypoint, pages, and assets |
+
+For the full architecture, implementation inventory, validation detail, cloud work, BI package description, and limitations, see **[`README_DETAILED.md`](README_DETAILED.md)**.
+
+## Data and security notes
+
+Only reviewed, allowlisted analytical outputs belong in the public repository. Credentials, private keys, local dbt profiles, Streamlit secrets, virtual environments, local databases, temporary backups, and unreviewed raw data must remain excluded.
+
+The analytical outputs retain source and geographic limitations. In particular, special geographic labels such as `EWR`, outside-NYC, `N/A`, and `Unknown` are not silently reassigned to NYC boroughs; weather represents one NOAA station; and 311 request creation and closure are treated as separate events.
+
+---
+
+**Built as an evidence-based Data Engineering portfolio project, with end-to-end analytical and business-facing deliverables.**
+
+## Kubernetes architecture
+
+Kubernetes defines the declarative execution and resource-governance contract for containerized ETL workloads. See [Why Kubernetes is used](kubernetes/WHY_KUBERNETES.md).
+
+<!-- ENGINEERING_RESEARCH_WORKSTREAMS_START -->
+
+## Engineering and Research Workstreams
+
+The project is organized into distinct engineering, analytical, statistical, and business-intelligence workstreams. Each stage has a defined responsibility and supporting source code, documentation, or validation evidence.
+
+### 1. Data Acquisition and ETL
+
+Public NYC mobility, municipal-service, weather, and geographic reference data are acquired and processed through a layered data workflow.
+
+The engineering scope includes Bronze source preservation, Silver standardization and validation, and Gold analytical data products. Annual 2024 Yellow Taxi processing is maintained separately from the integrated Q2 2024 mobility, 311, and weather study.
+
+The annual Spark Silver pipeline records 41,155,980 accepted rows and 13,740 rejected rows. Monthly Spark-to-DuckDB Parquet parity was validated for 12/12 months, and the annual Deequ quality run recorded 384 constraints with zero failures.
+
+**Technical resources:** [ETL technical guide](docs/etl/README.md); [ETL source code](scripts/etl/); [Spark pipeline source](scripts/spark/).
+
+### 2. Exploratory Data Analysis (EDA)
+
+EDA is used to understand distributions, missingness, temporal variation, geographic patterns, and relationships across Yellow Taxi trips, NYC 311 service requests, weather observations, and taxi zones.
+
+It provides the analytical foundation for subsequent statistical testing and time-series work. Exploratory findings are distinguished from inferential conclusions and causal claims.
+
+**Technical resources:** [EDA technical guide](docs/eda/README.md); [R project guide](R/README.md).
+
+### 3. Statistical Analysis and Hypothesis Testing
+
+The statistical workstream evaluates distributions, weekday and weekend differences, uncertainty, group comparisons, and regression-based relationships.
+
+The analysis includes distribution diagnostics, bootstrap-based uncertainty estimation, hypothesis tests, and regression diagnostics using heteroskedasticity and autocorrelation-consistent methods where appropriate.
+
+A/B simulation and statistical validation are documented separately. Simulation results are not presented as evidence of a real-world intervention or causal impact.
+
+**Evidence and methodology:** [Core R analytics outputs](reports/r_analytics/2024/20261223T175147064Z/); [Advanced R analytics outputs](reports/r_analytics/advanced/2024/20261223T180224389Z/); [A/B statistical validation closeout](documentation/confluence/pages/AB_Testing_Statistical_Validation_Closeout.md).
+
+### 4. Time-Series Analysis and Forecasting
+
+Time-series analysis examines daily and weekly mobility patterns, trend and seasonal structure, autocorrelation, and forecasting performance.
+
+The work includes STL decomposition, ACF and PACF diagnostics, dynamic regression comparisons, and rolling-origin evaluation. Model assessment uses out-of-sample errors rather than treating in-sample fit as proof of predictive performance.
+
+The recorded rolling-origin comparison identifies the Weekday_ARIMA_Errors specification with an MAE of approximately 8,995.199 trips.
+
+**Analysis outputs:** [Core R analytics outputs](reports/r_analytics/2024/20261223T175147064Z/); [Advanced R analytics outputs](reports/r_analytics/advanced/2024/20261223T180224389Z/).
+
+### 5. Advanced R Analytics
+
+R analytics are organized into core and advanced analytical workstreams, with a recorded inventory of 39 analysis outputs: 16 core and 23 advanced.
+
+The outputs include temporal profiles, distribution plots, STL decomposition, autocorrelation diagnostics, regression residual analysis, zone concentration and monthly HHI, payment composition, and diagnostic summaries.
+
+**Technical resources:** [R project guide](R/README.md); [Core R analytics outputs](reports/r_analytics/2024/20261223T175147064Z/); [Advanced R analytics outputs](reports/r_analytics/advanced/2024/20261223T180224389Z/).
+
+### 6. Object Storage Abstraction and Contract Testing
+
+A provider-neutral object-storage interface is implemented with a local contract-test adapter. The abstraction covers metadata lookup, reads and writes, conditional writes, upload and download, listing, generation and checksum metadata, create-only operations, generation-matched writes, immutable content blobs, atomic metadata pointers, path-key validation, local locking, and interrupted-publication recovery.
+
+The recorded local object-storage contract suite passed 12/12 tests.
+
+This is a local contract implementation. It is not represented as a production AWS S3, Google Cloud Storage, or other cloud-bucket deployment.
+
+**Source and tests:** [Storage contracts](scripts/storage/contracts.py); [Local object-store implementation](scripts/storage/local_object_store.py); [Object-storage contract tests](scripts/storage/test_local_object_store.py).
+
+### 7. Cloud Data Warehousing — BigQuery and Snowflake
+
+The project maintains separate BigQuery and Snowflake warehouse workstreams. Both use dbt-based SQL modeling and warehouse-specific validation evidence.
+
+**BigQuery:** The ingestion manifest records seven loaded tables and 22,285 rows, with expected and loaded row counts matching. The recorded dbt execution includes three successful mart models and three associated successful tests. A separate archived test-only validation passed 35/35 tests. The project manifest defines 14 models and seven sources; this does not imply that all 14 models were executed in the same run.
+
+**Snowflake:** The project includes a separate warehouse environment, Landing ingestion, dbt transformations, and warehouse validation materials. Snowflake evidence is maintained independently from BigQuery evidence.
+
+Warehouse test-only runs, successful model executions, ingestion records, and dry-run checks are reported as distinct evidence types.
+
+**Technical resources:** [BigQuery ingestion manifest](reports/cloud_warehouse/bigquery/bigquery_ingestion_manifest.csv); [BigQuery validation summary](reports/warehouse_validation/bigquery/20261223T183736Z/bigquery_validation_summary.json); [Snowflake technical guide](docs/cloud_warehouse/snowflake/README.md).
+
+### 8. Workflow Orchestration — Airflow
+
+The repository contains two Airflow DAG definitions:
+
+- [City intelligence dbt DAG](orchestration/airflow/dags/nyc_city_intelligence_dbt.py)
+- [TLC incremental pipeline DAG](orchestration/airflow/dags/nyc_tlc_incremental_pipeline.py)
+
+They represent the dbt city-intelligence workflow and the incremental TLC pipeline workflow. Static DAG validation and orchestration contract checks are maintained alongside the DAG source.
+
+The presence and validation of DAG definitions are not presented as proof of a live Airflow scheduler execution.
+
+### 9. Containerization and Kubernetes
+
+Docker provides container packaging, while Kubernetes defines declarative workload execution, configuration, isolation, and resource governance. The repository includes batch Jobs, a reusable Kustomize base and kind-CI overlay, namespace configuration, ResourceQuota, LimitRange, ServiceAccount, ConfigMap, admission test manifests, and validation tooling.
+
+Recorded local validation evidence includes:
+
+| Validation area | Result |
+|---|---:|
+| Kubernetes manifests | 32/32 |
+| Docker configuration | 19/19 |
+| Cross-file integration | 13/13 |
+| ETL Dockerfile | 21/21 |
+| ETL Kubernetes contract | 56/56 |
+| Resource governance contract | 56/56 |
+| Pod Security contract | 17/17 |
+| Image supply-chain contract | 24/24 |
+| Kubernetes CI contract | 62/62 |
+| Kustomize render | PASS |
+| ETL recovery | 6/6 |
+
+These are local static, structural, contract, and rendering checks. They do not establish a successful production deployment, live kind-cluster Job execution, live API admission test, Docker image publication, actual Trivy image scan, or successful remote GitHub-hosted workflow run.
+
+**Technical resources:** [Kubernetes guide](kubernetes/README.md); [Why Kubernetes is used](kubernetes/WHY_KUBERNETES.md); [Kubernetes validation suite](kubernetes/validation/).
+
+### 10. Business Intelligence and Streamlit
+
+The business-intelligence workstream turns validated analytical products into business-facing visualizations, reports, and interactive project exploration.
+
+The repository includes a Streamlit application and visual deliverables for Looker Studio, Tableau, and Metabase. These outputs support executive summaries, mobility and city-service analysis, data-quality communication, research exploration, and interview-oriented project presentation.
+
+The presence of application source and visualization exports is distinguished from an externally published or production-hosted application.
+
+**Technical resources:** [Streamlit documentation](docs/streamlit/README.md); [Looker Studio pack](analytics/visualization/lookerstudio/); [Tableau pack](analytics/visualization/tableau/); [Metabase pack](analytics/visualization/metabase/).
+
+---
+
+For the complete technical architecture, detailed implementation notes, and supporting project evidence, see [README_DETAILED.md](README_DETAILED.md).
+
+<!-- ENGINEERING_RESEARCH_WORKSTREAMS_END -->

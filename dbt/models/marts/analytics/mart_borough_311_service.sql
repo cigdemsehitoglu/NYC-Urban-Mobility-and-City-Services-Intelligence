@@ -15,10 +15,7 @@ SELECT
     total_requests - closed_requests AS open_or_unclosed_requests,
     CASE
         WHEN total_requests > 0
-        THEN ROUND(
-            100.0 * closed_requests / total_requests,
-            2
-        )
+        THEN {{ nyc_percentage_2dp('closed_requests', 'total_requests') }}
         ELSE NULL
     END AS cohort_closure_rate_pct
 FROM {{ ref('int_311_daily_borough_enriched') }}

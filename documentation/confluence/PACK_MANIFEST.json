@@ -1,0 +1,141 @@
+{
+  "package": "NYC_Mobility_Confluence_Pack",
+  "file_count": 27,
+  "files": [
+    {
+      "path": "PACK_SCOPE.md",
+      "bytes": 441,
+      "sha256": "a1f08b58d66e7b01e7fc9626cd7f8506b62e932486494b8e6e50952bf87e3261"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6765,
+      "sha256": "8fcc4b9b2345b3da7ae9e865f02708ead657a483f944bea6e1306247b9ad55c0"
+    },
+    {
+      "path": "README_TR.md",
+      "bytes": 2177,
+      "sha256": "2aa8076c44bc73a3cea8e27a9cc8d883b4da3007140949aab323b21d6f763a06"
+    },
+    {
+      "path": "metadata/evidence_matrix.csv",
+      "bytes": 2132,
+      "sha256": "053b1aeb407889d69b8ed31c0e0c1683497ea4f16b6c1b1c7aeb70fc7abea071"
+    },
+    {
+      "path": "metadata/page_tree.csv",
+      "bytes": 1531,
+      "sha256": "04e7d295dfb6b78c64f6c0bacbbd23cfae11643d0f85bac2d675bdefc9a5bc7b"
+    },
+    {
+      "path": "metadata/question_answer_matrix.csv",
+      "bytes": 2767,
+      "sha256": "d169b1e29d0b37fc18a11fbcf9275bb06436ca12a74ad7e783ba953e5b2d7791"
+    },
+    {
+      "path": "pages/00_Home.md",
+      "bytes": 2667,
+      "sha256": "c3a78af702a73f3259a2affe9bef220102fbd7fd74da7531ecb2d230a652a239"
+    },
+    {
+      "path": "pages/01_Project_Overview_and_Scope.md",
+      "bytes": 1321,
+      "sha256": "62e3c28f32484e0dc3613f6115e1500d6f4317cd7de513d804b1708b695dff9d"
+    },
+    {
+      "path": "pages/02_Architecture_and_Data_Flow.md",
+      "bytes": 1555,
+      "sha256": "1d4cf40bb7896ee3dda2ecc1be4638f17c23ba26ce50fa7f5cb1107e71152f52"
+    },
+    {
+      "path": "pages/03_Source_Inventory_and_Provenance.md",
+      "bytes": 1268,
+      "sha256": "2c731650f8b0949568a7f4b8923da3e4b86b0e563db415713a5d0edf074c1d24"
+    },
+    {
+      "path": "pages/04_Bronze_and_Silver_Engineering.md",
+      "bytes": 1054,
+      "sha256": "c77eebf16d07857ed4b5e451dfd50db328c837697257a145f4395f5c31d44b28"
+    },
+    {
+      "path": "pages/05_Gold_Data_Products.md",
+      "bytes": 1204,
+      "sha256": "451fcc03e130a7379a19e2e0397d20f96410cc7b03923e7b6b66dea0039ed2fd"
+    },
+    {
+      "path": "pages/06_Data_Quality_and_Validation.md",
+      "bytes": 1364,
+      "sha256": "92e182097230499a2a1e707158065417b1fc43a04d744d107b9d1f962a184307"
+    },
+    {
+      "path": "pages/07_R_Analytics_and_Findings.md",
+      "bytes": 1465,
+      "sha256": "438423b89b6986560fb5f36fea0fdf688fe56e71b27bdd84b1d68baf9f6cb5dc"
+    },
+    {
+      "path": "pages/08_dbt_Model_Layer.md",
+      "bytes": 900,
+      "sha256": "e6662180aadf569951e349de3a8a3f6bab41359a4d2a12c298c3e9ed85f98a45"
+    },
+    {
+      "path": "pages/09_BigQuery_Validation.md",
+      "bytes": 1075,
+      "sha256": "434c17efeff2702702c87318820e781d144b9624657c3817339c14dc2f264e6a"
+    },
+    {
+      "path": "pages/10_Snowflake_Status_and_Cost_Gate.md",
+      "bytes": 1718,
+      "sha256": "e77876ce66233f21e979165274d29ba830e82665de2e621718debb0b46ff598b"
+    },
+    {
+      "path": "pages/11_Warehouse_Comparison.md",
+      "bytes": 1362,
+      "sha256": "a47dee61eea51b3d0036a35e6e791b65c6684a70c641a0fd14bdabe5779a76c7"
+    },
+    {
+      "path": "pages/12_Governance_Risks_and_Decisions.md",
+      "bytes": 1825,
+      "sha256": "f956db6f8fb25995e8596788033071bb261f7f80b724378f0c90190cffc39f00"
+    },
+    {
+      "path": "pages/13_Power_BI_Handoff.md",
+      "bytes": 1633,
+      "sha256": "60521d959660b1418239021fca2184fe4a246008ac6ae0b236450bc0167ebc37"
+    },
+    {
+      "path": "pages/14_Runbook_and_Reproducibility.md",
+      "bytes": 2087,
+      "sha256": "6aaeac673f8a0ed4751d73e63285513ea58796c7c03aa6a71a9287deb206b0d1"
+    },
+    {
+      "path": "pages/15_Evidence_Register.md",
+      "bytes": 2613,
+      "sha256": "fce9b6f58ed025a117f93046f20ba9d69fbed7beb2551224a7734f09d1b80d7a"
+    },
+    {
+      "path": "publishing/PUBLISHING_GUIDE.md",
+      "bytes": 1504,
+      "sha256": "921e817673ad0801bcb343fdd983e0f230281dd0e3c33ed341518695496834dd"
+    },
+    {
+      "path": "templates/data_product_contract.md",
+      "bytes": 265,
+      "sha256": "54244019e4be0c1c3e02d657b6afa47649a26e4e7bfdd84f6e4c22ce7caf6f70"
+    },
+    {
+      "path": "templates/decision_record.md",
+      "bytes": 392,
+      "sha256": "5ddc811cbf54170e562fc22f2e3a081a91520ea10fe371cb8150fd7201e2101e"
+    },
+    {
+      "path": "templates/release_note.md",
+      "bytes": 226,
+      "sha256": "d452dd4652f829525c1836fe6c86a55e14205c01dcd68f359685e25d6ce80b76"
+    },
+    {
+      "path": "templates/standard_technical_page.md",
+      "bytes": 541,
+      "sha256": "f818bceca103fddb7f47c2299e8fc06a482ec503d2ae72b42c3abe70a4fe3f8e"
+    }
+  ]
+}

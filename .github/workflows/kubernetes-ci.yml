@@ -1,0 +1,363 @@
+name: NYC Kubernetes Integration CI
+
+'on':
+  push:
+    paths:
+      - 'docker/kubernetes/**'
+      - 'kubernetes/**'
+      - 'scripts/etl/tlc_incremental_pipeline.py'
+      - 'scripts/etl/**'
+      - 'scripts/storage/**'
+      - '.dockerignore'
+      - '.github/workflows/kubernetes-ci.yml'
+  pull_request:
+    paths:
+      - 'docker/kubernetes/**'
+      - 'kubernetes/**'
+      - 'scripts/etl/tlc_incremental_pipeline.py'
+      - 'scripts/etl/**'
+      - 'scripts/storage/**'
+      - '.dockerignore'
+      - '.github/workflows/kubernetes-ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nyc-kubernetes-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  kubernetes-integration:
+    name: kind Kubernetes integration test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install validation and ETL test dependencies
+        run: |
+          python -m pip install --disable-pip-version-check "PyYAML==6.0.5" "duckdb==2.0.1"
+
+      - name: Validate manifest security policies
+        run: |
+          python kubernetes/validation/validate_manifests.py
+
+      - name: Validate Docker build context and image configuration
+        run: |
+          python kubernetes/validation/validate_docker.py
+      - name: Validate cross-file Kubernetes CI contract
+        run: |
+          python kubernetes/validation/validate_ci_contract.py
+      - name: Validate cross-file integration contract
+        run: |
+          python kubernetes/validation/validate_integration_contract.py
+
+      - name: Validate ETL Docker image contract
+        run: |
+          python kubernetes/validation/validate_etl_docker.py
+
+      - name: Validate ETL Kubernetes workload contract
+        run: |
+          python kubernetes/validation/validate_etl_kubernetes.py
+
+      - name: Validate image supply-chain contract
+        run: |
+          python kubernetes/validation/validate_image_supply_chain.py
+      - name: Validate Kubernetes resource governance
+        run: |
+          python kubernetes/validation/validate_resource_governance.py
+      - name: Run incremental ETL recovery tests on runner
+        run: |
+          python -m compileall -q scripts/etl/tlc_incremental_pipeline.py scripts/etl/test_tlc_incremental_pipeline.py scripts/etl/test_tlc_runtime_overrides.py scripts/etl/fixtures/create_tlc_k8s_fixture.py scripts/storage kubernetes/validation
+          python scripts/etl/test_tlc_incremental_pipeline.py
+
+      - name: Run ETL runtime override integration test
+        run: |
+          python scripts/etl/test_tlc_runtime_overrides.py
+
+      - name: Run local object-store contract tests
+        run: |
+          python scripts/storage/test_local_object_store.py
+
+      - name: Validate Pod Security Admission contract
+        run: |
+          python kubernetes/validation/validate_pod_security_admission.py
+      - name: Validate Kubernetes schemas with Kubeconform
+        run: |
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE:/work" \
+            -w /work \
+            ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e \
+            -strict \
+            -verbose \
+            -summary \
+            kubernetes/compatibility-copies/namespace.yaml \
+            kubernetes/jobs/incremental-etl-integration-test-job.yaml \
+            kubernetes/config/resource-quota.yaml \
+            kubernetes/config/limit-range.yaml \
+            kubernetes/config/etl-service-account.yaml \
+            kubernetes/config/etl-fixture-configmap.yaml \
+            kubernetes/compatibility-copies/incremental-etl-fixture-job.yaml
+
+      - name: Create ephemeral kind cluster
+        uses: helm/kind-action@ea822c7bf1874f08e5a491df991c228edffc3376 # v1.15.2
+        with:
+          version: v0.33.0
+          cluster_name: nyc-mobility-ci
+          wait: 120s
+
+      - name: Build integration test image
+        run: |
+          docker build \
+            --file docker/kubernetes/Dockerfile \
+            --tag nyc-mobility-k8s-test:ci \
+            .
+
+      - name: Load image into kind
+        run: |
+          kind load docker-image \
+            nyc-mobility-k8s-test:ci \
+            --name nyc-mobility-ci
+
+      - name: Build ETL runtime image
+        run: |
+          docker build \
+            --file docker/kubernetes/etl.Dockerfile \
+            --tag nyc-mobility-etl:ci \
+            .
+
+      - name: Load ETL image into kind
+        run: |
+          kind load docker-image \
+            nyc-mobility-etl:ci \
+            --name nyc-mobility-ci
+
+      - name: Generate container SBOMs and security baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/container-security" "$RUNNER_TEMP/trivy-cache" "$RUNNER_TEMP/image-archives"
+          TRIVY_IMAGE="ghcr.io/aquasecurity/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36"
+
+          # Export the local images as archives instead of granting the scanner access to the Docker socket.
+          docker save nyc-mobility-k8s-test:ci -o "$RUNNER_TEMP/image-archives/integration-test.tar"
+          docker save nyc-mobility-etl:ci -o "$RUNNER_TEMP/image-archives/etl-runtime.tar"
+
+          run_trivy() {
+            docker run --rm \
+              -v "$RUNNER_TEMP/image-archives:/images:ro" \
+              -v "$GITHUB_WORKSPACE:/work:ro" \
+              -v "$RUNNER_TEMP/trivy-cache:/root/.cache/trivy" \
+              -v "$RUNNER_TEMP/container-security:/out" \
+              "$TRIVY_IMAGE" "$@"
+          }
+
+          scan_image() {
+            local archive="$1"
+            local name="$2"
+            echo "Generating CycloneDX SBOM for ${name}"
+            run_trivy image \
+              --input "/images/${archive}" \
+              --format cyclonedx \
+              --output "/out/${name}-sbom.cdx.json"
+
+            echo "Generating vulnerability, secret, and license baseline for ${name}"
+            run_trivy image \
+              --input "/images/${archive}" \
+              --scanners vuln,secret,license \
+              --severity UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL \
+              --format json \
+              --output "/out/${name}-findings.json" \
+              --exit-code 0
+          }
+
+          scan_image "integration-test.tar" "integration-test"
+          scan_image "etl-runtime.tar" "etl-runtime"
+
+          echo "Scanning Kubernetes Base and Dockerfiles for configuration misconfigurations"
+          run_trivy config \
+            --severity UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL \
+            --format json \
+            --output /out/kubernetes-docker-misconfigurations.json \
+            --exit-code 0 \
+            /work/kubernetes/base \
+            /work/docker/kubernetes
+
+          rm -f "$RUNNER_TEMP/image-archives/integration-test.tar" "$RUNNER_TEMP/image-archives/etl-runtime.tar"
+
+      - name: Upload container security reports and SBOMs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: container-security-${{ github.run_id }}
+          path: ${{ runner.temp }}/container-security/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Apply Kubernetes namespace
+        run: |
+          kubectl apply -f kubernetes/compatibility-copies/namespace.yaml
+
+      - name: Apply Namespace resource governance policies
+        run: |
+          kubectl apply -f kubernetes/config/resource-quota.yaml
+          kubectl apply -f kubernetes/config/limit-range.yaml
+          kubectl apply -f kubernetes/config/etl-service-account.yaml
+
+      - name: Verify ResourceQuota rejects an over-budget Pod
+        shell: bash
+        run: |
+          set -euo pipefail
+          LOG_FILE="$RUNNER_TEMP/resource-quota-admission.log"
+          if kubectl create --dry-run=server -f kubernetes/tests/admission/resource-quota-exceeded-pod.yaml > "$LOG_FILE" 2>&1; then
+            cat "$LOG_FILE"
+            echo "ERROR: ResourceQuota unexpectedly admitted the over-budget Pod."
+            exit 1
+          fi
+          cat "$LOG_FILE"
+          if ! grep -Eqi 'exceeded quota.*nyc-mobility-compute|nyc-mobility-compute.*exceeded quota' "$LOG_FILE"; then
+            echo "ERROR: Pod was rejected, but not by the expected ResourceQuota."
+            exit 1
+          fi
+          echo "PASS: ResourceQuota rejected the over-budget Pod."
+
+      - name: Verify LimitRange rejects an over-limit Container
+        shell: bash
+        run: |
+          set -euo pipefail
+          LOG_FILE="$RUNNER_TEMP/limit-range-admission.log"
+          if kubectl create --dry-run=server -f kubernetes/tests/admission/limit-range-exceeded-pod.yaml > "$LOG_FILE" 2>&1; then
+            cat "$LOG_FILE"
+            echo "ERROR: LimitRange unexpectedly admitted the over-limit Pod."
+            exit 1
+          fi
+          cat "$LOG_FILE"
+          if ! grep -Eqi 'maximum cpu usage per Container|cpu.*maximum' "$LOG_FILE"; then
+            echo "ERROR: Pod was rejected, but not by the expected LimitRange CPU maximum."
+            exit 1
+          fi
+          echo "PASS: LimitRange rejected the over-limit Container."
+
+      - name: Verify ETL ServiceAccount has no unnecessary API permissions
+        shell: bash
+        run: |
+          set -euo pipefail
+          SA="system:serviceaccount:nyc-mobility:nyc-mobility-etl"
+          check_denied() {
+            local verb="$1"
+            local resource="$2"
+            local result
+            result="$(kubectl auth can-i "$verb" "$resource" --as="$SA" --namespace nyc-mobility || true)"
+            if [[ "$result" != "no" ]]; then
+              echo "ERROR: Expected '$SA' to be denied '$verb $resource'; received: $result"
+              exit 1
+            fi
+            echo "PASS: ServiceAccount is denied '$verb $resource'."
+          }
+          check_denied get pods
+          check_denied list pods
+          check_denied create pods
+          check_denied get secrets
+          check_denied create jobs
+      - name: Validate Job against Kubernetes API
+        run: |
+          kubectl apply \
+            --dry-run=server \
+            -f kubernetes/jobs/incremental-etl-integration-test-job.yaml
+
+      - name: Verify Pod Security Admission rejects a privileged Pod
+        shell: bash
+        run: |
+          set -euo pipefail
+          LOG_FILE="$RUNNER_TEMP/pod-security-admission.log"
+          if kubectl create --dry-run=server -f kubernetes/tests/admission/pod-security-violating-pod.yaml > "$LOG_FILE" 2>&1; then
+            cat "$LOG_FILE"
+            echo "ERROR: Pod Security Admission unexpectedly admitted the privileged Pod."
+            exit 1
+          fi
+          cat "$LOG_FILE"
+          if ! grep -Eqi 'violates PodSecurity.*restricted|restricted.*privileged|privileged.*true' "$LOG_FILE"; then
+            echo "ERROR: Pod was rejected, but not by the expected restricted Pod Security policy."
+            exit 1
+          fi
+          echo "PASS: Pod Security Admission rejected the privileged Pod."
+      - name: Run incremental ETL integration test Job
+        run: |
+          kubectl apply \
+            -f kubernetes/jobs/incremental-etl-integration-test-job.yaml
+
+          kubectl wait \
+            --for=condition=complete \
+            job/incremental-etl-integration-test \
+            --namespace nyc-mobility \
+            --timeout=10m
+
+      - name: Render ETL fixture Kustomize overlay
+        run: |
+          kubectl kustomize kubernetes/overlays/kind-ci \
+            > "$RUNNER_TEMP/nyc-mobility-etl-fixture.yaml"
+          test -s "$RUNNER_TEMP/nyc-mobility-etl-fixture.yaml"
+
+      - name: Validate rendered ETL resources with Kubeconform
+        run: |
+          docker run --rm \
+            -v "$RUNNER_TEMP/nyc-mobility-etl-fixture.yaml:/work/fixture.yaml:ro" \
+            ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e \
+            -strict \
+            -verbose \
+            -summary \
+            /work/fixture.yaml
+
+      - name: Validate ETL fixture resources against Kubernetes API
+        run: |
+          kubectl apply \
+            --dry-run=server \
+            -f "$RUNNER_TEMP/nyc-mobility-etl-fixture.yaml"
+
+      - name: Run ETL fixture workload in Kubernetes
+        run: |
+          kubectl apply \
+            -f "$RUNNER_TEMP/nyc-mobility-etl-fixture.yaml"
+
+          kubectl wait \
+            --for=condition=complete \
+            job/incremental-etl-fixture \
+            --namespace nyc-mobility \
+            --timeout=6m
+
+      - name: Display integration test logs
+        if: always()
+        run: |
+          kubectl get jobs,pods \
+            --namespace nyc-mobility \
+            -o wide || true
+
+          kubectl describe job \
+            incremental-etl-integration-test \
+            --namespace nyc-mobility || true
+
+          kubectl logs \
+            job/incremental-etl-integration-test \
+            --namespace nyc-mobility \
+            --all-containers=true || true
+
+          kubectl describe job \
+            incremental-etl-fixture \
+            --namespace nyc-mobility || true
+
+          kubectl logs \
+            job/incremental-etl-fixture \
+            --namespace nyc-mobility \
+            --all-containers=true || true
+
+          kubectl get events \
+            --namespace nyc-mobility \
+            --sort-by=.lastTimestamp || true

@@ -1,0 +1,17 @@
+-- Dedicated cost-controlled warehouse for NYC project transformations.
+-- Execute as ACCOUNTADMIN. The warehouse is created suspended.
+CREATE WAREHOUSE IF NOT EXISTS NYC_TRANSFORM_WH
+    WAREHOUSE_TYPE = STANDARD
+    WAREHOUSE_SIZE = XSMALL
+    MIN_CLUSTER_COUNT = 1
+    MAX_CLUSTER_COUNT = 1
+    AUTO_SUSPEND = 60
+    AUTO_RESUME = FALSE
+    INITIALLY_SUSPENDED = TRUE
+    ENABLE_QUERY_ACCELERATION = FALSE
+    RESOURCE_MONITOR = NYC_TRIAL_WH_MONITOR
+    STATEMENT_TIMEOUT_IN_SECONDS = 900
+    COMMENT = 'Dedicated cost-controlled warehouse for NYC Mobility dbt transformations';
+
+SHOW WAREHOUSES LIKE 'NYC_TRANSFORM_WH';
+DESC WAREHOUSE NYC_TRANSFORM_WH;

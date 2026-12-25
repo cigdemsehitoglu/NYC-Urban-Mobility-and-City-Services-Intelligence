@@ -1,0 +1,98 @@
+﻿apiVersion: batch/v1
+kind: Job
+metadata:
+  name: incremental-etl-fixture
+  namespace: nyc-mobility
+  labels:
+    app.kubernetes.io/name: nyc-mobility-etl
+    app.kubernetes.io/component: fixture-etl
+    app.kubernetes.io/part-of: nyc-urban-mobility-intelligence
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 300
+  ttlSecondsAfterFinished: 3600
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: nyc-mobility-etl
+        app.kubernetes.io/component: fixture-etl
+    spec:
+      restartPolicy: Never
+      serviceAccountName: nyc-mobility-etl
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        fsGroupChangePolicy: OnRootMismatch
+        seccompProfile:
+          type: RuntimeDefault
+      initContainers:
+        - name: create-fixture
+          image: nyc-mobility-etl:ci
+          imagePullPolicy: Never
+          command:
+            - python
+            - scripts/etl/fixtures/create_tlc_k8s_fixture.py
+          envFrom:
+            - configMapRef:
+                name: nyc-mobility-etl-fixture-config
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+          volumeMounts:
+            - name: workspace
+              mountPath: /workspace
+            - name: temporary-storage
+              mountPath: /tmp
+          terminationMessagePolicy: FallbackToLogsOnError
+      containers:
+        - name: etl
+          image: nyc-mobility-etl:ci
+          imagePullPolicy: Never
+          envFrom:
+            - configMapRef:
+                name: nyc-mobility-etl-fixture-config
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+          volumeMounts:
+            - name: workspace
+              mountPath: /workspace
+            - name: duckdb-scratch
+              mountPath: /scratch
+            - name: temporary-storage
+              mountPath: /tmp
+          terminationMessagePolicy: FallbackToLogsOnError
+      volumes:
+        - name: workspace
+          emptyDir:
+            sizeLimit: 256Mi
+        - name: duckdb-scratch
+          emptyDir:
+            sizeLimit: 256Mi
+        - name: temporary-storage
+          emptyDir:
+            medium: Memory
+            sizeLimit: 64Mi

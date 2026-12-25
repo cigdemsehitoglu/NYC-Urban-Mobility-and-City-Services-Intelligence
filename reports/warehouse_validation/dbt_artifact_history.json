@@ -1,0 +1,173 @@
+{
+  "project_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence",
+  "installed_packages": {
+    "dbt-core": "1.12.8",
+    "dbt-snowflake": "1.12.6",
+    "dbt-bigquery": "1.12.5",
+    "dbt-duckdb": "1.12.0"
+  },
+  "manifest": {
+    "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\dbt\\target\\manifest.json",
+    "generated_at": "2026-12-22T18:03:05.833293Z",
+    "dbt_version": "1.12.8",
+    "adapter_type": "bigquery",
+    "project_name": "nyc_mobility_services_intelligence",
+    "invocation_id": "a3820bcd-6eeb-4b47-8ddc-f86aa7c1be48",
+    "resource_counts": {
+      "model": 14,
+      "test": 34
+    },
+    "model_configs": [
+      {
+        "name": "int_311_daily_borough_enriched",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_INTERMEDIATE",
+        "alias": "int_311_daily_borough_enriched",
+        "materialized": "view"
+      },
+      {
+        "name": "int_tlc_daily_enriched",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_INTERMEDIATE",
+        "alias": "int_tlc_daily_enriched",
+        "materialized": "view"
+      },
+      {
+        "name": "int_tlc_zone_daily_enriched",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_INTERMEDIATE",
+        "alias": "int_tlc_zone_daily_enriched",
+        "materialized": "view"
+      },
+      {
+        "name": "int_weather_daily_enriched",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_INTERMEDIATE",
+        "alias": "int_weather_daily_enriched",
+        "materialized": "view"
+      },
+      {
+        "name": "mart_borough_311_service",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_MARTS",
+        "alias": "mart_borough_311_service",
+        "materialized": "table"
+      },
+      {
+        "name": "mart_daily_mobility_weather",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_MARTS",
+        "alias": "mart_daily_mobility_weather",
+        "materialized": "table"
+      },
+      {
+        "name": "mart_zone_activity_quarterly",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_MARTS",
+        "alias": "mart_zone_activity_quarterly",
+        "materialized": "table"
+      },
+      {
+        "name": "stg_dim_borough",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_STAGING",
+        "alias": "stg_dim_borough",
+        "materialized": "view"
+      },
+      {
+        "name": "stg_dim_date",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_STAGING",
+        "alias": "stg_dim_date",
+        "materialized": "view"
+      },
+      {
+        "name": "stg_dim_zone",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_STAGING",
+        "alias": "stg_dim_zone",
+        "materialized": "view"
+      },
+      {
+        "name": "stg_311_daily_borough",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_STAGING",
+        "alias": "stg_311_daily_borough",
+        "materialized": "view"
+      },
+      {
+        "name": "stg_weather_daily",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_STAGING",
+        "alias": "stg_weather_daily",
+        "materialized": "view"
+      },
+      {
+        "name": "stg_tlc_daily",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_STAGING",
+        "alias": "stg_tlc_daily",
+        "materialized": "view"
+      },
+      {
+        "name": "stg_tlc_zone_daily",
+        "database": "nyc-mobility-intel-2026",
+        "schema": "DBT_STAGING",
+        "alias": "stg_tlc_zone_daily",
+        "materialized": "view"
+      }
+    ]
+  },
+  "run_results": {
+    "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\dbt\\target\\run_results.json",
+    "generated_at": "2026-12-22T18:03:15.713032Z",
+    "dbt_version": "1.12.8",
+    "adapter_type": null,
+    "project_name": null,
+    "invocation_id": "a3820bcd-6eeb-4b47-8ddc-f86aa7c1be48",
+    "result_status_counts": {
+      "success": 6
+    },
+    "result_nodes": [
+      {
+        "name": null,
+        "resource_type": null,
+        "status": "success",
+        "adapter_response_code": null
+      },
+      {
+        "name": null,
+        "resource_type": null,
+        "status": "success",
+        "adapter_response_code": null
+      },
+      {
+        "name": null,
+        "resource_type": null,
+        "status": "success",
+        "adapter_response_code": null
+      },
+      {
+        "name": null,
+        "resource_type": null,
+        "status": "success",
+        "adapter_response_code": null
+      },
+      {
+        "name": null,
+        "resource_type": null,
+        "status": "success",
+        "adapter_response_code": null
+      },
+      {
+        "name": null,
+        "resource_type": null,
+        "status": "success",
+        "adapter_response_code": null
+      }
+    ]
+  },
+  "profiles_env_set": false,
+  "credentials_printed": false,
+  "warehouse_mutations": false
+}

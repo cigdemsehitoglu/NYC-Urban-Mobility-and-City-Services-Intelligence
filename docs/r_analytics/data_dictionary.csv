@@ -1,0 +1,56 @@
+file,column,data_type,definition,notes
+daily.csv,calendar_date,DATE,Pickup calendar date normalized to DATE,2024-01-01 through 2024-12-31
+daily.csv,weekday_sunday_zero,INTEGER,Day of week index,0 Sunday through 6 Saturday
+daily.csv,weekday_name,VARCHAR,English weekday name,Derived from calendar_date
+daily.csv,month_number,INTEGER,Month number,1 through 12
+daily.csv,month_name,VARCHAR,English month name,Derived from calendar_date
+daily.csv,trip_count,BIGINT,Daily trip records,Sum equals 41155924
+daily.csv,total_amount_sum,DOUBLE,Daily sum of total_amount,Descriptive source aggregate; not interpreted causally
+daily.csv,avg_total_amount,DOUBLE,Daily average of non-NULL total_amount,Denominator may differ from trip_count
+daily.csv,trip_distance_sum,DOUBLE,Daily sum of trip_distance,Descriptive source aggregate
+daily.csv,avg_trip_distance,DOUBLE,Daily average of non-NULL trip_distance,Denominator may differ from trip_count
+daily.csv,negative_fare_trip_count,BIGINT,Count of negative fare_amount rows,Retained source anomaly measure
+hourly.csv,calendar_date,DATE,Pickup calendar date,Normalized to DATE
+hourly.csv,weekday_sunday_zero,INTEGER,Day of week index,0 Sunday through 6 Saturday
+hourly.csv,weekday_name,VARCHAR,English weekday name,Derived from calendar_date
+hourly.csv,month_number,INTEGER,Month number,1 through 12
+hourly.csv,pickup_hour,INTEGER,Hour of pickup,0 through 23
+hourly.csv,trip_count,BIGINT,Trips by date and pickup hour,Sum equals 41155924
+hourly.csv,total_amount_sum,DOUBLE,Sum of total_amount,Descriptive source aggregate
+hourly.csv,avg_total_amount,DOUBLE,Average of non-NULL total_amount,May be NULL where no denominator exists
+hourly.csv,trip_distance_sum,DOUBLE,Sum of trip_distance,Descriptive source aggregate
+hourly.csv,avg_trip_distance,DOUBLE,Average of non-NULL trip_distance,May be NULL where no denominator exists
+monthly.csv,month_number,INTEGER,Month number,1 through 12
+monthly.csv,month_name,VARCHAR,English month name,Derived from calendar_date
+monthly.csv,days_in_month,INTEGER,Count of date-grain records,Calendar days in month
+monthly.csv,trip_count,BIGINT,Monthly trip total,Sum equals 41155924 across months
+monthly.csv,avg_daily_trip_count,DOUBLE,Mean daily trip count,Unweighted mean across calendar dates
+monthly.csv,min_daily_trip_count,BIGINT,Minimum daily trip count,Descriptive
+monthly.csv,max_daily_trip_count,BIGINT,Maximum daily trip count,Descriptive
+monthly.csv,negative_fare_trip_count,BIGINT,Monthly count of negative fare records,Retained source anomaly measure
+weekly.csv,week_start_monday,DATE,Monday-start calendar week,Boundary weeks may contain fewer than seven 2024 dates
+weekly.csv,days_in_week,INTEGER,Number of 2024 calendar dates in week,Partial boundary weeks are explicit
+weekly.csv,trip_count,BIGINT,Trips in week,Aggregated from daily Gold fact
+weekly.csv,avg_daily_trip_count,DOUBLE,Mean daily trips in included dates,Unweighted mean across included dates
+weekday_hour_profile.csv,day_type,VARCHAR,Weekday or Weekend,Weekend is Sunday or Saturday
+weekday_hour_profile.csv,pickup_hour,INTEGER,Hour of pickup,0 through 23
+weekday_hour_profile.csv,observed_days,INTEGER,Number of distinct dates in group,Denominator for per-day mean
+weekday_hour_profile.csv,total_trips,BIGINT,Trips across dates and hour,Grouped from hourly fact
+weekday_hour_profile.csv,mean_trips_per_day,DOUBLE,Mean trips per observed calendar day at that hour,Normalizes unequal weekday/weekend counts
+zone_annual.csv,pickup_location_id,INTEGER,Pickup location identifier,NULL group retained
+zone_annual.csv,trip_count,BIGINT,Annual trips by pickup location ID,Known-location groups plus NULL group
+zone_annual.csv,active_days,INTEGER,Distinct dates with trips,Data-derived
+zone_annual.csv,active_months,INTEGER,Distinct months with trips,Data-derived
+zone_annual.csv,total_amount_sum,DOUBLE,Sum of total_amount,Descriptive; not converted to mean fare
+zone_monthly.csv,month_number,INTEGER,Month number,1 through 12
+zone_monthly.csv,month_name,VARCHAR,English month name,Derived
+zone_monthly.csv,pickup_location_id,INTEGER,Pickup location identifier,NULL group retained
+zone_monthly.csv,trip_count,BIGINT,Monthly trips by pickup location ID,Grouped from zone-daily fact
+payment_annual.csv,payment_type,INTEGER,Raw payment type code,NULL retained
+payment_annual.csv,trip_count,BIGINT,Annual trips by payment type,Sum equals 41155924
+payment_annual.csv,total_amount_sum,DOUBLE,Sum of total_amount,Descriptive source aggregate
+payment_annual.csv,active_days,INTEGER,Distinct dates with the payment type,Data-derived
+payment_monthly.csv,month_number,INTEGER,Month number,1 through 12
+payment_monthly.csv,month_name,VARCHAR,English month name,Derived
+payment_monthly.csv,payment_type,INTEGER,Raw payment type code,NULL retained
+payment_monthly.csv,trip_count,BIGINT,Monthly trips by payment type,Grouped from payment-daily fact

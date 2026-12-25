@@ -1,0 +1,193 @@
+{
+  "project_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence",
+  "expected_key_name": "NYC_DBT_KEY",
+  "expected_fingerprint": "SHA256:76kq2BJiiPPRCMG60z2YHTmwzdEiZcYdEb7UowNutpc=",
+  "candidate_files": [
+    {
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\scripts\\cloud_warehouse\\reconcile_snowflake_bigquery_marts.py",
+      "name": "reconcile_snowflake_bigquery_marts.py",
+      "extension": ".py",
+      "size_bytes": 21379,
+      "modified_utc": "2026-12-22T17:54:25.264429+00:00",
+      "key_parse_state": "not_a_supported_public_or_private_key",
+      "fingerprint": null,
+      "matches_nyc_dbt_key": false
+    },
+    {
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\scripts\\cloud_warehouse\\reconcile_snowflake_bigquery_marts.py.backup_key_fix_20261222_205425",
+      "name": "reconcile_snowflake_bigquery_marts.py.backup_key_fix_20261222_205425",
+      "extension": ".backup_key_fix_20261222_205425",
+      "size_bytes": 21371,
+      "modified_utc": "2026-12-22T17:50:11.205319+00:00",
+      "key_parse_state": "not_a_supported_public_or_private_key",
+      "fingerprint": null,
+      "matches_nyc_dbt_key": false
+    },
+    {
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\scripts\\cloud_warehouse\\snowflake\\06_upload_gold_to_snowflake.py",
+      "name": "06_upload_gold_to_snowflake.py",
+      "extension": ".py",
+      "size_bytes": 11293,
+      "modified_utc": "2026-12-21T15:22:51.553021+00:00",
+      "key_parse_state": "not_a_supported_public_or_private_key",
+      "fingerprint": null,
+      "matches_nyc_dbt_key": false
+    },
+    {
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\scripts\\warehouse\\Run-Snowflake-Validation.ps1",
+      "name": "Run-Snowflake-Validation.ps1",
+      "extension": ".ps1",
+      "size_bytes": 5467,
+      "modified_utc": "2026-12-23T15:43:34+00:00",
+      "key_parse_state": "not_a_supported_public_or_private_key",
+      "fingerprint": null,
+      "matches_nyc_dbt_key": false
+    }
+  ],
+  "config_references": [
+    {
+      "path": "scripts\\cloud_warehouse\\reconcile_snowflake_bigquery_marts.py",
+      "markers": [
+        "private_key_path",
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "scripts\\cloud_warehouse\\snowflake\\06_upload_gold_to_snowflake.py",
+      "markers": [
+        "private_key_path",
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "scripts\\spark\\incremental_pipeline.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "scripts\\spark\\performance\\inspect_eventlog_stage_metrics.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "scripts\\spark\\quality\\deequ\\run_full_year_quality_contracts.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "scripts\\spark\\quality\\deequ\\run_remaining_months_quality_contracts.ps1",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "scripts\\spark\\quality\\deequ\\run_remaining_months_single_session.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "scripts\\storage\\local_object_store.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "scripts\\storage\\test_local_object_store.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\root_powershell_scripts_20261222\\Initialize-KubernetesDocumentation.ps1",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\root_powershell_scripts_20261222\\Initialize-KubernetesEtlFixtureJob.ps1",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\root_powershell_scripts_20261222\\Initialize-KubernetesEtlRuntime.ps1",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\root_powershell_scripts_20261222\\Initialize-TlcStorageContract.ps1",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\root_powershell_scripts_20261222\\Repair-KubernetesKustomizeBase.ps1",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\root_powershell_scripts_20261222\\Repair-TlcLocalObjectStore.ps1",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\spark_jvm_path_fix_20261223_135144_2f1d64\\incremental_pipeline.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\spark_pipeline_staging_cleanup_20261223_133626\\incremental_pipeline.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\spark_restore_json_writer_20261223_135906\\incremental_pipeline.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\spark_restore_process_month_20261223_140430\\incremental_pipeline.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\spark_validation\\inspect_eventlog_stage_metrics_pre_task_status_fix_20261223_161012.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\spark_validation\\run_full_year_quality_contracts_pre_local_jar_20261223_192204_671.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\storage_adapter_hardening_20261222_193026\\scripts\\storage\\local_object_store.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    },
+    {
+      "path": "backups\\storage_adapter_hardening_20261222_193026\\scripts\\storage\\test_local_object_store.py",
+      "markers": [
+        "key_file_reference"
+      ]
+    }
+  ],
+  "matching_key_paths": [],
+  "private_key_material_written": false,
+  "credentials_printed": false,
+  "warehouse_mutations": false
+}

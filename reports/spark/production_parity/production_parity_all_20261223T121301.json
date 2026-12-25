@@ -1,0 +1,1517 @@
+{
+  "status": "PASS",
+  "validation_type": "Direct comparison of published Spark and DuckDB accepted/rejected Parquet outputs",
+  "generated_at_utc": "2026-12-23T12:13:01.901353+00:00",
+  "spark_version": "4.1.4",
+  "months": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12"
+  ],
+  "totals": {
+    "months_requested": 12,
+    "months_passed": 12,
+    "months_failed_or_error": 0,
+    "input_records": 41169720,
+    "spark_input_reconciled": 41169720,
+    "duckdb_output_reconciled": 41169720
+  },
+  "annual_checks": {
+    "All requested months completed successfully": true,
+    "Spark input reconciliation matches DuckDB input": true,
+    "DuckDB output reconciliation matches DuckDB input": true
+  },
+  "monthly_results": [
+    {
+      "month": "2024-01",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-01.parquet",
+      "source_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "input_records": 2964624,
+      "spark_input_reconciled": 2964624,
+      "duckdb_output_reconciled": 2964624,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 2963738,
+          "duckdb_manifest_count": 2963738,
+          "spark_rows_read": 2963738,
+          "duckdb_rows_read": 2963738,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-01:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 2963738,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 2963738,
+              "duckdb_rows_represented": 2963738,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 886,
+          "duckdb_manifest_count": 886,
+          "spark_rows_read": 886,
+          "duckdb_rows_read": 886,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-01:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 886,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 886,
+              "duckdb_rows_represented": 886,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-02",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-02.parquet",
+      "source_sha256": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20",
+      "input_records": 3007526,
+      "spark_input_reconciled": 3007526,
+      "duckdb_output_reconciled": 3007526,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3006711,
+          "duckdb_manifest_count": 3006711,
+          "spark_rows_read": 3006711,
+          "duckdb_rows_read": 3006711,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-02:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3006710,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3006711,
+              "duckdb_rows_represented": 3006711,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 815,
+          "duckdb_manifest_count": 815,
+          "spark_rows_read": 815,
+          "duckdb_rows_read": 815,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-02:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 815,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 815,
+              "duckdb_rows_represented": 815,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-03",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-03.parquet",
+      "source_sha256": "2d4cdc8fb96726cdd3803b13b02d2e61e71d45720aff0ebc693a8bdd1f249823",
+      "input_records": 3582628,
+      "spark_input_reconciled": 3582628,
+      "duckdb_output_reconciled": 3582628,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3581480,
+          "duckdb_manifest_count": 3581480,
+          "spark_rows_read": 3581480,
+          "duckdb_rows_read": 3581480,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-03:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3581480,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3581480,
+              "duckdb_rows_represented": 3581480,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1148,
+          "duckdb_manifest_count": 1148,
+          "spark_rows_read": 1148,
+          "duckdb_rows_read": 1148,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-03:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1148,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1148,
+              "duckdb_rows_represented": 1148,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-04",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-04.parquet",
+      "source_sha256": "ce37f736c7cf9e92164c850ef2b502a8f7bb590fc1804b6edbcb80293da01b89",
+      "input_records": 3514289,
+      "spark_input_reconciled": 3514289,
+      "duckdb_output_reconciled": 3514289,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3513174,
+          "duckdb_manifest_count": 3513174,
+          "spark_rows_read": 3513174,
+          "duckdb_rows_read": 3513174,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-04:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3513174,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3513174,
+              "duckdb_rows_represented": 3513174,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1115,
+          "duckdb_manifest_count": 1115,
+          "spark_rows_read": 1115,
+          "duckdb_rows_read": 1115,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-04:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1115,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1115,
+              "duckdb_rows_represented": 1115,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-05",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-05.parquet",
+      "source_sha256": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23",
+      "input_records": 3723833,
+      "spark_input_reconciled": 3723833,
+      "duckdb_output_reconciled": 3723833,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3722671,
+          "duckdb_manifest_count": 3722671,
+          "spark_rows_read": 3722671,
+          "duckdb_rows_read": 3722671,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-05:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3722671,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3722671,
+              "duckdb_rows_represented": 3722671,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1162,
+          "duckdb_manifest_count": 1162,
+          "spark_rows_read": 1162,
+          "duckdb_rows_read": 1162,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-05:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1162,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1162,
+              "duckdb_rows_represented": 1162,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-06",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-06.parquet",
+      "source_sha256": "677cf14c8347f745b583f012fbdba072334c6c4efa17bfd6a64369f2ba30329c",
+      "input_records": 3539193,
+      "spark_input_reconciled": 3539193,
+      "duckdb_output_reconciled": 3539193,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3538033,
+          "duckdb_manifest_count": 3538033,
+          "spark_rows_read": 3538033,
+          "duckdb_rows_read": 3538033,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-06:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3538033,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3538033,
+              "duckdb_rows_represented": 3538033,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1160,
+          "duckdb_manifest_count": 1160,
+          "spark_rows_read": 1160,
+          "duckdb_rows_read": 1160,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-06:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1160,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1160,
+              "duckdb_rows_represented": 1160,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-07",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-07.parquet",
+      "source_sha256": "af12d6b04daeb78550799ae99933d495b27d715b6dbb0fad9bb750a4537d3070",
+      "input_records": 3076903,
+      "spark_input_reconciled": 3076903,
+      "duckdb_output_reconciled": 3076903,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3075810,
+          "duckdb_manifest_count": 3075810,
+          "spark_rows_read": 3075810,
+          "duckdb_rows_read": 3075810,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-07:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3075809,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3075810,
+              "duckdb_rows_represented": 3075810,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1093,
+          "duckdb_manifest_count": 1093,
+          "spark_rows_read": 1093,
+          "duckdb_rows_read": 1093,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-07:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1093,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1093,
+              "duckdb_rows_represented": 1093,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-08",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-08.parquet",
+      "source_sha256": "7315643dd16bafc03e27d9903edbfd35404c2550a695d0da0a3e73852d940cfb",
+      "input_records": 2979183,
+      "spark_input_reconciled": 2979183,
+      "duckdb_output_reconciled": 2979183,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 2978141,
+          "duckdb_manifest_count": 2978141,
+          "spark_rows_read": 2978141,
+          "duckdb_rows_read": 2978141,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-08:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 2978141,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 2978141,
+              "duckdb_rows_represented": 2978141,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1042,
+          "duckdb_manifest_count": 1042,
+          "spark_rows_read": 1042,
+          "duckdb_rows_read": 1042,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-08:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1042,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1042,
+              "duckdb_rows_represented": 1042,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-09",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-09.parquet",
+      "source_sha256": "2f42e4a383a6635de803001462848d0aee2b47f6ce899126805d2d05361fb843",
+      "input_records": 3633030,
+      "spark_input_reconciled": 3633030,
+      "duckdb_output_reconciled": 3633030,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3631844,
+          "duckdb_manifest_count": 3631844,
+          "spark_rows_read": 3631844,
+          "duckdb_rows_read": 3631844,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-09:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3631844,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3631844,
+              "duckdb_rows_represented": 3631844,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1186,
+          "duckdb_manifest_count": 1186,
+          "spark_rows_read": 1186,
+          "duckdb_rows_read": 1186,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-09:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1186,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1186,
+              "duckdb_rows_represented": 1186,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-10",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-10.parquet",
+      "source_sha256": "d19fe05aa0b259af24eb47051735293287f1e6dc263ba04030ec1ab4c6ec2650",
+      "input_records": 3833771,
+      "spark_input_reconciled": 3833771,
+      "duckdb_output_reconciled": 3833771,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3832752,
+          "duckdb_manifest_count": 3832752,
+          "spark_rows_read": 3832752,
+          "duckdb_rows_read": 3832752,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-10:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3832750,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3832752,
+              "duckdb_rows_represented": 3832752,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1019,
+          "duckdb_manifest_count": 1019,
+          "spark_rows_read": 1019,
+          "duckdb_rows_read": 1019,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-10:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1019,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1019,
+              "duckdb_rows_represented": 1019,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-11",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-11.parquet",
+      "source_sha256": "5ef321876de5007a7c147a347389133fc94fd7ac28f82eb1d57d8f2cf05cfd3b",
+      "input_records": 3646369,
+      "spark_input_reconciled": 3646369,
+      "duckdb_output_reconciled": 3646369,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3644496,
+          "duckdb_manifest_count": 3644496,
+          "spark_rows_read": 3644496,
+          "duckdb_rows_read": 3644496,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-11:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3644496,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3644496,
+              "duckdb_rows_represented": 3644496,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1873,
+          "duckdb_manifest_count": 1873,
+          "spark_rows_read": 1873,
+          "duckdb_rows_read": 1873,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-11:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1873,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1873,
+              "duckdb_rows_represented": 1873,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    },
+    {
+      "month": "2024-12",
+      "status": "PASS",
+      "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-12.parquet",
+      "source_sha256": "41ebf7db80bebde60c58e5143c14cdf38ad04a0f3e3ff44215b3e240d55f6c78",
+      "input_records": 3668371,
+      "spark_input_reconciled": 3668371,
+      "duckdb_output_reconciled": 3668371,
+      "checks": {
+        "Actual source SHA-256 matches both manifests": true,
+        "Spark accepted and rejected counts balance": true,
+        "DuckDB accepted and rejected counts balance": true,
+        "Accepted partition parity": true,
+        "Rejected partition parity": true
+      },
+      "partitions": {
+        "accepted": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 3667130,
+          "duckdb_manifest_count": 3667130,
+          "spark_rows_read": 3667130,
+          "duckdb_rows_read": 3667130,
+          "schema_type_differences": {
+            "pickup_year": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_month": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_hour": {
+              "spark": "int",
+              "duckdb": "bigint"
+            },
+            "pickup_day_of_week": {
+              "spark": "int",
+              "duckdb": "bigint"
+            }
+          },
+          "multiset_comparison": {
+            "partition": "2024-12:accepted",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 3667130,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 3667130,
+              "duckdb_rows_represented": 3667130,
+              "trip_duration_minutes__mismatch_groups": 0,
+              "trip_speed_mph__mismatch_groups": 0,
+              "fare_per_mile__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09,
+              "trip_speed_mph": 1e-09,
+              "fare_per_mile": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        },
+        "rejected": {
+          "status": "PASS",
+          "checks": {
+            "Spark rows match Spark manifest": true,
+            "DuckDB rows match DuckDB manifest": true,
+            "Spark and DuckDB row counts match": true,
+            "Row-level multiset parity": true
+          },
+          "spark_manifest_count": 1241,
+          "duckdb_manifest_count": 1241,
+          "spark_rows_read": 1241,
+          "duckdb_rows_read": 1241,
+          "schema_type_differences": {},
+          "multiset_comparison": {
+            "partition": "2024-12:rejected",
+            "checks": {
+              "No fingerprints only in Spark": true,
+              "No fingerprints only in DuckDB": true,
+              "Duplicate multiplicities match": true,
+              "Derived numeric metrics match within tolerance": true,
+              "Total represented row counts match": true
+            },
+            "checks_passed": 5,
+            "checks_total": 5,
+            "multiset_match": true,
+            "statistics": {
+              "fingerprint_groups_union": 1241,
+              "fingerprint_groups_only_in_spark": 0,
+              "fingerprint_groups_only_in_duckdb": 0,
+              "multiplicity_mismatch_groups": 0,
+              "numeric_mismatch_groups": 0,
+              "total_mismatch_groups": 0,
+              "spark_rows_represented": 1241,
+              "duckdb_rows_represented": 1241,
+              "trip_duration_minutes__mismatch_groups": 0
+            },
+            "metric_tolerances": {
+              "trip_duration_minutes": 1e-09
+            },
+            "mismatch_sample": []
+          }
+        }
+      }
+    }
+  ],
+  "methodology": {
+    "row_identity": "Reuses the existing comparator's SHA-256 canonical JSON row fingerprint and duplicate multiplicity comparison.",
+    "numeric_metrics": "Reuses the existing per-fingerprint numeric min/max and null/NaN comparison with its documented tolerances.",
+    "source_file_normalization": "Both stored source identifiers are validated against their expected representation and then mapped to the same project-relative path.",
+    "source_transformations": "No source transformation or production ETL is executed by this validator."
+  }
+}

@@ -1,0 +1,16 @@
+﻿Question,Answer Page,Answer Summary,Boundary / Caveat
+What is the project's purpose and what is in scope?,pages/01_Project_Overview_and_Scope.md,Annual TLC 2024; Q2-only 311/NOAA; full lifecycle engineering and analytics,Not a causal evaluation; Power BI pending
+How does data move from sources to analytics and BI?,pages/02_Architecture_and_Data_Flow.md,Bronze → Silver → Gold → R/dbt → warehouses → planned Power BI,Annual and Q2 domains stay separate
+"Which datasets, periods, grains, and provenance are used?",pages/03_Source_Inventory_and_Provenance.md,TLC Jan-Dec 2024; 311/NOAA Q2 2024; source manifest,Exact URLs/dates from local manifest only
+Do DuckDB and Spark Silver outputs reconcile?,pages/04_Bronze_and_Silver_Engineering.md,"41,155,980 accepted; 13,740 rejected; 12/12 monthly Spark parity",Do not equate every reject/outlier with invalid source data
+What are the annual and Q2 Gold data products?,pages/05_Gold_Data_Products.md,Four annual facts; seven Q2 tables; annual exceptions,Q2 data not annual
+"Which quality checks passed, and at what layer?",pages/06_Data_Quality_and_Validation.md,44/44 Gold; Deequ 12/12; dbt BigQuery 35/35,Different tests cover different boundaries
+What did R Analytics discover?,pages/07_R_Analytics_and_Findings.md,"Descriptive rates, weekday comparisons, OLS diagnostics, concentration",Observational; autocorrelation and heteroskedasticity
+How is the dbt project structured?,pages/08_dbt_Model_Layer.md,14 models; 7 sources; three mart grains/counts,Q2-oriented marts
+What was validated in BigQuery?,pages/09_BigQuery_Validation.md,debug and compile PASS; 35/35; zero stored failures; marts 91/545/261,No run/build in that validation
+What is verified in Snowflake and what remains?,pages/10_Snowflake_Status_and_Cost_Gate.md,Key-pair auth and local parse PASS,Remote dbt operations not completed; COMPUTE_WH cost gate
+How do BigQuery and Snowflake evidence differ?,pages/11_Warehouse_Comparison.md,Side-by-side target capability/evidence matrix,No parity claim between targets
+"Which decisions, limitations, and risks govern the project?",pages/12_Governance_Risks_and_Decisions.md,"Tool adoption decisions, scope and statistical/security limitations",Do not overstate causality or warehouse status
+What should the Power BI final layer deliver?,pages/13_Power_BI_Handoff.md,Seven proposed report pages and acceptance criteria,Not yet implemented
+Where are reproducible artifacts and how should they be inspected?,pages/14_Runbook_and_Reproducibility.md,Project-relative output and evidence paths,Validate local path and report contents
+Where is the evidence for material claims?,pages/15_Evidence_Register.md,EV-001 through EV-015 evidence anchors,Prepared drafts are not published pages

@@ -1,0 +1,2 @@
+"run_id","status","annual_trip_count","daily_rows","hourly_rows","monthly_rows","top_month","top_weekday_by_mean","weekend_mean_daily_trips","weekday_mean_daily_trips","weekend_weekday_cohens_d","welch_p_value","wilcoxon_p_value","zero_trip_hours"
+"20261223T175147064Z","PASS",41155924,366,8784,12,"October","Thursday",110580.009615385,113189.324427481,-0.13835940057297,0.232475876325196,0.163331860263954,1

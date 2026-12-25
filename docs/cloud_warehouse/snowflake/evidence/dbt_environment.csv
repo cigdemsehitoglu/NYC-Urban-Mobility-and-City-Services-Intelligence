@@ -1,0 +1,8 @@
+component,version,status,notes
+Python,3.12.16,VERIFIED,Local project virtual environment
+dbt-core,1.12.8,VERIFIED,Installed
+dbt-duckdb,1.12.0,VERIFIED,Existing local adapter retained
+dbt-snowflake,1.12.6,VERIFIED,Installed; cloud profile parsed; cloud execution pending
+dbt-bigquery,1.12.5,VERIFIED,Installed; cloud profile parsed; cloud execution pending
+Snowflake dbt target,1.12.8,PARSE_PASS,14 models discovered; no cloud run evidenced
+BigQuery dbt target,1.12.8,PARSE_PASS,Profile parsed; no cloud run evidenced

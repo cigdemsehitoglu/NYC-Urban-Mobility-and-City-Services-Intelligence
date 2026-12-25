@@ -1,0 +1,4 @@
+# Additional UI dependencies for the Streamlit application.
+# Existing project dependencies (DuckDB, PyArrow, pandas, NumPy) are not re-pinned here.
+streamlit==1.69.0
+plotly>=5.18,<7

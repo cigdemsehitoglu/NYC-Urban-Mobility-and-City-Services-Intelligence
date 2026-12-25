@@ -1,0 +1,8 @@
+check,status
+source_gold_zone_day_counts_match,PASS
+all_absent_gold_zone_days_have_zero_source_trips,PASS
+source_zone_universe_matches_gold,PASS
+gold_zone_date_grain_is_unique,PASS
+gold_keys_and_trip_counts_are_non_null,PASS
+gold_trip_counts_are_nonnegative,PASS
+gold_and_silver_trip_totals_match_for_gold_zones,PASS

@@ -1,0 +1,4 @@
+﻿mart,status,expected_rows,snowflake_rows,bigquery_rows,column_names_match,logical_types_match,snowflake_duplicate_keys,bigquery_duplicate_keys,missing_keys_in_bigquery,missing_keys_in_snowflake,value_mismatch_cells,snowflake_elapsed_ms,bigquery_elapsed_ms,bigquery_bytes_processed,bigquery_bytes_billed,snowflake_query_id,bigquery_job_id
+mart_borough_311_service,FAIL,545,545,545,True,False,544,544,0,0,0,1261.07,1732.86,66736,10485760,01c93ece-0000-ccb9-0001-69ee000490a2,616c92d2-98c7-408d-bb9b-2efe910421ed
+mart_daily_mobility_weather,FAIL,91,91,91,True,True,90,90,0,0,0,420.01,989.6,9476,10485760,01c93ece-0000-ccb9-0001-69ee000490a6,fa10eaa6-8e27-49b4-8084-4995f4e82599
+mart_zone_activity_quarterly,FAIL,261,261,261,True,True,260,260,0,0,0,508.48,1759.18,26370,10485760,01c93ece-0000-ccb8-0001-69ee0004a0c2,b8154502-7509-49d6-a00c-9bd7745b18da

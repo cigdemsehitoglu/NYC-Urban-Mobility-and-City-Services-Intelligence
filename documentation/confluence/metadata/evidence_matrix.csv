@@ -1,0 +1,16 @@
+﻿Evidence ID,Area,Project-relative Path,Supports,Limitations
+EV-001,Source inventory,data/bronze/source_manifest.csv,"Source metadata, hashes, acquisition details",Use manifest as source of truth
+EV-002,DuckDB Silver,data/silver/tlc/yellow_trips_2024_incremental_v1,"41,155,980 accepted; 13,740 rejected",Counts must be read with the output version/scope
+EV-003,Spark Silver,data/silver/tlc/yellow_trips_2024_spark_incremental_v1; reports/spark/,12/12 months; row-multiset parity and physical Parquet validation,Do not rerun unless a specific gap appears
+EV-004,Annual TLC Gold,reports/gold/annual_tlc_gold_postbuild_validation_20261223T172450Z/,"44/44; 41,155,924 in-scope; 56 exceptions",Annual pickup-date scope
+EV-005,Q2 integrated Gold,data/gold/nyc_mobility_services_q2_2024,"Seven tables; 22,285 rows",Q2 only
+EV-006,Deequ,reports/spark/deequ/,12/12; 384 applications; 0 failures,32 constraints/month
+EV-007,Base R analytics,reports/r_analytics/2024/20261223T175147064Z/,Descriptive aggregates and seven plots,Observational; payment code caveat
+EV-008,Advanced R analytics,reports/r_analytics/advanced/2024/20261223T180224389Z/,"16 CSV, one summary, six plots",Autocorrelation and heteroskedasticity
+EV-009,BigQuery validation,reports/warehouse_validation/bigquery/20261223T183736Z/bigquery_validation_summary.json,debug/compile; 35/35; marts 91/545/261,No run/build in this validation
+EV-010,Snowflake connection,scripts/warehouse/Test-Snowflake-Keypair-Connection.ps1 and captured console output,Key-pair auth PASS; 0 SQL; no warehouse start requested,No private key or passphrase in knowledge base
+EV-011,Snowflake local parse,dbt/target/snowflake_keypair_parse_20261223_224817/,dbt parse PASS; Snowflake adapter registered,No remote SQL/warehouse execution
+EV-012,Snowflake remote dbt,Not generated,Not executed,Cost review needed before remote checks
+EV-013,Power BI,Not generated,Not implemented,Final planned phase
+EV-014,Jira,documentation/portfolio/jira/,Import drafts only,Not imported into Jira
+EV-015,Confluence,documentation/portfolio/confluence/,Page drafts only,Not published into Confluence

@@ -1,0 +1,628 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE",
+  "generated_utc": "2026-12-23T17:07:44.183835+00:00",
+  "project_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence",
+  "silver_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1",
+  "accepted_parquet_file_count": 24,
+  "accepted_parquet_files": [
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-01\\1.0.0\\85e9598d3c9d\\c4d59da7bbc8abae\\accepted\\part-00000-6d4fbda6-e240-41e0-b3b4-b09dee31a00f-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-01\\1.0.0\\85e9598d3c9d\\c4d59da7bbc8abae\\accepted\\part-00001-6d4fbda6-e240-41e0-b3b4-b09dee31a00f-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-02\\1.0.0\\85e9598d3c9d\\c76c43c18c6c6664\\accepted\\part-00000-b0d2ed55-ab19-4520-9df4-06c79a03ec35-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-02\\1.0.0\\85e9598d3c9d\\c76c43c18c6c6664\\accepted\\part-00001-b0d2ed55-ab19-4520-9df4-06c79a03ec35-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-03\\1.0.0\\85e9598d3c9d\\2d4cdc8fb96726cd\\accepted\\part-00000-cd7d98f2-7386-43a9-96d5-6ed2856308b7-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-03\\1.0.0\\85e9598d3c9d\\2d4cdc8fb96726cd\\accepted\\part-00001-cd7d98f2-7386-43a9-96d5-6ed2856308b7-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-04\\1.0.0\\85e9598d3c9d\\ce37f736c7cf9e92\\accepted\\part-00000-2dea2abb-610b-4b68-bc53-d87d032a5550-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-04\\1.0.0\\85e9598d3c9d\\ce37f736c7cf9e92\\accepted\\part-00001-2dea2abb-610b-4b68-bc53-d87d032a5550-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00000-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00001-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-06\\1.0.0\\85e9598d3c9d\\677cf14c8347f745\\accepted\\part-00000-5784b40a-b018-428b-ab26-2b27e3a0d489-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-06\\1.0.0\\85e9598d3c9d\\677cf14c8347f745\\accepted\\part-00001-5784b40a-b018-428b-ab26-2b27e3a0d489-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-07\\1.0.0\\85e9598d3c9d\\af12d6b04daeb785\\accepted\\part-00000-4cba06af-95ef-4707-9c0b-00b70cf99095-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-07\\1.0.0\\85e9598d3c9d\\af12d6b04daeb785\\accepted\\part-00001-4cba06af-95ef-4707-9c0b-00b70cf99095-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-08\\1.0.0\\85e9598d3c9d\\7315643dd16bafc0\\accepted\\part-00000-c95306e9-06ad-4582-a615-2d96c871251a-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-08\\1.0.0\\85e9598d3c9d\\7315643dd16bafc0\\accepted\\part-00001-c95306e9-06ad-4582-a615-2d96c871251a-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-09\\1.0.0\\85e9598d3c9d\\2f42e4a383a6635d\\accepted\\part-00000-0e0d3e25-4700-45ad-bb30-eb414e350936-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-09\\1.0.0\\85e9598d3c9d\\2f42e4a383a6635d\\accepted\\part-00001-0e0d3e25-4700-45ad-bb30-eb414e350936-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-10\\1.0.0\\85e9598d3c9d\\d19fe05aa0b259af\\accepted\\part-00000-927a44da-4a50-4fbf-82a4-dd753ee952dd-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-10\\1.0.0\\85e9598d3c9d\\d19fe05aa0b259af\\accepted\\part-00001-927a44da-4a50-4fbf-82a4-dd753ee952dd-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-11\\1.0.0\\85e9598d3c9d\\5ef321876de5007a\\accepted\\part-00000-75e5690f-c06b-4c78-9004-de164d00779e-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-11\\1.0.0\\85e9598d3c9d\\5ef321876de5007a\\accepted\\part-00001-75e5690f-c06b-4c78-9004-de164d00779e-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-12\\1.0.0\\85e9598d3c9d\\41ebf7db80bebde6\\accepted\\part-00000-dca050ac-d602-42ae-bb0e-f053dced8752-c000.snappy.parquet",
+    "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-12\\1.0.0\\85e9598d3c9d\\41ebf7db80bebde6\\accepted\\part-00001-dca050ac-d602-42ae-bb0e-f053dced8752-c000.snappy.parquet"
+  ],
+  "date_columns_and_types": {
+    "tpep_pickup_datetime": "TIMESTAMP",
+    "pickup_date": "DATE"
+  },
+  "overview": {
+    "accepted_rows": 41155980,
+    "invalid_or_null_pickup_timestamps": 0,
+    "min_tpep_pickup_datetime": "2002-12-31T16:46:07",
+    "max_tpep_pickup_datetime": "2026-06-26T23:53:12",
+    "invalid_or_null_pickup_dates": 0,
+    "min_pickup_date": "2002-12-31",
+    "max_pickup_date": "2026-06-26",
+    "pickup_date_timestamp_date_mismatches": 0,
+    "timestamp_rows_in_2024": 41155924,
+    "timestamp_rows_outside_2024": 56
+  },
+  "pickup_timestamp_year_distribution": [
+    {
+      "pickup_year": "2002",
+      "row_count": 11,
+      "min_pickup_timestamp": "2002-12-31T16:46:07",
+      "max_pickup_timestamp": "2002-12-31T23:19:30"
+    },
+    {
+      "pickup_year": "2008",
+      "row_count": 10,
+      "min_pickup_timestamp": "2008-12-31T00:00:00",
+      "max_pickup_timestamp": "2008-12-31T23:58:01"
+    },
+    {
+      "pickup_year": "2009",
+      "row_count": 18,
+      "min_pickup_timestamp": "2009-01-01T00:01:41",
+      "max_pickup_timestamp": "2009-01-01T23:58:40"
+    },
+    {
+      "pickup_year": "2023",
+      "row_count": 10,
+      "min_pickup_timestamp": "2023-12-31T23:39:17",
+      "max_pickup_timestamp": "2023-12-31T23:58:37"
+    },
+    {
+      "pickup_year": "2024",
+      "row_count": 41155924,
+      "min_pickup_timestamp": "2024-01-01T00:00:00",
+      "max_pickup_timestamp": "2024-12-31T23:59:58"
+    },
+    {
+      "pickup_year": "2025",
+      "row_count": 5,
+      "min_pickup_timestamp": "2025-01-06T13:52:50",
+      "max_pickup_timestamp": "2025-03-23T20:42:06"
+    },
+    {
+      "pickup_year": "2026",
+      "row_count": 2,
+      "min_pickup_timestamp": "2026-06-26T23:26:55",
+      "max_pickup_timestamp": "2026-06-26T23:53:12"
+    }
+  ],
+  "pickup_date_year_distribution": [
+    {
+      "pickup_date_year": "2002",
+      "row_count": 11,
+      "min_pickup_date": "2002-12-31",
+      "max_pickup_date": "2002-12-31"
+    },
+    {
+      "pickup_date_year": "2008",
+      "row_count": 10,
+      "min_pickup_date": "2008-12-31",
+      "max_pickup_date": "2008-12-31"
+    },
+    {
+      "pickup_date_year": "2009",
+      "row_count": 18,
+      "min_pickup_date": "2009-01-01",
+      "max_pickup_date": "2009-01-01"
+    },
+    {
+      "pickup_date_year": "2023",
+      "row_count": 10,
+      "min_pickup_date": "2023-12-31",
+      "max_pickup_date": "2023-12-31"
+    },
+    {
+      "pickup_date_year": "2024",
+      "row_count": 41155924,
+      "min_pickup_date": "2024-01-01",
+      "max_pickup_date": "2024-12-31"
+    },
+    {
+      "pickup_date_year": "2025",
+      "row_count": 5,
+      "min_pickup_date": "2025-01-06",
+      "max_pickup_date": "2025-03-23"
+    },
+    {
+      "pickup_date_year": "2026",
+      "row_count": 2,
+      "min_pickup_date": "2026-06-26",
+      "max_pickup_date": "2026-06-26"
+    }
+  ],
+  "per_file_statistics": [
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-01\\1.0.0\\85e9598d3c9d\\c4d59da7bbc8abae\\accepted\\part-00000-6d4fbda6-e240-41e0-b3b4-b09dee31a00f-c000.snappy.parquet",
+      "row_count": 2096597,
+      "min_tpep_pickup_datetime": "2002-12-31T22:59:39",
+      "max_tpep_pickup_datetime": "2024-01-24T16:08:30",
+      "min_pickup_date": "2002-12-31",
+      "max_pickup_date": "2024-01-24",
+      "rows_outside_2024": 14
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-01\\1.0.0\\85e9598d3c9d\\c4d59da7bbc8abae\\accepted\\part-00001-6d4fbda6-e240-41e0-b3b4-b09dee31a00f-c000.snappy.parquet",
+      "row_count": 867141,
+      "min_tpep_pickup_datetime": "2009-01-01T00:24:09",
+      "max_tpep_pickup_datetime": "2024-02-01T00:01:15",
+      "min_pickup_date": "2009-01-01",
+      "max_pickup_date": "2024-02-01",
+      "rows_outside_2024": 1
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-02\\1.0.0\\85e9598d3c9d\\c76c43c18c6c6664\\accepted\\part-00000-b0d2ed55-ab19-4520-9df4-06c79a03ec35-c000.snappy.parquet",
+      "row_count": 2096568,
+      "min_tpep_pickup_datetime": "2008-12-31T22:52:49",
+      "max_tpep_pickup_datetime": "2024-02-22T20:05:47",
+      "min_pickup_date": "2008-12-31",
+      "max_pickup_date": "2024-02-22",
+      "rows_outside_2024": 2
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-02\\1.0.0\\85e9598d3c9d\\c76c43c18c6c6664\\accepted\\part-00001-b0d2ed55-ab19-4520-9df4-06c79a03ec35-c000.snappy.parquet",
+      "row_count": 910143,
+      "min_tpep_pickup_datetime": "2024-02-01T00:01:19",
+      "max_tpep_pickup_datetime": "2024-03-01T00:01:37",
+      "min_pickup_date": "2024-02-01",
+      "max_pickup_date": "2024-03-01",
+      "rows_outside_2024": 0
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-03\\1.0.0\\85e9598d3c9d\\2d4cdc8fb96726cd\\accepted\\part-00000-cd7d98f2-7386-43a9-96d5-6ed2856308b7-c000.snappy.parquet",
+      "row_count": 2096547,
+      "min_tpep_pickup_datetime": "2002-12-31T22:17:10",
+      "max_tpep_pickup_datetime": "2024-03-21T12:02:29",
+      "min_pickup_date": "2002-12-31",
+      "max_pickup_date": "2024-03-21",
+      "rows_outside_2024": 2
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-03\\1.0.0\\85e9598d3c9d\\2d4cdc8fb96726cd\\accepted\\part-00001-cd7d98f2-7386-43a9-96d5-6ed2856308b7-c000.snappy.parquet",
+      "row_count": 1484933,
+      "min_tpep_pickup_datetime": "2024-03-01T00:00:00",
+      "max_tpep_pickup_datetime": "2024-04-01T00:34:55",
+      "min_pickup_date": "2024-03-01",
+      "max_pickup_date": "2024-04-01",
+      "rows_outside_2024": 0
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-04\\1.0.0\\85e9598d3c9d\\ce37f736c7cf9e92\\accepted\\part-00000-2dea2abb-610b-4b68-bc53-d87d032a5550-c000.snappy.parquet",
+      "row_count": 2096521,
+      "min_tpep_pickup_datetime": "2002-12-31T22:10:04",
+      "max_tpep_pickup_datetime": "2024-04-20T22:08:04",
+      "min_pickup_date": "2002-12-31",
+      "max_pickup_date": "2024-04-20",
+      "rows_outside_2024": 4
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-04\\1.0.0\\85e9598d3c9d\\ce37f736c7cf9e92\\accepted\\part-00001-2dea2abb-610b-4b68-bc53-d87d032a5550-c000.snappy.parquet",
+      "row_count": 1416653,
+      "min_tpep_pickup_datetime": "2024-04-01T00:00:13",
+      "max_tpep_pickup_datetime": "2024-05-01T00:02:36",
+      "min_pickup_date": "2024-04-01",
+      "max_pickup_date": "2024-05-01",
+      "rows_outside_2024": 0
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00000-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+      "row_count": 2096511,
+      "min_tpep_pickup_datetime": "2002-12-31T16:46:07",
+      "max_tpep_pickup_datetime": "2024-05-19T17:01:43",
+      "min_pickup_date": "2002-12-31",
+      "max_pickup_date": "2024-05-19",
+      "rows_outside_2024": 4
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00001-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+      "row_count": 1626160,
+      "min_tpep_pickup_datetime": "2002-12-31T23:10:22",
+      "max_tpep_pickup_datetime": "2024-06-01T23:54:14",
+      "min_pickup_date": "2002-12-31",
+      "max_pickup_date": "2024-06-01",
+      "rows_outside_2024": 3
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-06\\1.0.0\\85e9598d3c9d\\677cf14c8347f745\\accepted\\part-00000-5784b40a-b018-428b-ab26-2b27e3a0d489-c000.snappy.parquet",
+      "row_count": 2096446,
+      "min_tpep_pickup_datetime": "2008-12-31T00:00:00",
+      "max_tpep_pickup_datetime": "2024-06-23T14:09:15",
+      "min_pickup_date": "2008-12-31",
+      "max_pickup_date": "2024-06-23",
+      "rows_outside_2024": 2
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-06\\1.0.0\\85e9598d3c9d\\677cf14c8347f745\\accepted\\part-00001-5784b40a-b018-428b-ab26-2b27e3a0d489-c000.snappy.parquet",
+      "row_count": 1441587,
+      "min_tpep_pickup_datetime": "2009-01-01T02:39:53",
+      "max_tpep_pickup_datetime": "2026-06-26T23:53:12",
+      "min_pickup_date": "2009-01-01",
+      "max_pickup_date": "2026-06-26",
+      "rows_outside_2024": 4
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-07\\1.0.0\\85e9598d3c9d\\af12d6b04daeb785\\accepted\\part-00000-4cba06af-95ef-4707-9c0b-00b70cf99095-c000.snappy.parquet",
+      "row_count": 2096415,
+      "min_tpep_pickup_datetime": "2009-01-01T00:03:01",
+      "max_tpep_pickup_datetime": "2024-07-25T15:50:13",
+      "min_pickup_date": "2009-01-01",
+      "max_pickup_date": "2024-07-25",
+      "rows_outside_2024": 1
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-07\\1.0.0\\85e9598d3c9d\\af12d6b04daeb785\\accepted\\part-00001-4cba06af-95ef-4707-9c0b-00b70cf99095-c000.snappy.parquet",
+      "row_count": 979395,
+      "min_tpep_pickup_datetime": "2009-01-01T00:02:24",
+      "max_tpep_pickup_datetime": "2024-08-01T23:51:57",
+      "min_pickup_date": "2009-01-01",
+      "max_pickup_date": "2024-08-01",
+      "rows_outside_2024": 2
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-08\\1.0.0\\85e9598d3c9d\\7315643dd16bafc0\\accepted\\part-00000-c95306e9-06ad-4582-a615-2d96c871251a-c000.snappy.parquet",
+      "row_count": 2096368,
+      "min_tpep_pickup_datetime": "2009-01-01T00:02:52",
+      "max_tpep_pickup_datetime": "2024-09-10T12:27:29",
+      "min_pickup_date": "2009-01-01",
+      "max_pickup_date": "2024-09-10",
+      "rows_outside_2024": 2
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-08\\1.0.0\\85e9598d3c9d\\7315643dd16bafc0\\accepted\\part-00001-c95306e9-06ad-4582-a615-2d96c871251a-c000.snappy.parquet",
+      "row_count": 881773,
+      "min_tpep_pickup_datetime": "2024-08-01T00:00:04",
+      "max_tpep_pickup_datetime": "2024-09-01T22:53:48",
+      "min_pickup_date": "2024-08-01",
+      "max_pickup_date": "2024-09-01",
+      "rows_outside_2024": 0
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-09\\1.0.0\\85e9598d3c9d\\2f42e4a383a6635d\\accepted\\part-00000-0e0d3e25-4700-45ad-bb30-eb414e350936-c000.snappy.parquet",
+      "row_count": 2096402,
+      "min_tpep_pickup_datetime": "2008-12-31T23:05:26",
+      "max_tpep_pickup_datetime": "2024-09-22T07:48:19",
+      "min_pickup_date": "2008-12-31",
+      "max_pickup_date": "2024-09-22",
+      "rows_outside_2024": 2
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-09\\1.0.0\\85e9598d3c9d\\2f42e4a383a6635d\\accepted\\part-00001-0e0d3e25-4700-45ad-bb30-eb414e350936-c000.snappy.parquet",
+      "row_count": 1535442,
+      "min_tpep_pickup_datetime": "2008-12-31T23:03:46",
+      "max_tpep_pickup_datetime": "2024-10-01T21:24:53",
+      "min_pickup_date": "2008-12-31",
+      "max_pickup_date": "2024-10-01",
+      "rows_outside_2024": 1
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-10\\1.0.0\\85e9598d3c9d\\d19fe05aa0b259af\\accepted\\part-00000-927a44da-4a50-4fbf-82a4-dd753ee952dd-c000.snappy.parquet",
+      "row_count": 2096583,
+      "min_tpep_pickup_datetime": "2024-09-30T23:37:33",
+      "max_tpep_pickup_datetime": "2024-11-14T18:30:00",
+      "min_pickup_date": "2024-09-30",
+      "max_pickup_date": "2024-11-14",
+      "rows_outside_2024": 0
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-10\\1.0.0\\85e9598d3c9d\\d19fe05aa0b259af\\accepted\\part-00001-927a44da-4a50-4fbf-82a4-dd753ee952dd-c000.snappy.parquet",
+      "row_count": 1736169,
+      "min_tpep_pickup_datetime": "2009-01-01T00:35:59",
+      "max_tpep_pickup_datetime": "2024-11-01T23:45:57",
+      "min_pickup_date": "2009-01-01",
+      "max_pickup_date": "2024-11-01",
+      "rows_outside_2024": 1
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-11\\1.0.0\\85e9598d3c9d\\5ef321876de5007a\\accepted\\part-00000-75e5690f-c06b-4c78-9004-de164d00779e-c000.snappy.parquet",
+      "row_count": 2095787,
+      "min_tpep_pickup_datetime": "2008-12-31T23:03:07",
+      "max_tpep_pickup_datetime": "2024-11-20T18:44:31",
+      "min_pickup_date": "2008-12-31",
+      "max_pickup_date": "2024-11-20",
+      "rows_outside_2024": 2
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-11\\1.0.0\\85e9598d3c9d\\5ef321876de5007a\\accepted\\part-00001-75e5690f-c06b-4c78-9004-de164d00779e-c000.snappy.parquet",
+      "row_count": 1548709,
+      "min_tpep_pickup_datetime": "2002-12-31T22:17:43",
+      "max_tpep_pickup_datetime": "2024-12-01T22:04:33",
+      "min_pickup_date": "2002-12-31",
+      "max_pickup_date": "2024-12-01",
+      "rows_outside_2024": 1
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-12\\1.0.0\\85e9598d3c9d\\41ebf7db80bebde6\\accepted\\part-00000-dca050ac-d602-42ae-bb0e-f053dced8752-c000.snappy.parquet",
+      "row_count": 2096516,
+      "min_tpep_pickup_datetime": "2008-12-31T23:58:01",
+      "max_tpep_pickup_datetime": "2025-03-23T20:42:06",
+      "min_pickup_date": "2008-12-31",
+      "max_pickup_date": "2025-03-23",
+      "rows_outside_2024": 5
+    },
+    {
+      "parquet_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-12\\1.0.0\\85e9598d3c9d\\41ebf7db80bebde6\\accepted\\part-00001-dca050ac-d602-42ae-bb0e-f053dced8752-c000.snappy.parquet",
+      "row_count": 1570614,
+      "min_tpep_pickup_datetime": "2008-12-31T23:03:59",
+      "max_tpep_pickup_datetime": "2025-01-16T10:16:49",
+      "min_pickup_date": "2008-12-31",
+      "max_pickup_date": "2025-01-16",
+      "rows_outside_2024": 3
+    }
+  ],
+  "out_of_year_examples": [
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00000-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T16:46:07",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-05.parquet",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 263
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-04\\1.0.0\\85e9598d3c9d\\ce37f736c7cf9e92\\accepted\\part-00000-2dea2abb-610b-4b68-bc53-d87d032a5550-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:10:04",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-04.parquet",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 231
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-03\\1.0.0\\85e9598d3c9d\\2d4cdc8fb96726cd\\accepted\\part-00000-cd7d98f2-7386-43a9-96d5-6ed2856308b7-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:17:10",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-03.parquet",
+      "VendorID": 2,
+      "PULocationID": 50,
+      "DOLocationID": 162
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-11\\1.0.0\\85e9598d3c9d\\5ef321876de5007a\\accepted\\part-00001-75e5690f-c06b-4c78-9004-de164d00779e-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:17:43",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-11.parquet",
+      "VendorID": 2,
+      "PULocationID": 237,
+      "DOLocationID": 140
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-04\\1.0.0\\85e9598d3c9d\\ce37f736c7cf9e92\\accepted\\part-00000-2dea2abb-610b-4b68-bc53-d87d032a5550-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:19:28",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-04.parquet",
+      "VendorID": 2,
+      "PULocationID": 246,
+      "DOLocationID": 68
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-01\\1.0.0\\85e9598d3c9d\\c4d59da7bbc8abae\\accepted\\part-00000-6d4fbda6-e240-41e0-b3b4-b09dee31a00f-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:59:39",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-01.parquet",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 170
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-01\\1.0.0\\85e9598d3c9d\\c4d59da7bbc8abae\\accepted\\part-00000-6d4fbda6-e240-41e0-b3b4-b09dee31a00f-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:59:39",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-01.parquet",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 170
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-03\\1.0.0\\85e9598d3c9d\\2d4cdc8fb96726cd\\accepted\\part-00000-cd7d98f2-7386-43a9-96d5-6ed2856308b7-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:08:30",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-03.parquet",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 124
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-04\\1.0.0\\85e9598d3c9d\\ce37f736c7cf9e92\\accepted\\part-00000-2dea2abb-610b-4b68-bc53-d87d032a5550-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:09:40",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-04.parquet",
+      "VendorID": 2,
+      "PULocationID": 234,
+      "DOLocationID": 148
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00001-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:10:22",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-05.parquet",
+      "VendorID": 2,
+      "PULocationID": 162,
+      "DOLocationID": 138
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00001-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:19:30",
+      "pickup_date": "2002-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-05.parquet",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 177
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-06\\1.0.0\\85e9598d3c9d\\677cf14c8347f745\\accepted\\part-00000-5784b40a-b018-428b-ab26-2b27e3a0d489-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T00:00:00",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-06.parquet",
+      "VendorID": 2,
+      "PULocationID": 193,
+      "DOLocationID": 264
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-02\\1.0.0\\85e9598d3c9d\\c76c43c18c6c6664\\accepted\\part-00000-b0d2ed55-ab19-4520-9df4-06c79a03ec35-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T22:52:49",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-02.parquet",
+      "VendorID": 2,
+      "PULocationID": 141,
+      "DOLocationID": 211
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-11\\1.0.0\\85e9598d3c9d\\5ef321876de5007a\\accepted\\part-00000-75e5690f-c06b-4c78-9004-de164d00779e-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:07",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-11.parquet",
+      "VendorID": 2,
+      "PULocationID": 230,
+      "DOLocationID": 1
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-09\\1.0.0\\85e9598d3c9d\\2f42e4a383a6635d\\accepted\\part-00001-0e0d3e25-4700-45ad-bb30-eb414e350936-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:46",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-09.parquet",
+      "VendorID": 2,
+      "PULocationID": 163,
+      "DOLocationID": 237
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-12\\1.0.0\\85e9598d3c9d\\41ebf7db80bebde6\\accepted\\part-00001-dca050ac-d602-42ae-bb0e-f053dced8752-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:59",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-12.parquet",
+      "VendorID": 2,
+      "PULocationID": 43,
+      "DOLocationID": 170
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00000-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:04:30",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-05.parquet",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 211
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-09\\1.0.0\\85e9598d3c9d\\2f42e4a383a6635d\\accepted\\part-00000-0e0d3e25-4700-45ad-bb30-eb414e350936-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:05:26",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-09.parquet",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 100
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-04\\1.0.0\\85e9598d3c9d\\ce37f736c7cf9e92\\accepted\\part-00000-2dea2abb-610b-4b68-bc53-d87d032a5550-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:06:01",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-04.parquet",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 161
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-06\\1.0.0\\85e9598d3c9d\\677cf14c8347f745\\accepted\\part-00000-5784b40a-b018-428b-ab26-2b27e3a0d489-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:36:56",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-06.parquet",
+      "VendorID": 2,
+      "PULocationID": 230,
+      "DOLocationID": 132
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-12\\1.0.0\\85e9598d3c9d\\41ebf7db80bebde6\\accepted\\part-00000-dca050ac-d602-42ae-bb0e-f053dced8752-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:58:01",
+      "pickup_date": "2008-12-31",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-12.parquet",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 162
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00000-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:01:41",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-05.parquet",
+      "VendorID": 2,
+      "PULocationID": 161,
+      "DOLocationID": 163
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-02\\1.0.0\\85e9598d3c9d\\c76c43c18c6c6664\\accepted\\part-00000-b0d2ed55-ab19-4520-9df4-06c79a03ec35-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:13",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-02.parquet",
+      "VendorID": 2,
+      "PULocationID": 79,
+      "DOLocationID": 148
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-07\\1.0.0\\85e9598d3c9d\\af12d6b04daeb785\\accepted\\part-00001-4cba06af-95ef-4707-9c0b-00b70cf99095-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:24",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-07.parquet",
+      "VendorID": 2,
+      "PULocationID": 163,
+      "DOLocationID": 164
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-07\\1.0.0\\85e9598d3c9d\\af12d6b04daeb785\\accepted\\part-00001-4cba06af-95ef-4707-9c0b-00b70cf99095-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:36",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-07.parquet",
+      "VendorID": 2,
+      "PULocationID": 237,
+      "DOLocationID": 161
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-08\\1.0.0\\85e9598d3c9d\\7315643dd16bafc0\\accepted\\part-00000-c95306e9-06ad-4582-a615-2d96c871251a-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:52",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-08.parquet",
+      "VendorID": 2,
+      "PULocationID": 229,
+      "DOLocationID": 262
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-07\\1.0.0\\85e9598d3c9d\\af12d6b04daeb785\\accepted\\part-00000-4cba06af-95ef-4707-9c0b-00b70cf99095-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:03:01",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-07.parquet",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 114
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-08\\1.0.0\\85e9598d3c9d\\7315643dd16bafc0\\accepted\\part-00000-c95306e9-06ad-4582-a615-2d96c871251a-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:05:17",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-08.parquet",
+      "VendorID": 2,
+      "PULocationID": 90,
+      "DOLocationID": 79
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-12\\1.0.0\\85e9598d3c9d\\41ebf7db80bebde6\\accepted\\part-00001-dca050ac-d602-42ae-bb0e-f053dced8752-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:06:17",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-12.parquet",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 182
+    },
+    {
+      "filename": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-05\\1.0.0\\85e9598d3c9d\\1974230be2b5a3ea\\accepted\\part-00000-e4894962-208d-49a2-95c8-9c6039aae8a1-c000.snappy.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:13:29",
+      "pickup_date": "2009-01-01",
+      "source_file": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-05.parquet",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 238
+    }
+  ],
+  "date_mismatch_examples": []
+}

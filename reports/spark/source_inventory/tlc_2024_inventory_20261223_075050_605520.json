@@ -1,0 +1,639 @@
+{
+  "expected_year": 2024,
+  "expected_months": [
+    "2024-01",
+    "2024-02",
+    "2024-03",
+    "2024-04",
+    "2024-05",
+    "2024-06",
+    "2024-07",
+    "2024-08",
+    "2024-09",
+    "2024-10",
+    "2024-11",
+    "2024-12"
+  ],
+  "discovered_file_count": 12,
+  "inspected_file_count": 12,
+  "missing_months": [],
+  "total_records": 41169720,
+  "total_size_bytes": 693001713,
+  "total_size_gb": 0.645408,
+  "total_row_groups": 44,
+  "schema_valid_file_count": 12,
+  "invalid_schema_file_count": 0,
+  "schema_fingerprints": [
+    "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f"
+  ],
+  "is_valid": true,
+  "files": [
+    {
+      "month_key": "2024-01",
+      "file_name": "yellow_tripdata_2024-01.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-01.parquet",
+      "file_size_bytes": 49961641,
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "row_count": 2964624,
+      "row_group_count": 3,
+      "row_group_rows_min": 867472,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 49951108,
+      "row_group_uncompressed_bytes": 78840292,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28237137,
+          "compressed_bytes": 17611010
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27958692,
+          "compressed_bytes": 17522229
+        },
+        {
+          "index": 2,
+          "row_count": 867472,
+          "uncompressed_bytes": 22644463,
+          "compressed_bytes": 14817869
+        }
+      ]
+    },
+    {
+      "month_key": "2024-02",
+      "file_name": "yellow_tripdata_2024-02.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-02.parquet",
+      "file_size_bytes": 50349284,
+      "sha256": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20",
+      "row_count": 3007526,
+      "row_group_count": 3,
+      "row_group_rows_min": 910374,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 50338751,
+      "row_group_uncompressed_bytes": 79498098,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27715453,
+          "compressed_bytes": 17348267
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28037009,
+          "compressed_bytes": 17415406
+        },
+        {
+          "index": 2,
+          "row_count": 910374,
+          "uncompressed_bytes": 23745636,
+          "compressed_bytes": 15575078
+        }
+      ]
+    },
+    {
+      "month_key": "2024-03",
+      "file_name": "yellow_tripdata_2024-03.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-03.parquet",
+      "file_size_bytes": 60078280,
+      "sha256": "2d4cdc8fb96726cdd3803b13b02d2e61e71d45720aff0ebc693a8bdd1f249823",
+      "row_count": 3582628,
+      "row_group_count": 4,
+      "row_group_rows_min": 436900,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 60064963,
+      "row_group_uncompressed_bytes": 94843368,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27832538,
+          "compressed_bytes": 17407769
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27890632,
+          "compressed_bytes": 17247760
+        },
+        {
+          "index": 2,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27849242,
+          "compressed_bytes": 17353218
+        },
+        {
+          "index": 3,
+          "row_count": 436900,
+          "uncompressed_bytes": 11270956,
+          "compressed_bytes": 8056216
+        }
+      ]
+    },
+    {
+      "month_key": "2024-04",
+      "file_name": "yellow_tripdata_2024-04.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-04.parquet",
+      "file_size_bytes": 59133625,
+      "sha256": "ce37f736c7cf9e92164c850ef2b502a8f7bb590fc1804b6edbcb80293da01b89",
+      "row_count": 3514289,
+      "row_group_count": 4,
+      "row_group_rows_min": 368561,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 59120336,
+      "row_group_uncompressed_bytes": 93425684,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27993189,
+          "compressed_bytes": 17533465
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27756910,
+          "compressed_bytes": 17208370
+        },
+        {
+          "index": 2,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28290607,
+          "compressed_bytes": 17527528
+        },
+        {
+          "index": 3,
+          "row_count": 368561,
+          "uncompressed_bytes": 9384978,
+          "compressed_bytes": 6850973
+        }
+      ]
+    },
+    {
+      "month_key": "2024-05",
+      "file_name": "yellow_tripdata_2024-05.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-05.parquet",
+      "file_size_bytes": 62553128,
+      "sha256": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23",
+      "row_count": 3723833,
+      "row_group_count": 4,
+      "row_group_rows_min": 578105,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 62539785,
+      "row_group_uncompressed_bytes": 98025123,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27710796,
+          "compressed_bytes": 17455342
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27769950,
+          "compressed_bytes": 17208170
+        },
+        {
+          "index": 2,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27993472,
+          "compressed_bytes": 17452699
+        },
+        {
+          "index": 3,
+          "row_count": 578105,
+          "uncompressed_bytes": 14550905,
+          "compressed_bytes": 10423574
+        }
+      ]
+    },
+    {
+      "month_key": "2024-06",
+      "file_name": "yellow_tripdata_2024-06.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-06.parquet",
+      "file_size_bytes": 59859922,
+      "sha256": "677cf14c8347f745b583f012fbdba072334c6c4efa17bfd6a64369f2ba30329c",
+      "row_count": 3539193,
+      "row_group_count": 4,
+      "row_group_rows_min": 393465,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 59846633,
+      "row_group_uncompressed_bytes": 94253610,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28067232,
+          "compressed_bytes": 17485949
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27702960,
+          "compressed_bytes": 17319429
+        },
+        {
+          "index": 2,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28282283,
+          "compressed_bytes": 17652465
+        },
+        {
+          "index": 3,
+          "row_count": 393465,
+          "uncompressed_bytes": 10201135,
+          "compressed_bytes": 7388790
+        }
+      ]
+    },
+    {
+      "month_key": "2024-07",
+      "file_name": "yellow_tripdata_2024-07.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-07.parquet",
+      "file_size_bytes": 52299432,
+      "sha256": "af12d6b04daeb78550799ae99933d495b27d715b6dbb0fad9bb750a4537d3070",
+      "row_count": 3076903,
+      "row_group_count": 3,
+      "row_group_rows_min": 979751,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 52288895,
+      "row_group_uncompressed_bytes": 82159687,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28262654,
+          "compressed_bytes": 17846110
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28369915,
+          "compressed_bytes": 17574810
+        },
+        {
+          "index": 2,
+          "row_count": 979751,
+          "uncompressed_bytes": 25527118,
+          "compressed_bytes": 16867975
+        }
+      ]
+    },
+    {
+      "month_key": "2024-08",
+      "file_name": "yellow_tripdata_2024-08.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-08.parquet",
+      "file_size_bytes": 51067350,
+      "sha256": "7315643dd16bafc03e27d9903edbfd35404c2550a695d0da0a3e73852d940cfb",
+      "row_count": 2979183,
+      "row_group_count": 3,
+      "row_group_rows_min": 882031,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 51052267,
+      "row_group_uncompressed_bytes": 79864507,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28105056,
+          "compressed_bytes": 17765769
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28248806,
+          "compressed_bytes": 17837147
+        },
+        {
+          "index": 2,
+          "row_count": 882031,
+          "uncompressed_bytes": 23510645,
+          "compressed_bytes": 15449351
+        }
+      ]
+    },
+    {
+      "month_key": "2024-09",
+      "file_name": "yellow_tripdata_2024-09.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-09.parquet",
+      "file_size_bytes": 61170186,
+      "sha256": "2f42e4a383a6635de803001462848d0aee2b47f6ce899126805d2d05361fb843",
+      "row_count": 3633030,
+      "row_group_count": 4,
+      "row_group_rows_min": 487302,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 61150821,
+      "row_group_uncompressed_bytes": 96555479,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28347360,
+          "compressed_bytes": 17658316
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27708860,
+          "compressed_bytes": 17269971
+        },
+        {
+          "index": 2,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27966862,
+          "compressed_bytes": 17318826
+        },
+        {
+          "index": 3,
+          "row_count": 487302,
+          "uncompressed_bytes": 12532397,
+          "compressed_bytes": 8903708
+        }
+      ]
+    },
+    {
+      "month_key": "2024-10",
+      "file_name": "yellow_tripdata_2024-10.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-10.parquet",
+      "file_size_bytes": 64346071,
+      "sha256": "d19fe05aa0b259af24eb47051735293287f1e6dc263ba04030ec1ab4c6ec2650",
+      "row_count": 3833771,
+      "row_group_count": 4,
+      "row_group_rows_min": 688043,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 64326670,
+      "row_group_uncompressed_bytes": 100897424,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27860648,
+          "compressed_bytes": 17359166
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27849957,
+          "compressed_bytes": 17333334
+        },
+        {
+          "index": 2,
+          "row_count": 1048576,
+          "uncompressed_bytes": 28065128,
+          "compressed_bytes": 17408825
+        },
+        {
+          "index": 3,
+          "row_count": 688043,
+          "uncompressed_bytes": 17121691,
+          "compressed_bytes": 12225345
+        }
+      ]
+    },
+    {
+      "month_key": "2024-11",
+      "file_name": "yellow_tripdata_2024-11.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-11.parquet",
+      "file_size_bytes": 60658709,
+      "sha256": "5ef321876de5007a7c147a347389133fc94fd7ac28f82eb1d57d8f2cf05cfd3b",
+      "row_count": 3646369,
+      "row_group_count": 4,
+      "row_group_rows_min": 500641,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 60639322,
+      "row_group_uncompressed_bytes": 95629461,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27649352,
+          "compressed_bytes": 17206321
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27804222,
+          "compressed_bytes": 17128728
+        },
+        {
+          "index": 2,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27390803,
+          "compressed_bytes": 17110212
+        },
+        {
+          "index": 3,
+          "row_count": 500641,
+          "uncompressed_bytes": 12785084,
+          "compressed_bytes": 9194061
+        }
+      ]
+    },
+    {
+      "month_key": "2024-12",
+      "file_name": "yellow_tripdata_2024-12.parquet",
+      "relative_path": "data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-12.parquet",
+      "file_size_bytes": 61524085,
+      "sha256": "41ebf7db80bebde60c58e5143c14cdf38ad04a0f3e3ff44215b3e240d55f6c78",
+      "row_count": 3668371,
+      "row_group_count": 4,
+      "row_group_rows_min": 522643,
+      "row_group_rows_max": 1048576,
+      "row_group_compressed_bytes": 61504694,
+      "row_group_uncompressed_bytes": 96620036,
+      "schema_column_count": 19,
+      "schema_fingerprint": "85e9598d3c9dae10ce942622f143d49e153adcd180e11d08856c3d432a07041f",
+      "schema_contract_version": "1.0.0",
+      "schema_valid": true,
+      "schema_validation": {
+        "valid": true,
+        "observed_column_count": 19,
+        "missing_required": [],
+        "missing_optional": [],
+        "unexpected_columns": [],
+        "type_mismatches": {}
+      },
+      "row_groups": [
+        {
+          "index": 0,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27995180,
+          "compressed_bytes": 17384248
+        },
+        {
+          "index": 1,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27579617,
+          "compressed_bytes": 17048260
+        },
+        {
+          "index": 2,
+          "row_count": 1048576,
+          "uncompressed_bytes": 27439324,
+          "compressed_bytes": 17294589
+        },
+        {
+          "index": 3,
+          "row_count": 522643,
+          "uncompressed_bytes": 13605915,
+          "compressed_bytes": 9777597
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "baseline_comparison": {
+    "expected_records": 41169720,
+    "observed_records": 41169720,
+    "expected_files": 12,
+    "observed_files": 12,
+    "expected_row_groups": 44,
+    "observed_row_groups": 44,
+    "checks": {
+      "12 monthly files": true,
+      "Annual record count": true,
+      "Parquet row groups": true,
+      "All monthly schemas valid": true,
+      "No file inspection failures": true,
+      "Identical monthly schemas": true,
+      "Complete monthly coverage": true
+    }
+  },
+  "generated_at_utc": "2026-12-23T07:50:50.605520+00:00"
+}

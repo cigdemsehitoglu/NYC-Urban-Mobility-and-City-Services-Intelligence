@@ -1,0 +1,24 @@
+﻿Proposed Epic,Task Summary,Evidence State,Linking Instruction
+Governance and Lineage,"Freeze project scope, periods, and grains",Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Governance and Lineage,Publish source inventory and provenance register,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Governance and Lineage,Establish evidence and decision traceability,Prepared,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Governance and Lineage,Review project security and credential handling,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Bronze and Silver,Inventory the 2024 TLC Bronze input set,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Bronze and Silver,Maintain DuckDB Silver ETL and accepted/rejected outputs,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Bronze and Silver,Maintain Spark Silver parity and physical validation,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Bronze and Silver,Document out-of-year accepted exceptions,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Gold and Quality,Build and validate annual TLC Gold facts,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Gold and Quality,Maintain Q2 integrated Gold subject area,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Gold and Quality,Maintain annual Deequ quality contracts,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Gold and Quality,Document anomaly and metric interpretation policy,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+R Analytics,Publish Base R annual descriptive analytics,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+R Analytics,Publish advanced R diagnostics and concentration analysis,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+dbt and Warehouses,"Maintain dbt model inventory, sources, and mart contracts",Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+dbt and Warehouses,Retain BigQuery dbt validation evidence,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+dbt and Warehouses,Maintain Snowflake key-pair authentication and local parse evidence,Completed,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+dbt and Warehouses,Complete Snowflake dbt validation after cost review,Pending,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Documentation and BI,Create Confluence home and technical page tree,Prepared,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Documentation and BI,Create Jira project and import the reviewed backlog,Prepared,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Documentation and BI,Build Power BI semantic model from validated Gold outputs,Pending,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Documentation and BI,Build Power BI report pages and data-quality views,Pending,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.
+Documentation and BI,Complete portfolio reproducibility and release review,Pending,Link this Task to the imported Epic with the matching Epic Name after Jira generates issue keys.

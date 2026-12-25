@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "decision": "DO_NOT_ADOPT_CACHE_OPTIMIZATION",
+  "generated_at_utc": "2026-12-23T13:12:02.338565+00:00",
+  "project": "NYC Urban Mobility & City Services Intelligence",
+  "runtime": {
+    "spark_version": "4.1.4",
+    "execution_mode": "local[2]",
+    "application_name": "NYC-TLC-Spark-Engineering",
+    "application_id": "local-1798024131721"
+  },
+  "production_baseline": {
+    "application_duration_seconds": 206.372,
+    "input_records": 41169720,
+    "observed_task_input_records": 82339440,
+    "observed_input_to_source_ratio": 2.0,
+    "output_records": null,
+    "output_bytes": 1358278945,
+    "executor_cpu_seconds": 277.266,
+    "executor_run_time_ms": 306269,
+    "jvm_gc_time_ms": 2881,
+    "successful_task_attempts": 60,
+    "failed_task_attempts": 0,
+    "shuffle_read_mb": 0.0,
+    "shuffle_write_mb": 0.0,
+    "memory_spilled_mb": 0.0,
+    "disk_spilled_mb": 0.0,
+    "stage_attempts": 36,
+    "completed_stage_attempts": 36,
+    "failed_stage_attempts": 0,
+    "stage_task_attempts": 60,
+    "stage_successful_tasks": 60,
+    "stage_unsuccessful_tasks": 0,
+    "stage_task_metrics_match": true,
+    "spark_properties": {
+      "spark.app.name": "NYC-TLC-Spark-Engineering",
+      "spark.driver.memory": "2g",
+      "spark.master": "local[2]",
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.executor.memory": "2g",
+      "spark.local.dir": "D:\\NYC_Mobility_Deequ_Cluster\\spark-local",
+      "spark.sql.shuffle.partitions": "8"
+    },
+    "sql_execution_count": 24,
+    "adaptive_plan_updates": 0
+  },
+  "cache_benchmarks": {
+    "raw_dataframe_cache": {
+      "baseline_median_seconds": 28.81,
+      "cache_median_seconds": 53.587,
+      "reported_improvement_percent": -86.0,
+      "correctness_passed": true,
+      "decision": "REJECT"
+    },
+    "classified_dataframe_cache": {
+      "baseline_median_seconds": 17.164,
+      "cache_median_seconds": 22.253,
+      "reported_improvement_percent": -29.65,
+      "correctness_passed": true,
+      "decision": "REJECT"
+    }
+  },
+  "production_parity": {
+    "status": "PASS",
+    "months_requested": 12,
+    "months_passed": 12,
+    "months_failed_or_error": 0,
+    "input_records": 41169720,
+    "spark_input_reconciled": 41169720,
+    "duckdb_output_reconciled": 41169720,
+    "annual_checks": {
+      "All requested months completed successfully": true,
+      "Spark input reconciliation matches DuckDB input": true,
+      "DuckDB output reconciliation matches DuckDB input": true
+    }
+  },
+  "code_quality": {
+    "transformation_helpers_added": [
+      "classify_tlc_trips",
+      "build_accepted_tlc_trips"
+    ],
+    "backward_compatible_transform_function": true,
+    "spark_regression_tests": "70/70 PASS",
+    "incremental_pipeline_modified_for_cache": false
+  },
+  "decision_rationale": [
+    "Both cache strategies passed their data correctness checks.",
+    "Both cache strategies had slower median execution times.",
+    "The classified cache demonstrated in-memory scan reuse.",
+    "The measured cache overhead outweighed the observed benefit in the January benchmark.",
+    "Only one month was benchmarked; annual cache performance has not been established."
+  ],
+  "recommendations": [
+    "Keep the current production incremental pipeline unchanged.",
+    "Do not add MEMORY_AND_DISK persistence to _process_month.",
+    "Retain the backward-compatible transformation helpers.",
+    "Use the current 12-month production run as the performance baseline.",
+    "Revisit caching only if a representative workload demonstrates a repeatable end-to-end improvement."
+  ],
+  "limitations": [
+    "Cache benchmarks cover January 2024 only.",
+    "Three runs per strategy are not a formal statistical study.",
+    "Warm filesystem cache and run-order effects remain possible.",
+    "Task input record metrics are logical task counters, not physical disk-byte measurements.",
+    "The input-to-source ratio is evidence of repeated task input processing, not a direct measurement of physical disk I/O.",
+    "Zero AQE update events do not imply AQE was disabled."
+  ],
+  "evidence_files": {
+    "production_parity": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\reports\\spark\\production_parity\\production_parity_all_20261223T121301.json",
+    "eventlog_performance": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\reports\\spark\\performance\\production_eventlog_performance_20261223T123239.json",
+    "stage_metrics": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\reports\\spark\\performance\\eventlog_stage_metrics_20261223T131029.json",
+    "raw_cache_benchmark": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\reports\\spark\\performance\\source_cache_benchmark_20261223T124325.json",
+    "classified_cache_benchmark": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\reports\\spark\\performance\\classified_cache_benchmark_20261223T125549.json"
+  }
+}

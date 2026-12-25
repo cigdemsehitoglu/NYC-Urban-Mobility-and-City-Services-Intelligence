@@ -1,0 +1,219 @@
+{
+  "generated_at_utc": "2026-12-23T18:24:31.702570+00:00",
+  "project_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence",
+  "profiles_files": [
+    {
+      "path": "C:\\Users\\lenovo\\.dbt\\profiles.yml",
+      "readable": true,
+      "profiles": [
+        {
+          "profile": "nyc_mobility_services_intelligence",
+          "default_target": "dev",
+          "outputs": [
+            {
+              "target": "dev",
+              "adapter": "duckdb",
+              "project_or_database_present": false,
+              "dataset_or_schema_present": true,
+              "auth_method": null,
+              "location_present": false,
+              "keyfile_path_configured": false,
+              "password_env_var_configured": false,
+              "private_key_path_configured": false,
+              "private_key_env_var_configured": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dbt_artifacts": [
+    {
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\dbt\\target\\manifest.json",
+      "dbt_version": "1.12.8",
+      "adapter_type": "bigquery",
+      "generated_at": "2026-12-22T18:03:05.833293Z",
+      "invocation_id": "a3820bcd-6eeb-4b47-8ddc-f86aa7c1be48",
+      "model_count": 14,
+      "model_targets": [
+        {
+          "name": "int_311_daily_borough_enriched",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_intermediate",
+          "materialized": "view"
+        },
+        {
+          "name": "int_tlc_daily_enriched",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_intermediate",
+          "materialized": "view"
+        },
+        {
+          "name": "int_tlc_zone_daily_enriched",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_intermediate",
+          "materialized": "view"
+        },
+        {
+          "name": "int_weather_daily_enriched",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_intermediate",
+          "materialized": "view"
+        },
+        {
+          "name": "mart_borough_311_service",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_marts",
+          "materialized": "table"
+        },
+        {
+          "name": "mart_daily_mobility_weather",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_marts",
+          "materialized": "table"
+        },
+        {
+          "name": "mart_zone_activity_quarterly",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_marts",
+          "materialized": "table"
+        },
+        {
+          "name": "stg_dim_borough",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_staging",
+          "materialized": "view"
+        },
+        {
+          "name": "stg_dim_date",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_staging",
+          "materialized": "view"
+        },
+        {
+          "name": "stg_dim_zone",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_staging",
+          "materialized": "view"
+        },
+        {
+          "name": "stg_311_daily_borough",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_staging",
+          "materialized": "view"
+        },
+        {
+          "name": "stg_weather_daily",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_staging",
+          "materialized": "view"
+        },
+        {
+          "name": "stg_tlc_daily",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_staging",
+          "materialized": "view"
+        },
+        {
+          "name": "stg_tlc_zone_daily",
+          "database": "nyc-mobility-intel-2026",
+          "schema": "dbt_staging",
+          "materialized": "view"
+        }
+      ]
+    },
+    {
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\dbt\\target\\run_results.json",
+      "dbt_version": "1.12.8",
+      "adapter_type": null,
+      "generated_at": null,
+      "invocation_id": "a3820bcd-6eeb-4b47-8ddc-f86aa7c1be48",
+      "result_status_counts": {
+        "success": 6
+      }
+    }
+  ],
+  "historical_manifest_adapters": [
+    "bigquery"
+  ],
+  "currently_configured_adapters": [
+    "duckdb"
+  ],
+  "google_adc_candidates": [
+    {
+      "path": "C:\\Users\\lenovo\\AppData\\Roaming\\gcloud\\application_default_credentials.json",
+      "exists": true,
+      "size_bytes": 432,
+      "modified_utc": "2026-12-21T19:44:39.117296+00:00",
+      "credential_type": "authorized_user",
+      "credential_fields_present": {
+        "refresh_token": true,
+        "client_id": true,
+        "private_key": false,
+        "quota_project_id": true
+      }
+    },
+    {
+      "path": "C:\\Users\\lenovo\\.config\\gcloud\\application_default_credentials.json",
+      "exists": false
+    },
+    {
+      "path": "C:\\Users\\lenovo\\AppData\\Local\\Google\\Cloud SDK\\application_default_credentials.json",
+      "exists": false
+    }
+  ],
+  "snowflake_local_config_candidates": [
+    {
+      "path": "C:\\Users\\lenovo\\.snowsql\\config",
+      "exists": false
+    },
+    {
+      "path": "C:\\Users\\lenovo\\.snowflake\\connections.toml",
+      "exists": false
+    },
+    {
+      "path": "C:\\Users\\lenovo\\.config\\snowflake\\connections.toml",
+      "exists": false
+    },
+    {
+      "path": "C:\\Users\\lenovo\\AppData\\Roaming\\Snowflake\\connections.toml",
+      "exists": false
+    }
+  ],
+  "environment_variable_presence_only": {
+    "DBT_PROFILES_DIR": false,
+    "DBT_ENGINE_PROFILES_DIR": false,
+    "SNOWFLAKE_ACCOUNT": false,
+    "SNOWFLAKE_USER": false,
+    "SNOWFLAKE_PASSWORD": false,
+    "SNOWFLAKE_ROLE": false,
+    "SNOWFLAKE_WAREHOUSE": false,
+    "SNOWFLAKE_DATABASE": false,
+    "SNOWFLAKE_SCHEMA": false,
+    "GOOGLE_APPLICATION_CREDENTIALS": false,
+    "GOOGLE_CLOUD_PROJECT": false,
+    "BIGQUERY_PROJECT": false,
+    "BIGQUERY_DATASET": false,
+    "BIGQUERY_LOCATION": false
+  },
+  "installed_packages": {
+    "dbt-core": "1.12.8",
+    "dbt-bigquery": "1.12.5",
+    "dbt-snowflake": "1.12.6",
+    "dbt-duckdb": "1.12.0",
+    "google-cloud-bigquery": "3.47.2"
+  },
+  "cli_presence": {
+    "dbt": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\.venv\\Scripts\\dbt.EXE",
+    "gcloud": "D:\\New folder (2)\\google-cloud-sdk\\bin\\gcloud.CMD",
+    "snowsql": null,
+    "snow": null
+  },
+  "safety": {
+    "dbt_commands_executed": false,
+    "network_accessed": false,
+    "credentials_printed": false,
+    "project_configuration_modified": false,
+    "report_written": true
+  }
+}

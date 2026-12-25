@@ -1,0 +1,236 @@
+{
+  "package_version": "1.0.0",
+  "platform_target": "tableau",
+  "run_id_utc": "20261224T083603Z",
+  "created_at_utc": "2026-12-24T08:36:05.506897+00:00",
+  "project_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence",
+  "output_directory": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\exports\\visualization\\tableau\\20261224T083603Z",
+  "status": "PASS",
+  "sources": [
+    {
+      "role": "annual_tlc_zone_gold",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\tlc_annual_2024_v1\\fact_tlc_zone_daily_2024.parquet",
+      "sha256": "fe8fa54baf2549fe13ea66ea283e3f4a6aeeb6c2282d8431c99f9d424fda1427",
+      "bytes": 1814269
+    },
+    {
+      "role": "q2_zone_dimension_lookup",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\nyc_mobility_services_q2_2024\\dim_zone.parquet",
+      "sha256": "d8e0aacd82cfb4bad59bd29124b0b4779048e43b9d9aa80b1c6875e6c22b6fc4",
+      "bytes": 4684
+    },
+    {
+      "role": "tlc_daily_fact_2024",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\tlc_annual_2024_v1\\fact_tlc_daily_2024.parquet",
+      "sha256": "7d33daea65e75eed49904d6ebf3bb3916a1aeddccac752bd63bb119854abad23",
+      "bytes": 27892
+    },
+    {
+      "role": "tlc_hourly_fact_2024",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\tlc_annual_2024_v1\\fact_tlc_hourly_2024.parquet",
+      "sha256": "c2438141f505e92b90626cb1b35377ba2301bd0b7ff0d89e76d31e4206a89068",
+      "bytes": 255777
+    },
+    {
+      "role": "tlc_payment_daily_fact_2024",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\tlc_annual_2024_v1\\fact_tlc_payment_daily_2024.parquet",
+      "sha256": "65a68d7def4beb2950fcbf0825adac6c2f68eeffe9f2fc7cdc52df8abc52cac8",
+      "bytes": 53962
+    },
+    {
+      "role": "q2_fact_tlc_daily",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\nyc_mobility_services_q2_2024\\fact_tlc_daily.parquet",
+      "sha256": "6fa605343e73b322553cb22ee756256096599546e5de8812c48dce8a194f6496",
+      "bytes": 2122
+    },
+    {
+      "role": "q2_fact_tlc_zone_daily",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\nyc_mobility_services_q2_2024\\fact_tlc_zone_daily.parquet",
+      "sha256": "3c7370270f0e99889dad67fd3415fd9382bfc87365a6c907173ef77b068e7f22",
+      "bytes": 274387
+    },
+    {
+      "role": "q2_fact_311_daily_borough",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\nyc_mobility_services_q2_2024\\fact_311_daily_borough.parquet",
+      "sha256": "cbc2fcb548e52ce4d4252df0ccb93dd570136bf5b4d88bac1c26cae9905fdc71",
+      "bytes": 3593
+    },
+    {
+      "role": "q2_fact_weather_daily",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\nyc_mobility_services_q2_2024\\fact_weather_daily.parquet",
+      "sha256": "839bc53018ded9f184255ff7f9d54b9a5c55c2f18ff4f28036de69aac62e2582",
+      "bytes": 1839
+    },
+    {
+      "role": "ab_simulation_power_curve.csv",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\analytics\\experimentation\\ab_testing\\reports\\ab_testing\\20261223T205521Z\\power_curve.csv",
+      "sha256": "7f9316f7621471809912135f101c965012e31d1216a9a77b9c2fed9482670af7",
+      "bytes": 4815,
+      "status": "SIMULATION_ONLY_NOT_LIVE_EXPERIMENT"
+    },
+    {
+      "role": "ab_simulation_experiment_assignments.csv",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\analytics\\experimentation\\ab_testing\\reports\\ab_testing\\20261223T205521Z\\experiment_assignments.csv",
+      "sha256": "d15f198ce662a803591ebd359cbb0952ce0aecbe96084f132a97478c8296397c",
+      "bytes": 23665,
+      "status": "SIMULATION_ONLY_NOT_LIVE_EXPERIMENT"
+    },
+    {
+      "role": "ab_simulation_group_summary.csv",
+      "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\analytics\\experimentation\\ab_testing\\reports\\ab_testing\\20261223T205521Z\\group_summary.csv",
+      "sha256": "3a978067cff8b31b3c7e20e674be3dcf653c9f307fdf25e2439220a5538d09a6",
+      "bytes": 400,
+      "status": "SIMULATION_ONLY_NOT_LIVE_EXPERIMENT"
+    }
+  ],
+  "optional_sources_skipped": [],
+  "zone_lookup": {
+    "available": true,
+    "path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\nyc_mobility_services_q2_2024\\dim_zone.parquet",
+    "join_applied": true,
+    "id_column": "zone_id",
+    "zone_name_column": "zone_name",
+    "borough_column": "borough",
+    "scope_note": "Q2 Gold dimension is used as a stable ID/name lookup only; its provenance and coverage are retained in the manifest."
+  },
+  "input_quality": {
+    "status": "PASS",
+    "source_rows": 84922,
+    "pickup_zone_count_including_null_bucket": 263,
+    "calendar_days": 366,
+    "trip_count_sum": 41155924,
+    "expected_rows": 84922,
+    "expected_zones": 263,
+    "expected_days": 366,
+    "expected_trip_count_sum": 41155924,
+    "source_zero_fill_audit": "PASS; see documentation/validation/gold_zero_fill_audit_20261223T210112Z/",
+    "limitations": [
+      "The 263 pickup-zone count is the documented Gold universe; null pickup-location grouping is retained separately if present.",
+      "No geographic polygon is inferred from pickup_location_id. Use the official TLC taxi-zone geometry and join on LocationID for spatial maps.",
+      "The Q2 city-service and weather tables, when present, cover Q2 2024 only.",
+      "A/B files are synthetic simulation diagnostics, not live field experiment results."
+    ]
+  },
+  "outputs": [
+    {
+      "table_name": "tlc_zone_day_2024",
+      "file": "tlc_zone_day_2024.csv",
+      "rows": 84922,
+      "bytes": 6214204,
+      "sha256": "3a47b8a3ae4e7600dc9952bd8e22b2e7b79c1db9370f56b0afdc3f7c08afcb60"
+    },
+    {
+      "table_name": "tlc_daily_kpi_2024",
+      "file": "tlc_daily_kpi_2024.csv",
+      "rows": 366,
+      "bytes": 21124,
+      "sha256": "7495fce53906861c0182f56c52af7e218f8d40eda23ff341fb70eb945c80a9be"
+    },
+    {
+      "table_name": "tlc_monthly_kpi_2024",
+      "file": "tlc_monthly_kpi_2024.csv",
+      "rows": 12,
+      "bytes": 745,
+      "sha256": "e6e2588b3e5ed2d4034ef9a186b6b4e4aa14ff10a26e2a9420252418fe688f9a"
+    },
+    {
+      "table_name": "tlc_zone_summary_2024",
+      "file": "tlc_zone_summary_2024.csv",
+      "rows": 263,
+      "bytes": 23151,
+      "sha256": "deeb23c216d7b8deadd73093269efab17872a9f9aaeb8f3a3d89bfd1dc99ef68"
+    },
+    {
+      "table_name": "tlc_zone_monthly_2024",
+      "file": "tlc_zone_monthly_2024.csv",
+      "rows": 3104,
+      "bytes": 49516,
+      "sha256": "a19e18a23d08c5ccf430e8a7fbfe48248055c9bce1739b6d183d396321a25ada"
+    },
+    {
+      "table_name": "tlc_zone_summary_enriched_2024",
+      "file": "tlc_zone_summary_enriched_2024.csv",
+      "rows": 263,
+      "bytes": 29795,
+      "sha256": "abcd9ac8ff292ca6b8e665ab202c71f89f4e0f47393e42244bcf24c5de3b3cd7"
+    },
+    {
+      "table_name": "tlc_daily_fact_2024",
+      "file": "tlc_daily_fact_2024.csv",
+      "rows": 366,
+      "bytes": 69101,
+      "sha256": "3a92299b4453e1e98baa502f804f78478897391bef69ca999add30fe75e0d21b"
+    },
+    {
+      "table_name": "tlc_hourly_fact_2024",
+      "file": "tlc_hourly_fact_2024.csv",
+      "rows": 8784,
+      "bytes": 883175,
+      "sha256": "ffaa3dbf22bbb3aee6753d70deb621992f81563699c1e8d9e857f96836e85558"
+    },
+    {
+      "table_name": "tlc_payment_daily_fact_2024",
+      "file": "tlc_payment_daily_fact_2024.csv",
+      "rows": 1830,
+      "bytes": 155671,
+      "sha256": "468876320367315f31a87119774acbee844d12477af599522aa181a997ff1415"
+    },
+    {
+      "table_name": "q2_fact_tlc_daily",
+      "file": "q2_fact_tlc_daily.csv",
+      "rows": 91,
+      "bytes": 2568,
+      "sha256": "8dde665ef4f3ebbe7781d5e5843dbe1834f1ce9de9c595e2ba0bf5ee9cd6d397"
+    },
+    {
+      "table_name": "q2_fact_tlc_zone_daily",
+      "file": "q2_fact_tlc_zone_daily.csv",
+      "rows": 21196,
+      "bytes": 939211,
+      "sha256": "10ee4c999e4d41b5485facb2fe742bb478c29a17f99cd46a824c1117c9199f19"
+    },
+    {
+      "table_name": "q2_fact_311_daily_borough",
+      "file": "q2_fact_311_daily_borough.csv",
+      "rows": 545,
+      "bytes": 14981,
+      "sha256": "ca0f99536e7642c0df0e16db7fe026e3b3278ff72b73839573fb6447bff77e01"
+    },
+    {
+      "table_name": "q2_fact_weather_daily",
+      "file": "q2_fact_weather_daily.csv",
+      "rows": 91,
+      "bytes": 3238,
+      "sha256": "65b45dbe909dc7115f1544cbde37eece287a2dff6ba0daf77dfb88426b5a806e"
+    },
+    {
+      "table_name": "ab_power_curve",
+      "file": "ab_power_curve.csv",
+      "rows": 21,
+      "bytes": 4793,
+      "sha256": "cdfb5b4785f796fbff8ce07928be9d19b0ba77042a1bfc86d5afa7aca84796dc"
+    },
+    {
+      "table_name": "ab_experiment_assignments",
+      "file": "ab_experiment_assignments.csv",
+      "rows": 263,
+      "bytes": 23401,
+      "sha256": "f5838447a4038e5f9707f9d07c08da50f53601e3355580bd0b8ec397649533e9"
+    },
+    {
+      "table_name": "ab_group_summary",
+      "file": "ab_group_summary.csv",
+      "rows": 2,
+      "bytes": 397,
+      "sha256": "5957c88e13bf920c681784ffe02acf897da57817754475c932034108262c26d4"
+    }
+  ],
+  "metabase_sqlite": null,
+  "cost_and_privacy": {
+    "cloud_upload_performed": false,
+    "bigquery_accessed": false,
+    "source_gold_modified": false,
+    "source_silver_modified": false,
+    "public_publication_performed": false
+  }
+}

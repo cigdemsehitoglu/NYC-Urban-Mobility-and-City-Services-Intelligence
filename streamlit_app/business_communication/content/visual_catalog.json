@@ -1,0 +1,306 @@
+[
+  {
+    "title": "01 Executive Overview",
+    "file": "streamlit_app/assets/visual_library/looker_studio/01_Executive_Overview.png",
+    "platform": "Looker Studio",
+    "scope": "Annual or Q2 as indicated by page",
+    "category": "Dashboard page",
+    "source_artifact": "docs\\visualization_review\\current\\01_Looker_Studio\\01_Page_Screenshots\\01_Executive_Overview.png"
+  },
+  {
+    "title": "02 Geographic Zone Intelligence",
+    "file": "streamlit_app/assets/visual_library/looker_studio/02_Geographic_Zone_Intelligence.png",
+    "platform": "Looker Studio",
+    "scope": "Annual or Q2 as indicated by page",
+    "category": "Dashboard page",
+    "source_artifact": "docs\\visualization_review\\current\\01_Looker_Studio\\01_Page_Screenshots\\02_Geographic_Zone_Intelligence.png"
+  },
+  {
+    "title": "03 Temporal Demand Intelligence",
+    "file": "streamlit_app/assets/visual_library/looker_studio/03_Temporal_Demand_Intelligence.png",
+    "platform": "Looker Studio",
+    "scope": "Annual or Q2 as indicated by page",
+    "category": "Dashboard page",
+    "source_artifact": "docs\\visualization_review\\current\\01_Looker_Studio\\01_Page_Screenshots\\03_Temporal_Demand_Intelligence.png"
+  },
+  {
+    "title": "04 Trip Economics Distance Intelligence",
+    "file": "streamlit_app/assets/visual_library/looker_studio/04_Trip_Economics_Distance_Intelligence.png",
+    "platform": "Looker Studio",
+    "scope": "Annual or Q2 as indicated by page",
+    "category": "Dashboard page",
+    "source_artifact": "docs\\visualization_review\\current\\01_Looker_Studio\\01_Page_Screenshots\\04_Trip_Economics_Distance_Intelligence.png"
+  },
+  {
+    "title": "05 Hourly Performance Efficiency Intelligence",
+    "file": "streamlit_app/assets/visual_library/looker_studio/05_Hourly_Performance_Efficiency_Intelligence.png",
+    "platform": "Looker Studio",
+    "scope": "Annual or Q2 as indicated by page",
+    "category": "Dashboard page",
+    "source_artifact": "docs\\visualization_review\\current\\01_Looker_Studio\\01_Page_Screenshots\\05_Hourly_Performance_Efficiency_Intelligence.png"
+  },
+  {
+    "title": "06 City Services 311 Demand Intelligence",
+    "file": "streamlit_app/assets/visual_library/looker_studio/06_City_Services_311_Demand_Intelligence.png",
+    "platform": "Looker Studio",
+    "scope": "Annual or Q2 as indicated by page",
+    "category": "Dashboard page",
+    "source_artifact": "docs\\visualization_review\\current\\01_Looker_Studio\\01_Page_Screenshots\\06_City_Services_311_Demand_Intelligence.png"
+  },
+  {
+    "title": "07 Weather Mobility Intelligence Q2 2024",
+    "file": "streamlit_app/assets/visual_library/looker_studio/07_Weather_Mobility_Intelligence_Q2_2024.png",
+    "platform": "Looker Studio",
+    "scope": "Annual or Q2 as indicated by page",
+    "category": "Dashboard page",
+    "source_artifact": "docs\\visualization_review\\current\\01_Looker_Studio\\01_Page_Screenshots\\07_Weather_Mobility_Intelligence_Q2_2024.png"
+  },
+  {
+    "title": "01 Demand Spatial Intelligence",
+    "file": "streamlit_app/assets/visual_library/tableau/01_Demand_Spatial_Intelligence.svg",
+    "platform": "Tableau",
+    "scope": "Annual 2024 TLC",
+    "category": "Dashboard export / preview",
+    "source_artifact": "docs\\visualization_review\\current\\02_Tableau\\01_Dashboard_Exports_SVG\\01_Demand_Spatial_Intelligence.svg"
+  },
+  {
+    "title": "02 Trip Economics Payment Intelligence",
+    "file": "streamlit_app/assets/visual_library/tableau/02_Trip_Economics_Payment_Intelligence.svg",
+    "platform": "Tableau",
+    "scope": "Annual 2024 TLC",
+    "category": "Dashboard export / preview",
+    "source_artifact": "docs\\visualization_review\\current\\02_Tableau\\01_Dashboard_Exports_SVG\\02_Trip_Economics_Payment_Intelligence.svg"
+  },
+  {
+    "title": "01 Demand Spatial Intelligence",
+    "file": "streamlit_app/assets/visual_library/tableau/01_Demand_Spatial_Intelligence.png",
+    "platform": "Tableau",
+    "scope": "Annual 2024 TLC",
+    "category": "Dashboard export / preview",
+    "source_artifact": "docs\\visualization_review\\current\\02_Tableau\\02_Dashboard_Preview_PNG\\01_Demand_Spatial_Intelligence.png"
+  },
+  {
+    "title": "02 Trip Economics Payment Intelligence",
+    "file": "streamlit_app/assets/visual_library/tableau/02_Trip_Economics_Payment_Intelligence.png",
+    "platform": "Tableau",
+    "scope": "Annual 2024 TLC",
+    "category": "Dashboard export / preview",
+    "source_artifact": "docs\\visualization_review\\current\\02_Tableau\\02_Dashboard_Preview_PNG\\02_Trip_Economics_Payment_Intelligence.png"
+  },
+  {
+    "title": "01 Daily Trip Volume",
+    "file": "streamlit_app/assets/visual_library/r_analytics/annual/01_daily_trip_volume.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Descriptive analytics",
+    "source_artifact": "reports\\r_analytics\\2024\\20261223T175147064Z\\01_daily_trip_volume.png"
+  },
+  {
+    "title": "02 Monthly Trip Volume",
+    "file": "streamlit_app/assets/visual_library/r_analytics/annual/02_monthly_trip_volume.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Descriptive analytics",
+    "source_artifact": "reports\\r_analytics\\2024\\20261223T175147064Z\\02_monthly_trip_volume.png"
+  },
+  {
+    "title": "03 Weekday Hour Profile",
+    "file": "streamlit_app/assets/visual_library/r_analytics/annual/03_weekday_hour_profile.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Descriptive analytics",
+    "source_artifact": "reports\\r_analytics\\2024\\20261223T175147064Z\\03_weekday_hour_profile.png"
+  },
+  {
+    "title": "04 Top20 Pickup Zones",
+    "file": "streamlit_app/assets/visual_library/r_analytics/annual/04_top20_pickup_zones.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Descriptive analytics",
+    "source_artifact": "reports\\r_analytics\\2024\\20261223T175147064Z\\04_top20_pickup_zones.png"
+  },
+  {
+    "title": "05 Payment Type Mix",
+    "file": "streamlit_app/assets/visual_library/r_analytics/annual/05_payment_type_mix.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Descriptive analytics",
+    "source_artifact": "reports\\r_analytics\\2024\\20261223T175147064Z\\05_payment_type_mix.png"
+  },
+  {
+    "title": "06 Weekly Stl Decomposition",
+    "file": "streamlit_app/assets/visual_library/r_analytics/annual/06_weekly_stl_decomposition.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Descriptive analytics",
+    "source_artifact": "reports\\r_analytics\\2024\\20261223T175147064Z\\06_weekly_stl_decomposition.png"
+  },
+  {
+    "title": "07 Daily Acf",
+    "file": "streamlit_app/assets/visual_library/r_analytics/annual/07_daily_acf.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Descriptive analytics",
+    "source_artifact": "reports\\r_analytics\\2024\\20261223T175147064Z\\07_daily_acf.png"
+  },
+  {
+    "title": "08 Regression Residual Acf",
+    "file": "streamlit_app/assets/visual_library/r_analytics/advanced/08_regression_residual_acf.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Advanced statistical diagnostics",
+    "source_artifact": "reports\\r_analytics\\advanced\\2024\\20261223T180224389Z\\08_regression_residual_acf.png"
+  },
+  {
+    "title": "09 Residuals Vs Fitted",
+    "file": "streamlit_app/assets/visual_library/r_analytics/advanced/09_residuals_vs_fitted.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Advanced statistical diagnostics",
+    "source_artifact": "reports\\r_analytics\\advanced\\2024\\20261223T180224389Z\\09_residuals_vs_fitted.png"
+  },
+  {
+    "title": "10 Zone Concentration Curve",
+    "file": "streamlit_app/assets/visual_library/r_analytics/advanced/10_zone_concentration_curve.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Advanced statistical diagnostics",
+    "source_artifact": "reports\\r_analytics\\advanced\\2024\\20261223T180224389Z\\10_zone_concentration_curve.png"
+  },
+  {
+    "title": "11 Zone Monthly Hhi",
+    "file": "streamlit_app/assets/visual_library/r_analytics/advanced/11_zone_monthly_hhi.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Advanced statistical diagnostics",
+    "source_artifact": "reports\\r_analytics\\advanced\\2024\\20261223T180224389Z\\11_zone_monthly_hhi.png"
+  },
+  {
+    "title": "12 Payment Monthly Share",
+    "file": "streamlit_app/assets/visual_library/r_analytics/advanced/12_payment_monthly_share.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Advanced statistical diagnostics",
+    "source_artifact": "reports\\r_analytics\\advanced\\2024\\20261223T180224389Z\\12_payment_monthly_share.png"
+  },
+  {
+    "title": "13 Negative Fare Monthly",
+    "file": "streamlit_app/assets/visual_library/r_analytics/advanced/13_negative_fare_monthly.png",
+    "platform": "R Analytics",
+    "scope": "Annual TLC 2024",
+    "category": "Advanced statistical diagnostics",
+    "source_artifact": "reports\\r_analytics\\advanced\\2024\\20261223T180224389Z\\13_negative_fare_monthly.png"
+  },
+  {
+    "title": "01 Daily Trip Distribution",
+    "file": "streamlit_app/assets/visual_library/statistical_analysis/daily_demand/01_daily_trip_distribution.png",
+    "platform": "R Statistical Analysis",
+    "scope": "Annual TLC / zone and Q2 service comparisons",
+    "category": "Statistical evidence",
+    "source_artifact": "reports\\statistical_analysis\\tlc_daily\\run_20261221_115532\\01_daily_trip_distribution.png"
+  },
+  {
+    "title": "02 Daily Trip Qq Plot",
+    "file": "streamlit_app/assets/visual_library/statistical_analysis/daily_demand/02_daily_trip_qq_plot.png",
+    "platform": "R Statistical Analysis",
+    "scope": "Annual TLC / zone and Q2 service comparisons",
+    "category": "Statistical evidence",
+    "source_artifact": "reports\\statistical_analysis\\tlc_daily\\run_20261221_115532\\02_daily_trip_qq_plot.png"
+  },
+  {
+    "title": "03 Block Bootstrap Intervals",
+    "file": "streamlit_app/assets/visual_library/statistical_analysis/daily_demand/03_block_bootstrap_intervals.png",
+    "platform": "R Statistical Analysis",
+    "scope": "Annual TLC / zone and Q2 service comparisons",
+    "category": "Statistical evidence",
+    "source_artifact": "reports\\statistical_analysis\\tlc_daily\\run_20261221_115532\\03_block_bootstrap_intervals.png"
+  },
+  {
+    "title": "01 Zone Total Trip Distribution",
+    "file": "streamlit_app/assets/visual_library/statistical_analysis/zone_311/01_zone_total_trip_distribution.png",
+    "platform": "R Statistical Analysis",
+    "scope": "Annual TLC / zone and Q2 service comparisons",
+    "category": "Statistical evidence",
+    "source_artifact": "reports\\statistical_analysis\\zone_311\\run_20261221_120121\\01_zone_total_trip_distribution.png"
+  },
+  {
+    "title": "02 Zone Distribution By Borough",
+    "file": "streamlit_app/assets/visual_library/statistical_analysis/zone_311/02_zone_distribution_by_borough.png",
+    "platform": "R Statistical Analysis",
+    "scope": "Annual TLC / zone and Q2 service comparisons",
+    "category": "Statistical evidence",
+    "source_artifact": "reports\\statistical_analysis\\zone_311\\run_20261221_120121\\02_zone_distribution_by_borough.png"
+  },
+  {
+    "title": "03 Daily 311 Distribution By Borough",
+    "file": "streamlit_app/assets/visual_library/statistical_analysis/zone_311/03_daily_311_distribution_by_borough.png",
+    "platform": "R Statistical Analysis",
+    "scope": "Annual TLC / zone and Q2 service comparisons",
+    "category": "Statistical evidence",
+    "source_artifact": "reports\\statistical_analysis\\zone_311\\run_20261221_120121\\03_daily_311_distribution_by_borough.png"
+  },
+  {
+    "title": "01 Daily Demand And Rolling Mean",
+    "file": "streamlit_app/assets/visual_library/time_series/diagnostics/01_daily_demand_and_rolling_mean.png",
+    "platform": "R Time Series",
+    "scope": "Annual TLC 2024",
+    "category": "Time-series diagnostics",
+    "source_artifact": "reports\\time_series\\tlc_diagnostics\\run_20261221_130132\\01_daily_demand_and_rolling_mean.png"
+  },
+  {
+    "title": "02 Weekday Demand Profile",
+    "file": "streamlit_app/assets/visual_library/time_series/diagnostics/02_weekday_demand_profile.png",
+    "platform": "R Time Series",
+    "scope": "Annual TLC 2024",
+    "category": "Time-series diagnostics",
+    "source_artifact": "reports\\time_series\\tlc_diagnostics\\run_20261221_130132\\02_weekday_demand_profile.png"
+  },
+  {
+    "title": "03 Stl Weekly Decomposition",
+    "file": "streamlit_app/assets/visual_library/time_series/diagnostics/03_stl_weekly_decomposition.png",
+    "platform": "R Time Series",
+    "scope": "Annual TLC 2024",
+    "category": "Time-series diagnostics",
+    "source_artifact": "reports\\time_series\\tlc_diagnostics\\run_20261221_130132\\03_stl_weekly_decomposition.png"
+  },
+  {
+    "title": "04 Acf Levels",
+    "file": "streamlit_app/assets/visual_library/time_series/diagnostics/04_acf_levels.png",
+    "platform": "R Time Series",
+    "scope": "Annual TLC 2024",
+    "category": "Time-series diagnostics",
+    "source_artifact": "reports\\time_series\\tlc_diagnostics\\run_20261221_130132\\04_acf_levels.png"
+  },
+  {
+    "title": "05 Pacf Levels",
+    "file": "streamlit_app/assets/visual_library/time_series/diagnostics/05_pacf_levels.png",
+    "platform": "R Time Series",
+    "scope": "Annual TLC 2024",
+    "category": "Time-series diagnostics",
+    "source_artifact": "reports\\time_series\\tlc_diagnostics\\run_20261221_130132\\05_pacf_levels.png"
+  },
+  {
+    "title": "06 Acf First Difference",
+    "file": "streamlit_app/assets/visual_library/time_series/diagnostics/06_acf_first_difference.png",
+    "platform": "R Time Series",
+    "scope": "Annual TLC 2024",
+    "category": "Time-series diagnostics",
+    "source_artifact": "reports\\time_series\\tlc_diagnostics\\run_20261221_130132\\06_acf_first_difference.png"
+  },
+  {
+    "title": "07 Pacf First Difference",
+    "file": "streamlit_app/assets/visual_library/time_series/diagnostics/07_pacf_first_difference.png",
+    "platform": "R Time Series",
+    "scope": "Annual TLC 2024",
+    "category": "Time-series diagnostics",
+    "source_artifact": "reports\\time_series\\tlc_diagnostics\\run_20261221_130132\\07_pacf_first_difference.png"
+  },
+  {
+    "title": "01 Dynamic Regression Model Comparison",
+    "file": "streamlit_app/assets/visual_library/time_series/forecast_comparison/01_dynamic_regression_model_comparison.png",
+    "platform": "R Time Series",
+    "scope": "Annual TLC 2024",
+    "category": "Forecast evaluation",
+    "source_artifact": "reports\\time_series\\tlc_weekday_arima_errors\\run_20261221_131808\\01_dynamic_regression_model_comparison.png"
+  }
+]

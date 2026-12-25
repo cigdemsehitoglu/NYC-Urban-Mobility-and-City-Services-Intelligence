@@ -1,0 +1,1 @@
+"""Spark execution and performance optimization components."""

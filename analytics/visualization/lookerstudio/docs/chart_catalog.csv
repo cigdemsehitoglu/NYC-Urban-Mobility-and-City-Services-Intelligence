@@ -1,0 +1,12 @@
+page,chart_type,fields_or_metric,grain,business_question,interpretation_limit
+Executive overview,Scorecards,2024 annual trips; average daily trips; pickup zones; calendar days,Annual / daily,What is the scale of recorded Yellow Taxi activity?,Volume context; not all-mode mobility.
+Demand over time,Line,Daily trip_count by calendar_date,Day,When does taxi pickup activity rise or fall?,Use monthly smoothing for seasonality; do not infer cause.
+Seasonality,Column,Monthly sum of trip_count,Month,Which months carry the largest recorded volume?,2024 only.
+Demand rhythm,Heatmap,"Day-of-week x hour, where the hourly fact supports it",Weekday/hour,When is recorded taxi activity concentrated?,Not a staffing recommendation without supply/wait-time data.
+Zone concentration,Horizontal bar,Top pickup zones by annual trip_count,Pickup zone/year,Which zones contribute most recorded trips?,IDs are not geographic polygons; join official geometry for maps.
+Zone seasonality,Heatmap,Pickup zone x month trip_count,Zone/month,Does zone mix vary by month?,Filter to top-N zones for readability.
+Recorded amount profile,Line or bar,SUM(total_amount_sum) by month,Month,How does recorded trip amount aggregate move with trips?,Not net revenue/profit; respect source nulls and TLC definitions.
+Payment code distribution,Bar,SUM(trip_count) by raw payment code,Payment code/year,How is activity distributed across source payment codes?,Do not translate codes without official dictionary mapping.
+City service context,Line/bar,Q2 311 daily/borough fact measures,Q2 day/borough,How do city-service request volumes vary in Q2?,Q2 only; creation-cohort semantics; no unsupported same-day closure claim.
+Weather context,Line,Q2 weather measures alongside Q2 daily mobility,Q2 day,Do mobility and weather series visibly co-move in Q2?,Descriptive only; not causal.
+Experimentation lab,Cards + curve,"A/B synthetic scenario, p-value, MDE, power curve",Simulation run,What did the design simulation test and how sensitive was it?,Label SIMULATION ONLY; never live field experiment.

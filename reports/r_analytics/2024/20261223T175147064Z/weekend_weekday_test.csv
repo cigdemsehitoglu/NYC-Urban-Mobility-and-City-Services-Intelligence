@@ -1,0 +1,2 @@
+"comparison","weekend_n","weekday_n","weekend_mean","weekday_mean","mean_difference_weekend_minus_weekday","cohens_d","welch_t_statistic","welch_degrees_freedom","welch_p_value","wilcoxon_statistic","wilcoxon_p_value","interpretation_note"
+"Weekend vs Weekday daily trip counts",104,262,110580.009615385,113189.324427481,-2609.3148120963,-0.13835940057297,-1.19781724893673,190.564227546764,0.232475876325196,12351,0.163331860263954,"Exploratory unadjusted comparison; daily serial dependence and calendar effects limit naive p-value interpretation."

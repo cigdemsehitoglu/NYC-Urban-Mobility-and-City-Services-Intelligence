@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "error": null,
+  "spark_version": "4.1.4",
+  "pyspark_version": "4.1.4",
+  "pydeequ_version": "1.7.0",
+  "deequ_jar": "D:\\NYC_Mobility_Deequ_Cluster\\ivy-cache\\jars\\com.amazon.deequ_deequ-2.0.18-spark-4.1.jar",
+  "deequ_jar_sha256": "933457255aa30fbaca4baa4b2695067464d894293ef569a78e50039c0893735e",
+  "metrics": [
+    {
+      "entity": "Dataset",
+      "instance": "*",
+      "name": "Size",
+      "value": 3.0
+    }
+  ]
+}

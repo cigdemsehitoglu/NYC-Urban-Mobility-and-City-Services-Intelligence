@@ -1,0 +1,2 @@
+"code_groups","shannon_entropy_bits","normalized_entropy_0_1","code_0_trip_share","note"
+5,1.20222227889907,0.517768953115404,0.0993690726030109,"Raw payment_type codes preserved; code 0 is flagged for source-dictionary review, not assigned a guessed label."

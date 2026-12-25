@@ -1,0 +1,229 @@
+{
+  "generated_at_utc": "2026-12-22T18:09:46.556505+00:00",
+  "project": "NYC Urban Mobility & City Services Intelligence",
+  "overall_status": "PASS",
+  "snowflake": {
+    "database": "NYC_MOBILITY",
+    "schema": "DBT_MARTS",
+    "role": "NYC_DBT_ROLE",
+    "warehouse": "NYC_TRANSFORM_WH"
+  },
+  "bigquery": {
+    "project": "nyc-mobility-intel-2026",
+    "dataset": "dbt_marts",
+    "location": "europe-west6"
+  },
+  "comparison_method": {
+    "grain_keys": {
+      "mart_borough_311_service": [
+        "DATE_KEY",
+        "BOROUGH_KEY"
+      ],
+      "mart_daily_mobility_weather": [
+        "DATE_KEY"
+      ],
+      "mart_zone_activity_quarterly": [
+        "ZONE_ID"
+      ]
+    },
+    "float_rel_tol": 1e-09,
+    "float_abs_tol": 1e-09,
+    "row_order_independent": true,
+    "writes_performed": false,
+    "note": "Snowflake elapsed time includes client fetch. BigQuery metrics include query-job statistics. These timings are not a fully controlled benchmark. Snowflake query IDs are retained for separate query-history and warehouse-credit analysis."
+  },
+  "mart_results": [
+    {
+      "mart": "mart_borough_311_service",
+      "status": "PASS",
+      "expected_rows": 545,
+      "snowflake_rows": 545,
+      "bigquery_rows": 545,
+      "snowflake_columns": [
+        "date_key",
+        "calendar_date",
+        "year",
+        "quarter",
+        "month",
+        "month_name",
+        "day_name",
+        "is_weekend",
+        "borough_key",
+        "borough_name",
+        "geography_type",
+        "total_requests",
+        "closed_requests",
+        "open_or_unclosed_requests",
+        "cohort_closure_rate_pct"
+      ],
+      "bigquery_columns": [
+        "date_key",
+        "calendar_date",
+        "year",
+        "quarter",
+        "month",
+        "month_name",
+        "day_name",
+        "is_weekend",
+        "borough_key",
+        "borough_name",
+        "geography_type",
+        "total_requests",
+        "closed_requests",
+        "open_or_unclosed_requests",
+        "cohort_closure_rate_pct"
+      ],
+      "column_names_match": true,
+      "column_order_match": true,
+      "logical_types_match": true,
+      "type_issues": [],
+      "nullability_differences": [],
+      "snowflake_duplicate_keys": 0,
+      "bigquery_duplicate_keys": 0,
+      "missing_keys_in_bigquery": 0,
+      "missing_keys_in_snowflake": 0,
+      "value_mismatches_by_column": {},
+      "value_mismatch_cells": 0,
+      "missing_key_examples_in_bigquery": [],
+      "missing_key_examples_in_snowflake": [],
+      "snowflake_query": {
+        "query_id": "01c93ee1-0000-ccb9-0001-69ee000490d2",
+        "client_elapsed_ms_including_fetch": 1637.47,
+        "warehouse": "NYC_TRANSFORM_WH"
+      },
+      "bigquery_query": {
+        "job_id": "bc34e731-0e96-4483-9326-99d13d51fc2f",
+        "elapsed_ms_including_fetch": 2795.45,
+        "job_execution_ms": 138.0,
+        "bytes_processed": 71096,
+        "bytes_billed": 10485760,
+        "slot_ms": 9,
+        "table_metadata_rows": 545
+      }
+    },
+    {
+      "mart": "mart_daily_mobility_weather",
+      "status": "PASS",
+      "expected_rows": 91,
+      "snowflake_rows": 91,
+      "bigquery_rows": 91,
+      "snowflake_columns": [
+        "date_key",
+        "calendar_date",
+        "year",
+        "quarter",
+        "month",
+        "month_name",
+        "day_name",
+        "is_weekend",
+        "total_trips",
+        "avg_trip_distance",
+        "avg_fare",
+        "precipitation_mm",
+        "max_temperature_c",
+        "min_temperature_c"
+      ],
+      "bigquery_columns": [
+        "date_key",
+        "calendar_date",
+        "year",
+        "quarter",
+        "month",
+        "month_name",
+        "day_name",
+        "is_weekend",
+        "total_trips",
+        "avg_trip_distance",
+        "avg_fare",
+        "precipitation_mm",
+        "max_temperature_c",
+        "min_temperature_c"
+      ],
+      "column_names_match": true,
+      "column_order_match": true,
+      "logical_types_match": true,
+      "type_issues": [],
+      "nullability_differences": [],
+      "snowflake_duplicate_keys": 0,
+      "bigquery_duplicate_keys": 0,
+      "missing_keys_in_bigquery": 0,
+      "missing_keys_in_snowflake": 0,
+      "value_mismatches_by_column": {},
+      "value_mismatch_cells": 0,
+      "missing_key_examples_in_bigquery": [],
+      "missing_key_examples_in_snowflake": [],
+      "snowflake_query": {
+        "query_id": "01c93ee1-0000-cca2-0001-69ee0004f026",
+        "client_elapsed_ms_including_fetch": 178.47,
+        "warehouse": "NYC_TRANSFORM_WH"
+      },
+      "bigquery_query": {
+        "job_id": "5f7c25da-6e73-4e5d-b27d-23abdb3bc157",
+        "elapsed_ms_including_fetch": 3176.53,
+        "job_execution_ms": 124.0,
+        "bytes_processed": 9476,
+        "bytes_billed": 10485760,
+        "slot_ms": 11,
+        "table_metadata_rows": 91
+      }
+    },
+    {
+      "mart": "mart_zone_activity_quarterly",
+      "status": "PASS",
+      "expected_rows": 261,
+      "snowflake_rows": 261,
+      "bigquery_rows": 261,
+      "snowflake_columns": [
+        "zone_id",
+        "zone_name",
+        "borough",
+        "borough_key",
+        "service_zone",
+        "geography_type",
+        "total_trips_q2",
+        "active_days",
+        "first_activity_date",
+        "last_activity_date"
+      ],
+      "bigquery_columns": [
+        "zone_id",
+        "zone_name",
+        "borough",
+        "borough_key",
+        "service_zone",
+        "geography_type",
+        "total_trips_q2",
+        "active_days",
+        "first_activity_date",
+        "last_activity_date"
+      ],
+      "column_names_match": true,
+      "column_order_match": true,
+      "logical_types_match": true,
+      "type_issues": [],
+      "nullability_differences": [],
+      "snowflake_duplicate_keys": 0,
+      "bigquery_duplicate_keys": 0,
+      "missing_keys_in_bigquery": 0,
+      "missing_keys_in_snowflake": 0,
+      "value_mismatches_by_column": {},
+      "value_mismatch_cells": 0,
+      "missing_key_examples_in_bigquery": [],
+      "missing_key_examples_in_snowflake": [],
+      "snowflake_query": {
+        "query_id": "01c93ee1-0000-cca2-0001-69ee0004f02a",
+        "client_elapsed_ms_including_fetch": 179.79,
+        "warehouse": "NYC_TRANSFORM_WH"
+      },
+      "bigquery_query": {
+        "job_id": "856a0bf0-026e-4d38-a041-1a349c16de29",
+        "elapsed_ms_including_fetch": 1577.94,
+        "job_execution_ms": 117.0,
+        "bytes_processed": 26370,
+        "bytes_billed": 10485760,
+        "slot_ms": 5,
+        "table_metadata_rows": 261
+      }
+    }
+  ]
+}

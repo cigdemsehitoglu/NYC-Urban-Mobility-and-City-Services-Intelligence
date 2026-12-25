@@ -1,0 +1,2 @@
+monitor_name,level,credit_quota,used_credits,remaining_credits,frequency,notify_threshold_pct,suspend_threshold_pct,attached_warehouse,observed_on
+NYC_TRIAL_WH_MONITOR,WAREHOUSE,5.00,0.00,5.00,NEVER,"60;80",90,NYC_TRANSFORM_WH,2026-12-21

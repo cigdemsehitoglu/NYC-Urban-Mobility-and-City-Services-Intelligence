@@ -1,0 +1,20 @@
+﻿apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: nyc-mobility-compute
+  namespace: nyc-mobility
+  labels:
+    app.kubernetes.io/name: nyc-mobility
+    app.kubernetes.io/component: resource-governance
+    app.kubernetes.io/part-of: nyc-urban-mobility-intelligence
+spec:
+  hard:
+    pods: "10"
+    count/jobs.batch: "5"
+    count/configmaps: "10"
+    count/serviceaccounts: "5"
+    count/secrets: "5"
+    requests.cpu: "2"
+    requests.memory: 2Gi
+    limits.cpu: "4"
+    limits.memory: 4Gi

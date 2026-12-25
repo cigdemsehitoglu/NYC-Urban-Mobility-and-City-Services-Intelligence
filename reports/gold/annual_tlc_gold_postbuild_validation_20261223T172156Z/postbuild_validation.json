@@ -1,0 +1,511 @@
+{
+  "status": "FAIL",
+  "generated_utc": "2026-12-23T17:21:56.236033+00:00",
+  "project_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence",
+  "gold_dir_read_only": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\tlc_annual_2024_v1",
+  "validator": "validate_tlc_annual_gold_outputs.py",
+  "duckdb_version": "2.0.1",
+  "expected": {
+    "accepted_silver_rows": 41155980,
+    "in_scope_2024_rows": 41155924,
+    "out_of_year_exception_rows": 56,
+    "dim_date_rows": 366,
+    "daily_fact_rows": 366,
+    "hourly_fact_rows": 8784,
+    "fact_trip_count_sum_each": 41155924
+  },
+  "physical_fact_trip_count_sums": {
+    "fact_tlc_daily_2024": 41155924,
+    "fact_tlc_hourly_2024": 41155924,
+    "fact_tlc_zone_daily_2024": 41155924,
+    "fact_tlc_payment_daily_2024": 41155924
+  },
+  "grouped_fact_detail": {
+    "fact_tlc_zone_daily_2024": {
+      "rows": 84922,
+      "distinct_dates": 366,
+      "trip_count_sum": 41155924,
+      "null_dimension_group_rows": 0,
+      "duplicate_grain_keys": 0
+    },
+    "fact_tlc_payment_daily_2024": {
+      "rows": 1830,
+      "distinct_dates": 366,
+      "trip_count_sum": 41155924,
+      "null_dimension_group_rows": 0,
+      "duplicate_grain_keys": 0
+    }
+  },
+  "checks_total": 43,
+  "checks_passed": 40,
+  "checks_failed": 3,
+  "checks": [
+    {
+      "check": "build_validation_report_status",
+      "status": "PASS",
+      "observed": "PASS",
+      "expected": "PASS",
+      "detail": null
+    },
+    {
+      "check": "build_manifest_status",
+      "status": "PASS",
+      "observed": "PASS",
+      "expected": "PASS",
+      "detail": null
+    },
+    {
+      "check": "build_model_version",
+      "status": "PASS",
+      "observed": "v2",
+      "expected": "v2",
+      "detail": null
+    },
+    {
+      "check": "manifest_model_version",
+      "status": "PASS",
+      "observed": "v2",
+      "expected": "v2",
+      "detail": null
+    },
+    {
+      "check": "manifest_output_file_mapping",
+      "status": "PASS",
+      "observed": {
+        "dim_date_2024": "dim_date_2024.parquet",
+        "fact_tlc_daily_2024": "fact_tlc_daily_2024.parquet",
+        "fact_tlc_hourly_2024": "fact_tlc_hourly_2024.parquet",
+        "fact_tlc_zone_daily_2024": "fact_tlc_zone_daily_2024.parquet",
+        "fact_tlc_payment_daily_2024": "fact_tlc_payment_daily_2024.parquet",
+        "exception_tlc_out_of_scope_2024": "exception_tlc_out_of_scope_2024.parquet"
+      },
+      "expected": {
+        "dim_date_2024": "dim_date_2024.parquet",
+        "fact_tlc_daily_2024": "fact_tlc_daily_2024.parquet",
+        "fact_tlc_hourly_2024": "fact_tlc_hourly_2024.parquet",
+        "fact_tlc_zone_daily_2024": "fact_tlc_zone_daily_2024.parquet",
+        "fact_tlc_payment_daily_2024": "fact_tlc_payment_daily_2024.parquet",
+        "exception_tlc_out_of_scope_2024": "exception_tlc_out_of_scope_2024.parquet"
+      },
+      "detail": null
+    },
+    {
+      "check": "build_report_accepted_rows",
+      "status": "PASS",
+      "observed": 41155980,
+      "expected": 41155980,
+      "detail": null
+    },
+    {
+      "check": "build_report_in_scope_rows",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    },
+    {
+      "check": "build_report_exception_rows",
+      "status": "PASS",
+      "observed": 56,
+      "expected": 56,
+      "detail": null
+    },
+    {
+      "check": "build_report_reconciliation",
+      "status": "PASS",
+      "observed": true,
+      "expected": true,
+      "detail": null
+    },
+    {
+      "check": "build_report_fact_reconciliation",
+      "status": "PASS",
+      "observed": true,
+      "expected": true,
+      "detail": null
+    },
+    {
+      "check": "dim_date_2024_required_columns",
+      "status": "PASS",
+      "observed": [],
+      "expected": [],
+      "detail": null
+    },
+    {
+      "check": "dim_date_2024_row_count_matches_build_report",
+      "status": "PASS",
+      "observed": 366,
+      "expected": 366,
+      "detail": null
+    },
+    {
+      "check": "dim_date_2024_row_count_matches_manifest",
+      "status": "PASS",
+      "observed": 366,
+      "expected": 366,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_daily_2024_required_columns",
+      "status": "PASS",
+      "observed": [],
+      "expected": [],
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_daily_2024_row_count_matches_build_report",
+      "status": "PASS",
+      "observed": 366,
+      "expected": 366,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_daily_2024_row_count_matches_manifest",
+      "status": "PASS",
+      "observed": 366,
+      "expected": 366,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_hourly_2024_required_columns",
+      "status": "PASS",
+      "observed": [],
+      "expected": [],
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_hourly_2024_row_count_matches_build_report",
+      "status": "PASS",
+      "observed": 8784,
+      "expected": 8784,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_hourly_2024_row_count_matches_manifest",
+      "status": "PASS",
+      "observed": 8784,
+      "expected": 8784,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_zone_daily_2024_required_columns",
+      "status": "PASS",
+      "observed": [],
+      "expected": [],
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_zone_daily_2024_row_count_matches_build_report",
+      "status": "PASS",
+      "observed": 84922,
+      "expected": 84922,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_zone_daily_2024_row_count_matches_manifest",
+      "status": "PASS",
+      "observed": 84922,
+      "expected": 84922,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_payment_daily_2024_required_columns",
+      "status": "PASS",
+      "observed": [],
+      "expected": [],
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_payment_daily_2024_row_count_matches_build_report",
+      "status": "PASS",
+      "observed": 1830,
+      "expected": 1830,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_payment_daily_2024_row_count_matches_manifest",
+      "status": "PASS",
+      "observed": 1830,
+      "expected": 1830,
+      "detail": null
+    },
+    {
+      "check": "exception_tlc_out_of_scope_2024_required_columns",
+      "status": "PASS",
+      "observed": [],
+      "expected": [],
+      "detail": null
+    },
+    {
+      "check": "exception_tlc_out_of_scope_2024_row_count_matches_build_report",
+      "status": "PASS",
+      "observed": 56,
+      "expected": 56,
+      "detail": null
+    },
+    {
+      "check": "exception_tlc_out_of_scope_2024_row_count_matches_manifest",
+      "status": "PASS",
+      "observed": 56,
+      "expected": 56,
+      "detail": null
+    },
+    {
+      "check": "date_dimension_calendar_integrity",
+      "status": "FAIL",
+      "observed": {
+        "rows": 366,
+        "distinct_dates": 366,
+        "distinct_date_keys": 366,
+        "min_date": "2024-01-01 00:00:00",
+        "max_date": "2024-12-31 00:00:00",
+        "non_2024_year_rows": 0
+      },
+      "expected": {
+        "rows": 366,
+        "distinct_dates": 366,
+        "distinct_date_keys": 366,
+        "min_date": "2024-01-01",
+        "max_date": "2024-12-31",
+        "non_2024_year_rows": 0
+      },
+      "detail": null
+    },
+    {
+      "check": "daily_fact_grain_and_population",
+      "status": "FAIL",
+      "observed": {
+        "rows": 366,
+        "distinct_dates": 366,
+        "min_date": "2024-01-01 00:00:00",
+        "max_date": "2024-12-31 00:00:00",
+        "trip_count_sum": 41155924,
+        "zero_trip_dates": 0
+      },
+      "expected": {
+        "rows": 366,
+        "distinct_dates": 366,
+        "date_range": "2024-01-01..2024-12-31",
+        "trip_count_sum": 41155924
+      },
+      "detail": null
+    },
+    {
+      "check": "negative_fare_measure_present_and_nonnegative_count",
+      "status": "PASS",
+      "observed": 730965,
+      "expected": "count of negative-fare trips; not filtered",
+      "detail": null
+    },
+    {
+      "check": "hourly_fact_dense_grain_and_population",
+      "status": "FAIL",
+      "observed": {
+        "rows": 8784,
+        "distinct_date_hour_keys": 8784,
+        "distinct_dates": 366,
+        "min_date": "2024-01-01 00:00:00",
+        "max_date": "2024-12-31 00:00:00",
+        "min_hour": 0,
+        "max_hour": 23,
+        "trip_count_sum": 41155924,
+        "zero_trip_hours": 1
+      },
+      "expected": {
+        "rows": 8784,
+        "distinct_date_hour_keys": 8784,
+        "dates": 366,
+        "hours": "0..23",
+        "trip_count_sum": 41155924
+      },
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_zone_daily_2024_grain_date_scope_and_population",
+      "status": "PASS",
+      "observed": {
+        "rows": 84922,
+        "distinct_dates": 366,
+        "min_date": "2024-01-01",
+        "max_date": "2024-12-31",
+        "duplicate_grain_keys": 0,
+        "trip_count_sum": 41155924,
+        "null_{dimension_column}_groups": 0
+      },
+      "expected": {
+        "distinct_dates": 366,
+        "duplicate_grain_keys": 0,
+        "trip_count_sum": 41155924,
+        "date_range": "2024-01-01..2024-12-31"
+      },
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_payment_daily_2024_grain_date_scope_and_population",
+      "status": "PASS",
+      "observed": {
+        "rows": 1830,
+        "distinct_dates": 366,
+        "min_date": "2024-01-01",
+        "max_date": "2024-12-31",
+        "duplicate_grain_keys": 0,
+        "trip_count_sum": 41155924,
+        "null_{dimension_column}_groups": 0
+      },
+      "expected": {
+        "distinct_dates": 366,
+        "duplicate_grain_keys": 0,
+        "trip_count_sum": 41155924,
+        "date_range": "2024-01-01..2024-12-31"
+      },
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_daily_2024_trip_count_reconciliation",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_hourly_2024_trip_count_reconciliation",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_zone_daily_2024_trip_count_reconciliation",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_payment_daily_2024_trip_count_reconciliation",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    },
+    {
+      "check": "out_of_scope_exception_integrity",
+      "status": "PASS",
+      "observed": {
+        "rows": 56,
+        "distinct_source_files": 12,
+        "unexpected_exception_reason_rows": 0,
+        "unexpected_target_year_rows": 0,
+        "pickup_date_timestamp_mismatches": 0,
+        "null_pickup_date_or_timestamp_rows": 0,
+        "year_distribution": {
+          "2002": 11,
+          "2008": 10,
+          "2009": 18,
+          "2023": 10,
+          "2025": 5,
+          "2026": 2
+        }
+      },
+      "expected": {
+        "rows": 56,
+        "distinct_source_files": 12,
+        "exception_reason": "OUT_OF_CALENDAR_YEAR_2024",
+        "target_calendar_year": 2024,
+        "year_distribution": {
+          "2002": 11,
+          "2008": 10,
+          "2009": 18,
+          "2023": 10,
+          "2025": 5,
+          "2026": 2
+        }
+      },
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_daily_2024_physical_vs_build_report_trip_count",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_hourly_2024_physical_vs_build_report_trip_count",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_zone_daily_2024_physical_vs_build_report_trip_count",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    },
+    {
+      "check": "fact_tlc_payment_daily_2024_physical_vs_build_report_trip_count",
+      "status": "PASS",
+      "observed": 41155924,
+      "expected": 41155924,
+      "detail": null
+    }
+  ],
+  "inventory": [
+    {
+      "table": "dim_date_2024",
+      "file": "dim_date_2024.parquet",
+      "row_count": 366,
+      "column_count": 11,
+      "columns": "date_key;calendar_date;calendar_year;calendar_quarter;calendar_month;month_name;iso_week_number;day_of_month;day_of_week_sunday_zero;day_name;is_weekend",
+      "size_bytes": 5619,
+      "sha256": "f5211633d9ce2eb3c43a2de88bc3e93feaa3891f36f9cd71c8b47c2c0248f2b6"
+    },
+    {
+      "table": "fact_tlc_daily_2024",
+      "file": "fact_tlc_daily_2024.parquet",
+      "row_count": 366,
+      "column_count": 12,
+      "columns": "calendar_date;trip_count;passenger_count_sum;avg_passenger_count;trip_distance_sum;avg_trip_distance;fare_amount_sum;avg_fare_amount;tip_amount_sum;total_amount_sum;avg_total_amount;negative_fare_trip_count",
+      "size_bytes": 27892,
+      "sha256": "7d33daea65e75eed49904d6ebf3bb3916a1aeddccac752bd63bb119854abad23"
+    },
+    {
+      "table": "fact_tlc_hourly_2024",
+      "file": "fact_tlc_hourly_2024.parquet",
+      "row_count": 8784,
+      "column_count": 7,
+      "columns": "calendar_date;pickup_hour;trip_count;total_amount_sum;avg_total_amount;trip_distance_sum;avg_trip_distance",
+      "size_bytes": 255777,
+      "sha256": "c2438141f505e92b90626cb1b35377ba2301bd0b7ff0d89e76d31e4206a89068"
+    },
+    {
+      "table": "fact_tlc_zone_daily_2024",
+      "file": "fact_tlc_zone_daily_2024.parquet",
+      "row_count": 84922,
+      "column_count": 7,
+      "columns": "calendar_date;pickup_location_id;trip_count;total_amount_sum;avg_total_amount;trip_distance_sum;avg_trip_distance",
+      "size_bytes": 1814269,
+      "sha256": "fe8fa54baf2549fe13ea66ea283e3f4a6aeeb6c2282d8431c99f9d424fda1427"
+    },
+    {
+      "table": "fact_tlc_payment_daily_2024",
+      "file": "fact_tlc_payment_daily_2024.parquet",
+      "row_count": 1830,
+      "column_count": 7,
+      "columns": "calendar_date;payment_type;trip_count;total_amount_sum;avg_total_amount;fare_amount_sum;tip_amount_sum",
+      "size_bytes": 53962,
+      "sha256": "65a68d7def4beb2950fcbf0825adac6c2f68eeffe9f2fc7cdc52df8abc52cac8"
+    },
+    {
+      "table": "exception_tlc_out_of_scope_2024",
+      "file": "exception_tlc_out_of_scope_2024.parquet",
+      "row_count": 56,
+      "column_count": 44,
+      "columns": "VendorID;tpep_pickup_datetime;tpep_dropoff_datetime;passenger_count;trip_distance;RatecodeID;store_and_fwd_flag;PULocationID;DOLocationID;payment_type;fare_amount;extra;mta_tax;tip_amount;tolls_amount;improvement_surcharge;total_amount;congestion_surcharge;Airport_fee;source_file;source_month;trip_duration_minutes;reject_reason;pickup_date;pickup_year;pickup_month;pickup_hour;pickup_day_of_week;trip_speed_mph;fare_per_mile;quality_zero_distance;quality_negative_fare;quality_missing_passenger_count;quality_distance_over_100;quality_distance_over_500;quality_distance_over_1000;quality_speed_over_100;quality_extreme_distance_missing_ratecode;quality_missing_ratecode;quality_review_required;quality_status;filename;exception_reason;target_calendar_year",
+      "size_bytes": 13902,
+      "sha256": "08d3e841b141edef2f46b0655dabf7e7e5998013a035f762274e161acbcf7558"
+    }
+  ]
+}

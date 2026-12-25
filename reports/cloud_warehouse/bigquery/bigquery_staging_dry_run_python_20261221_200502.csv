@@ -1,0 +1,8 @@
+﻿model,status,sql_file,bytes_processed,error,verified_at_utc
+stg_311_daily_borough,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\staging\city_services_311\stg_311_daily_borough.sql,18891,,2026-12-21T20:05:04.192784+00:00
+stg_dim_borough,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\staging\stg_dim_borough.sql,206,,2026-12-21T20:05:05.366576+00:00
+stg_dim_date,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\staging\stg_dim_date.sql,13662,,2026-12-21T20:05:06.358681+00:00
+stg_dim_zone,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\staging\stg_dim_zone.sql,18383,,2026-12-21T20:05:07.376190+00:00
+stg_tlc_daily,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\staging\tlc\stg_tlc_daily.sql,2912,,2026-12-21T20:05:07.682589+00:00
+stg_tlc_zone_daily,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\staging\tlc\stg_tlc_zone_daily.sql,847840,,2026-12-21T20:05:08.509889+00:00
+stg_weather_daily,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\staging\noaa\stg_weather_daily.sql,4095,,2026-12-21T20:05:08.808997+00:00

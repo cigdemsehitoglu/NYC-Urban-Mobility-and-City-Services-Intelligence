@@ -1,0 +1,8 @@
+phase_name,goal,source,unit_of_analysis,method,deliverable,status_before_workstation_run
+R Analytics,2024 daily mobility patterns,Annual TLC Gold fact_tlc_daily_2024,Calendar date,Descriptive summaries rolling mean weekly STL,Daily trend and monthly profile,Package prepared
+R Analytics,Weekday and weekend differences,Annual TLC Gold daily and hourly facts,Calendar date and date-hour,Welch Wilcoxon effect size and hourly profile,Comparison tables and charts,Package prepared
+R Analytics,Adjusted daily-volume associations,Annual TLC Gold daily fact,Calendar date,OLS weekday/month indicators with lag-7 HAC covariance,Coefficient table,Package prepared
+R Analytics,Pickup-location concentration,Annual TLC Gold fact_tlc_zone_daily_2024,Calendar date and pickup_location_id,Annual totals and top-20 ranking,Location ID concentration outputs,Package prepared
+R Analytics,Payment source-code mix,Annual TLC Gold fact_tlc_payment_daily_2024,Calendar date and payment_type,Annual/monthly trip-count distribution,Payment-code mix output,Package prepared
+R Analytics,Randomized experiment design,No randomized assignment available,Future randomized cluster unit,Protocol design only,Experimental design blueprint,Not run; design document only
+R Analytics,Quasi-experimental inference,No intervention/treatment metadata available,Future treated/control unit or intervention time,DiD/ITS only after assumptions/data,Decision criteria documented,Not run; insufficient identification metadata

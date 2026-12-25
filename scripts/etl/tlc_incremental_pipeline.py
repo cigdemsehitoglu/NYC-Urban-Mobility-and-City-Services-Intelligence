@@ -11,15 +11,60 @@ from pathlib import Path
 
 import duckdb
 
-ROOT = Path(__file__).resolve().parents[2]
-RAW = ROOT / "data/bronze/tlc/yellow_tripdata_2024_raw"
-OUTPUT = ROOT / "data/silver/tlc/yellow_trips_2024_incremental_v1"
+_PROJECT_ROOT_ENV = os.environ.get("PROJECT_ROOT")
+ROOT = (
+    Path(_PROJECT_ROOT_ENV).expanduser().resolve()
+    if _PROJECT_ROOT_ENV
+    else Path(__file__).resolve().parents[2]
+)
+
+
+def configured_path(variable_name: str, default: Path) -> Path:
+    """Resolve an optional path setting relative to PROJECT_ROOT."""
+    configured_value = os.environ.get(variable_name)
+    candidate = Path(configured_value).expanduser() if configured_value else default
+    if not candidate.is_absolute():
+        candidate = ROOT / candidate
+    return candidate.resolve()
+
+
+def require_path_within_root(variable_name: str, path: Path) -> None:
+    """Keep manifest paths portable by requiring data paths under PROJECT_ROOT."""
+    try:
+        path.relative_to(ROOT)
+    except ValueError as exc:
+        raise ValueError(
+            f"{variable_name} must be inside PROJECT_ROOT so manifest paths remain portable: {path}"
+        ) from exc
+
+
+RAW = configured_path(
+    "RAW_DATA_DIR", ROOT / "data/bronze/tlc/yellow_tripdata_2024_raw"
+)
+OUTPUT = configured_path(
+    "OUTPUT_DIR", ROOT / "data/silver/tlc/yellow_trips_2024_incremental_v1"
+)
 PARTITIONS = OUTPUT / "partitions"
 STAGING = OUTPUT / "_staging"
 RUNS = OUTPUT / "runs"
-DUCKDB_TEMP = OUTPUT / "duckdb_temp"
+DUCKDB_TEMP = configured_path("DUCKDB_TEMP_DIR", OUTPUT / "duckdb_temp")
 MANIFEST_PATH = OUTPUT / "manifest.json"
 RUN_LOG_PATH = RUNS / "run_log.jsonl"
+
+require_path_within_root("RAW_DATA_DIR", RAW)
+require_path_within_root("OUTPUT_DIR", OUTPUT)
+
+DUCKDB_MEMORY_LIMIT = os.environ.get("DUCKDB_MEMORY_LIMIT", "6GB").strip()
+if not DUCKDB_MEMORY_LIMIT:
+    raise ValueError("DUCKDB_MEMORY_LIMIT must not be empty.")
+
+try:
+    DUCKDB_THREADS = int(os.environ.get("DUCKDB_THREADS", "4"))
+except ValueError as exc:
+    raise ValueError("DUCKDB_THREADS must be a positive integer.") from exc
+
+if DUCKDB_THREADS < 1:
+    raise ValueError("DUCKDB_THREADS must be a positive integer.")
 
 PIPELINE_NAME = "NYC TLC Yellow Taxi Incremental Silver ETL"
 PIPELINE_VERSION = "1.0.0"
@@ -556,6 +601,9 @@ def main() -> int:
     print(f"Version: {PIPELINE_VERSION}")
     print(f"Source files discovered: {len(source_files)}")
     print(f"Output: {OUTPUT}")
+    print(f"DuckDB memory limit: {DUCKDB_MEMORY_LIMIT}")
+    print(f"DuckDB threads: {DUCKDB_THREADS}")
+    print(f"DuckDB temporary directory: {DUCKDB_TEMP}")
 
     append_run_event(
         "RUN_STARTED",
@@ -565,8 +613,8 @@ def main() -> int:
     )
 
     connection = duckdb.connect()
-    connection.execute("SET memory_limit = '6GB'")
-    connection.execute("SET threads = 4")
+    connection.execute(f"SET memory_limit = {sql_literal(DUCKDB_MEMORY_LIMIT)}")
+    connection.execute(f"SET threads = {DUCKDB_THREADS}")
     connection.execute(f"SET temp_directory = {sql_literal(DUCKDB_TEMP)}")
 
     totals = {"input": 0, "accepted": 0, "rejected": 0, "success": 0, "skipped": 0}

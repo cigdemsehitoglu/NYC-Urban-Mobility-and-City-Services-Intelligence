@@ -1,0 +1,208 @@
+{
+  "status": "PASS",
+  "benchmark_type": "January single-month source DataFrame cache benchmark",
+  "generated_at_utc": "2026-12-23T12:47:10.439889+00:00",
+  "spark_version": "4.1.4",
+  "execution_mode": "local[2]",
+  "month": "2024-01",
+  "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-01.parquet",
+  "source_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+  "expected_counts": {
+    "input": 2964624,
+    "accepted": 2963738,
+    "rejected": 886
+  },
+  "schedule": [
+    "baseline_01",
+    "cached_01",
+    "cached_02",
+    "baseline_02"
+  ],
+  "runs": [
+    {
+      "case": "baseline_01",
+      "mode": "baseline",
+      "elapsed_seconds": 42.828,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "storage_level": null,
+      "accepted_plan": {
+        "contains_parquet_scan": true,
+        "contains_in_memory_scan": false
+      },
+      "rejected_plan": {
+        "contains_parquet_scan": true,
+        "contains_in_memory_scan": false
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325\\baseline_01\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325\\baseline_01\\rejected",
+      "rejected_plan_excerpt": "*(1) Project [VendorID#0, tpep_pickup_datetime#1, tpep_dropoff_datetime#2, passenger_count#3L, trip_distance#4, RatecodeID#5L, store_and_fwd_flag#6, PULocationID#7, DOLocationID#8, payment_type#9L, fare_amount#10, extra#11, mta_tax#12, tip_amount#13, tolls_amount#14, improvement_surcharge#15, total_amount#16, congestion_surcharge#17, Airport_fee#18, data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-01.parquet AS source_file#20, 2024-01 AS source_month#21, trip_duration_minutes#22, CASE WHEN isnull(tpep_pickup_datetime#1) THEN MISSING_PICKUP_DATETIME WHEN isnull(tpep_dropoff_datetime#2) THEN MISSING_DROPOFF_DATETIME WHEN (tpep_dropoff_datetime#2 <= tpep_pickup_datetime#1) THEN INVALID_TIME_ORDER WHEN (trip_duration_minutes#22 > 1440.0) THEN DURATION_OVER_24_HOURS WHEN isnull(trip_distance#4) THEN MISSING_TRIP_DISTANCE WHEN (trip_distance#4 < 0.0) THEN NEGATIVE_TRIP_DISTANCE WHEN (isnull(PULocationID#7) OR (PULocationID#7 <= 0)) THEN INVALID_PICKUP_LOCATION WHEN (isnull(DOLocationID#8) OR (DOLocationID#8 <= 0)) THEN INVALID_DROPOFF_LOCATION END AS reject_reason#23]\n+- *(1) Project [VendorID#0, tpep_pickup_datetime#1, tpep_dropoff_datetime#2, passenger_count#3L, trip_distance#4, RatecodeID#5L, store_and_fwd_flag#6, PULocationID#7, DOLocationID#8, payment_type#9L, fare_amount#10, extra#11, mta_tax#12, tip_amount#13, tolls_amount#14, improvement_surcharge#15, total_amount#16, congestion_surcharge#17, Airport_fee#18, (cast((unix_timestamp(cast(tpep_dropoff_datetime#2 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#1 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) AS trip_duration_minutes#22]\n   +- *(1) Filter CASE WHEN isnull(tpep_pickup_datetime#1) THEN true WHEN isnull(tpep_dropoff_datetime#2) THEN true WHEN (tpep_dropoff_datetime#2 <= tpep_pickup_datetime#1) THEN true WHEN ((cast((unix_timestamp(cast(tpep_dropoff_datetime#2 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#1 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) > 1440.0) THEN true WHEN isnull(trip_distance#4) THEN true WHEN (trip_distance#4 < 0.0) THEN true WHEN (isnull(PULocationID#7) OR (PULocationID#7 <= 0)) THEN true WHEN (isnull(DOLocationID#8) OR (DOLocationID#8 <= 0)) THEN true ELSE false END\n      +- *(1) ColumnarToRow\n         +- FileScan parquet [VendorID#0,tpep_pickup_datetime#1,tpep_dropoff_datetime#2,passenger_count#3L,trip_distance#4,RatecodeID#5L,store_and_fwd_flag#6,PULocationID#7,DOLocationID#8,payment_type#9L,fare_amount#10,extra#11,mta_tax#12,tip_amount#13,tolls_amount#14,improvement_surcharge#15,total_amount#16,congestion_surcharge#17,Airport_fee#18] Batched: true, DataFilters: [CASE WHEN isnull(tpep_pickup_datetime#1) THEN true WHEN isnull(tpep_dropoff_datetime#2) THEN tru..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/E:/Projects/NYC Urban Mobility & City Services Intelligence/data..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<VendorID:int,tpep_pickup_datetime:timestamp_ntz,tpep_dropoff_datetime:timestamp_ntz,passen...\n",
+      "manifest_counts_match": true
+    },
+    {
+      "case": "cached_01",
+      "mode": "cached",
+      "elapsed_seconds": 62.818,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "storage_level": {
+        "memory": true,
+        "disk": true
+      },
+      "accepted_plan": {
+        "contains_parquet_scan": true,
+        "contains_in_memory_scan": true
+      },
+      "rejected_plan": {
+        "contains_parquet_scan": true,
+        "contains_in_memory_scan": true
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325\\cached_01\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325\\cached_01\\rejected",
+      "rejected_plan_excerpt": "*(1) Project [VendorID#42, tpep_pickup_datetime#43, tpep_dropoff_datetime#44, passenger_count#45L, trip_distance#46, RatecodeID#47L, store_and_fwd_flag#48, PULocationID#49, DOLocationID#50, payment_type#51L, fare_amount#52, extra#53, mta_tax#54, tip_amount#55, tolls_amount#56, improvement_surcharge#57, total_amount#58, congestion_surcharge#59, Airport_fee#60, data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-01.parquet AS source_file#157, 2024-01 AS source_month#158, trip_duration_minutes#159, CASE WHEN isnull(tpep_pickup_datetime#43) THEN MISSING_PICKUP_DATETIME WHEN isnull(tpep_dropoff_datetime#44) THEN MISSING_DROPOFF_DATETIME WHEN (tpep_dropoff_datetime#44 <= tpep_pickup_datetime#43) THEN INVALID_TIME_ORDER WHEN (trip_duration_minutes#159 > 1440.0) THEN DURATION_OVER_24_HOURS WHEN isnull(trip_distance#46) THEN MISSING_TRIP_DISTANCE WHEN (trip_distance#46 < 0.0) THEN NEGATIVE_TRIP_DISTANCE WHEN (isnull(PULocationID#49) OR (PULocationID#49 <= 0)) THEN INVALID_PICKUP_LOCATION WHEN (isnull(DOLocationID#50) OR (DOLocationID#50 <= 0)) THEN INVALID_DROPOFF_LOCATION END AS reject_reason#160]\n+- *(1) Project [VendorID#42, tpep_pickup_datetime#43, tpep_dropoff_datetime#44, passenger_count#45L, trip_distance#46, RatecodeID#47L, store_and_fwd_flag#48, PULocationID#49, DOLocationID#50, payment_type#51L, fare_amount#52, extra#53, mta_tax#54, tip_amount#55, tolls_amount#56, improvement_surcharge#57, total_amount#58, congestion_surcharge#59, Airport_fee#60, (cast((unix_timestamp(cast(tpep_dropoff_datetime#44 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#43 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) AS trip_duration_minutes#159]\n   +- *(1) Filter CASE WHEN isnull(tpep_pickup_datetime#43) THEN true WHEN isnull(tpep_dropoff_datetime#44) THEN true WHEN (tpep_dropoff_datetime#44 <= tpep_pickup_datetime#43) THEN true WHEN ((cast((unix_timestamp(cast(tpep_dropoff_datetime#44 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#43 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) > 1440.0) THEN true WHEN isnull(trip_distance#46) THEN true WHEN (trip_distance#46 < 0.0) THEN true WHEN (isnull(PULocationID#49) OR (PULocationID#49 <= 0)) THEN true WHEN (isnull(DOLocationID#50) OR (DOLocationID#50 <= 0)) THEN true ELSE false END\n      +- InMemoryTableScan [Airport_fee#60, DOLocationID#50, PULocationID#49, RatecodeID#47L, VendorID#42, congestion_surcharge#59, extra#53, fare_amount#52, improvement_surcharge#57, mta_tax#54, passenger_count#45L, payment_type#51L, store_and_fwd_flag#48, tip_amount#55, tolls_amount#56, total_amount#58, tpep_dropoff_datetime#44, tpep_pickup_datetime#43, trip_distance#46], [CASE WHEN isnull(tpep_pickup_datetime#43) THEN true WHEN isnull(tpep_dropoff_datetime#44) THEN true WHEN (tpep_dropoff_datetime#44 <= tpep_pickup_datetime#43) THEN true WHEN ((cast((unix_timestamp(cast(tpep_dropoff_datetime#44 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#43 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) > 1440.0) THEN true WHEN isnull(trip_distance#46) THEN true WHEN (trip_distance#46 < 0.0) THEN true WHEN (isnull(PULocationID#49) OR (PULocationID#49 <= 0)) THEN true WHEN (isnull(DOLocationID#50) OR (DOLocationID#50 <= 0)) THEN true ELSE false END]\n            +- InMemoryRelation [VendorID#42, tpep_pickup_datetime#43, tpep_dropoff_datetime#44, passenger_count#45L, trip_distance#46, RatecodeID#47L, store_and_fwd_flag#48, PULocationID#49, DOLocationID#50, payment_type#51L, fare_amount#52, extra#53, mta_tax#54, tip_amount#55, tolls_amount#56, improvement_surcharge#57, total_amount#58, congestion_surcharge#59, Airport_fee#60], StorageLevel(disk, memory, 1 replicas)\n                  +- *(1) ColumnarToRow\n                     +- FileScan parquet [VendorID#42,tpep_pickup_datetime#43,tpep_dropoff_datetime#44,passenger_count#45L,trip_distance#46,RatecodeID#47L,store_and_fwd_flag#48,PULocationID#49,DOLocationID#50,payment_type#51L,fare_amount#52,extra#53,mta_tax#54,tip_amount#55,tolls_amount#56,improvement_surcharge#57,total_amount#58,congestion_surcharge#59,Airport_fee#60] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/E:/Projects/NYC Urban Mobility & City Services Intelligence/data..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<VendorID:int,tpep_pickup_datetime:timestamp_ntz,tpep_dropoff_datetime:timestamp_ntz,passen...\n",
+      "manifest_counts_match": true
+    },
+    {
+      "case": "cached_02",
+      "mode": "cached",
+      "elapsed_seconds": 44.355,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "storage_level": {
+        "memory": true,
+        "disk": true
+      },
+      "accepted_plan": {
+        "contains_parquet_scan": true,
+        "contains_in_memory_scan": true
+      },
+      "rejected_plan": {
+        "contains_parquet_scan": true,
+        "contains_in_memory_scan": true
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325\\cached_02\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325\\cached_02\\rejected",
+      "rejected_plan_excerpt": "*(1) Project [VendorID#1509, tpep_pickup_datetime#1510, tpep_dropoff_datetime#1511, passenger_count#1512L, trip_distance#1513, RatecodeID#1514L, store_and_fwd_flag#1515, PULocationID#1516, DOLocationID#1517, payment_type#1518L, fare_amount#1519, extra#1520, mta_tax#1521, tip_amount#1522, tolls_amount#1523, improvement_surcharge#1524, total_amount#1525, congestion_surcharge#1526, Airport_fee#1527, data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-01.parquet AS source_file#1624, 2024-01 AS source_month#1625, trip_duration_minutes#1626, CASE WHEN isnull(tpep_pickup_datetime#1510) THEN MISSING_PICKUP_DATETIME WHEN isnull(tpep_dropoff_datetime#1511) THEN MISSING_DROPOFF_DATETIME WHEN (tpep_dropoff_datetime#1511 <= tpep_pickup_datetime#1510) THEN INVALID_TIME_ORDER WHEN (trip_duration_minutes#1626 > 1440.0) THEN DURATION_OVER_24_HOURS WHEN isnull(trip_distance#1513) THEN MISSING_TRIP_DISTANCE WHEN (trip_distance#1513 < 0.0) THEN NEGATIVE_TRIP_DISTANCE WHEN (isnull(PULocationID#1516) OR (PULocationID#1516 <= 0)) THEN INVALID_PICKUP_LOCATION WHEN (isnull(DOLocationID#1517) OR (DOLocationID#1517 <= 0)) THEN INVALID_DROPOFF_LOCATION END AS reject_reason#1627]\n+- *(1) Project [VendorID#1509, tpep_pickup_datetime#1510, tpep_dropoff_datetime#1511, passenger_count#1512L, trip_distance#1513, RatecodeID#1514L, store_and_fwd_flag#1515, PULocationID#1516, DOLocationID#1517, payment_type#1518L, fare_amount#1519, extra#1520, mta_tax#1521, tip_amount#1522, tolls_amount#1523, improvement_surcharge#1524, total_amount#1525, congestion_surcharge#1526, Airport_fee#1527, (cast((unix_timestamp(cast(tpep_dropoff_datetime#1511 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#1510 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) AS trip_duration_minutes#1626]\n   +- *(1) Filter CASE WHEN isnull(tpep_pickup_datetime#1510) THEN true WHEN isnull(tpep_dropoff_datetime#1511) THEN true WHEN (tpep_dropoff_datetime#1511 <= tpep_pickup_datetime#1510) THEN true WHEN ((cast((unix_timestamp(cast(tpep_dropoff_datetime#1511 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#1510 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) > 1440.0) THEN true WHEN isnull(trip_distance#1513) THEN true WHEN (trip_distance#1513 < 0.0) THEN true WHEN (isnull(PULocationID#1516) OR (PULocationID#1516 <= 0)) THEN true WHEN (isnull(DOLocationID#1517) OR (DOLocationID#1517 <= 0)) THEN true ELSE false END\n      +- InMemoryTableScan [Airport_fee#1527, DOLocationID#1517, PULocationID#1516, RatecodeID#1514L, VendorID#1509, congestion_surcharge#1526, extra#1520, fare_amount#1519, improvement_surcharge#1524, mta_tax#1521, passenger_count#1512L, payment_type#1518L, store_and_fwd_flag#1515, tip_amount#1522, tolls_amount#1523, total_amount#1525, tpep_dropoff_datetime#1511, tpep_pickup_datetime#1510, trip_distance#1513], [CASE WHEN isnull(tpep_pickup_datetime#1510) THEN true WHEN isnull(tpep_dropoff_datetime#1511) THEN true WHEN (tpep_dropoff_datetime#1511 <= tpep_pickup_datetime#1510) THEN true WHEN ((cast((unix_timestamp(cast(tpep_dropoff_datetime#1511 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#1510 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) > 1440.0) THEN true WHEN isnull(trip_distance#1513) THEN true WHEN (trip_distance#1513 < 0.0) THEN true WHEN (isnull(PULocationID#1516) OR (PULocationID#1516 <= 0)) THEN true WHEN (isnull(DOLocationID#1517) OR (DOLocationID#1517 <= 0)) THEN true ELSE false END]\n            +- InMemoryRelation [VendorID#1509, tpep_pickup_datetime#1510, tpep_dropoff_datetime#1511, passenger_count#1512L, trip_distance#1513, RatecodeID#1514L, store_and_fwd_flag#1515, PULocationID#1516, DOLocationID#1517, payment_type#1518L, fare_amount#1519, extra#1520, mta_tax#1521, tip_amount#1522, tolls_amount#1523, improvement_surcharge#1524, total_amount#1525, congestion_surcharge#1526, Airport_fee#1527], StorageLevel(disk, memory, 1 replicas)\n                  +- *(1) ColumnarToRow\n                     +- FileScan parquet [VendorID#1509,tpep_pickup_datetime#1510,tpep_dropoff_datetime#1511,passenger_count#1512L,trip_distance#1513,RatecodeID#1514L,store_and_fwd_flag#1515,PULocationID#1516,DOLocationID#1517,payment_type#1518L,fare_amount#1519,extra#1520,mta_tax#1521,tip_amount#1522,tolls_amount#1523,improvement_surcharge#1524,total_amount#1525,congestion_surcharge#1526,Airport_fee#1527] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/E:/Projects/NYC Urban Mobility & City Services Intelligence/data..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<VendorID:int,tpep_pickup_datetime:timestamp_ntz,tpep_dropoff_datetime:timestamp_ntz,passen...\n",
+      "manifest_counts_match": true
+    },
+    {
+      "case": "baseline_02",
+      "mode": "baseline",
+      "elapsed_seconds": 14.792,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "storage_level": null,
+      "accepted_plan": {
+        "contains_parquet_scan": true,
+        "contains_in_memory_scan": false
+      },
+      "rejected_plan": {
+        "contains_parquet_scan": true,
+        "contains_in_memory_scan": false
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325\\baseline_02\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325\\baseline_02\\rejected",
+      "rejected_plan_excerpt": "*(1) Project [VendorID#2976, tpep_pickup_datetime#2977, tpep_dropoff_datetime#2978, passenger_count#2979L, trip_distance#2980, RatecodeID#2981L, store_and_fwd_flag#2982, PULocationID#2983, DOLocationID#2984, payment_type#2985L, fare_amount#2986, extra#2987, mta_tax#2988, tip_amount#2989, tolls_amount#2990, improvement_surcharge#2991, total_amount#2992, congestion_surcharge#2993, Airport_fee#2994, data/bronze/tlc/yellow_tripdata_2024_raw/yellow_tripdata_2024-01.parquet AS source_file#2996, 2024-01 AS source_month#2997, trip_duration_minutes#2998, CASE WHEN isnull(tpep_pickup_datetime#2977) THEN MISSING_PICKUP_DATETIME WHEN isnull(tpep_dropoff_datetime#2978) THEN MISSING_DROPOFF_DATETIME WHEN (tpep_dropoff_datetime#2978 <= tpep_pickup_datetime#2977) THEN INVALID_TIME_ORDER WHEN (trip_duration_minutes#2998 > 1440.0) THEN DURATION_OVER_24_HOURS WHEN isnull(trip_distance#2980) THEN MISSING_TRIP_DISTANCE WHEN (trip_distance#2980 < 0.0) THEN NEGATIVE_TRIP_DISTANCE WHEN (isnull(PULocationID#2983) OR (PULocationID#2983 <= 0)) THEN INVALID_PICKUP_LOCATION WHEN (isnull(DOLocationID#2984) OR (DOLocationID#2984 <= 0)) THEN INVALID_DROPOFF_LOCATION END AS reject_reason#2999]\n+- *(1) Project [VendorID#2976, tpep_pickup_datetime#2977, tpep_dropoff_datetime#2978, passenger_count#2979L, trip_distance#2980, RatecodeID#2981L, store_and_fwd_flag#2982, PULocationID#2983, DOLocationID#2984, payment_type#2985L, fare_amount#2986, extra#2987, mta_tax#2988, tip_amount#2989, tolls_amount#2990, improvement_surcharge#2991, total_amount#2992, congestion_surcharge#2993, Airport_fee#2994, (cast((unix_timestamp(cast(tpep_dropoff_datetime#2978 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#2977 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) AS trip_duration_minutes#2998]\n   +- *(1) Filter CASE WHEN isnull(tpep_pickup_datetime#2977) THEN true WHEN isnull(tpep_dropoff_datetime#2978) THEN true WHEN (tpep_dropoff_datetime#2978 <= tpep_pickup_datetime#2977) THEN true WHEN ((cast((unix_timestamp(cast(tpep_dropoff_datetime#2978 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true) - unix_timestamp(cast(tpep_pickup_datetime#2977 as timestamp), yyyy-MM-dd HH:mm:ss, Some(UTC), true)) as double) / 60.0) > 1440.0) THEN true WHEN isnull(trip_distance#2980) THEN true WHEN (trip_distance#2980 < 0.0) THEN true WHEN (isnull(PULocationID#2983) OR (PULocationID#2983 <= 0)) THEN true WHEN (isnull(DOLocationID#2984) OR (DOLocationID#2984 <= 0)) THEN true ELSE false END\n      +- *(1) ColumnarToRow\n         +- FileScan parquet [VendorID#2976,tpep_pickup_datetime#2977,tpep_dropoff_datetime#2978,passenger_count#2979L,trip_distance#2980,RatecodeID#2981L,store_and_fwd_flag#2982,PULocationID#2983,DOLocationID#2984,payment_type#2985L,fare_amount#2986,extra#2987,mta_tax#2988,tip_amount#2989,tolls_amount#2990,improvement_surcharge#2991,total_amount#2992,congestion_surcharge#2993,Airport_fee#2994] Batched: true, DataFilters: [CASE WHEN isnull(tpep_pickup_datetime#2977) THEN true WHEN isnull(tpep_dropoff_datetime#2978) TH..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/E:/Projects/NYC Urban Mobility & City Services Intelligence/data..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<VendorID:int,tpep_pickup_datetime:timestamp_ntz,tpep_dropoff_datetime:timestamp_ntz,passen...\n",
+      "manifest_counts_match": true
+    }
+  ],
+  "timing_comparison": {
+    "baseline_median_seconds": 28.81,
+    "cached_median_seconds": 53.587,
+    "improvement_percent": -86.0,
+    "cached_faster": false
+  },
+  "validation": {
+    "all_manifest_counts_match": true,
+    "cached_rejected_plan_uses_memory_cache": true,
+    "cached_outputs_match_production": true
+  },
+  "production_parity": {
+    "accepted": {
+      "partition": "cached_vs_production_accepted",
+      "checks": {
+        "No fingerprints only in Spark": true,
+        "No fingerprints only in DuckDB": true,
+        "Duplicate multiplicities match": true,
+        "Derived numeric metrics match within tolerance": true,
+        "Total represented row counts match": true
+      },
+      "checks_passed": 5,
+      "checks_total": 5,
+      "multiset_match": true,
+      "statistics": {
+        "fingerprint_groups_union": 2963738,
+        "fingerprint_groups_only_in_spark": 0,
+        "fingerprint_groups_only_in_duckdb": 0,
+        "multiplicity_mismatch_groups": 0,
+        "numeric_mismatch_groups": 0,
+        "total_mismatch_groups": 0,
+        "spark_rows_represented": 2963738,
+        "duckdb_rows_represented": 2963738,
+        "trip_duration_minutes__mismatch_groups": 0,
+        "trip_speed_mph__mismatch_groups": 0,
+        "fare_per_mile__mismatch_groups": 0
+      },
+      "metric_tolerances": {
+        "trip_duration_minutes": 1e-09,
+        "trip_speed_mph": 1e-09,
+        "fare_per_mile": 1e-09
+      },
+      "mismatch_sample": []
+    },
+    "rejected": {
+      "partition": "cached_vs_production_rejected",
+      "checks": {
+        "No fingerprints only in Spark": true,
+        "No fingerprints only in DuckDB": true,
+        "Duplicate multiplicities match": true,
+        "Derived numeric metrics match within tolerance": true,
+        "Total represented row counts match": true
+      },
+      "checks_passed": 5,
+      "checks_total": 5,
+      "multiset_match": true,
+      "statistics": {
+        "fingerprint_groups_union": 886,
+        "fingerprint_groups_only_in_spark": 0,
+        "fingerprint_groups_only_in_duckdb": 0,
+        "multiplicity_mismatch_groups": 0,
+        "numeric_mismatch_groups": 0,
+        "total_mismatch_groups": 0,
+        "spark_rows_represented": 886,
+        "duckdb_rows_represented": 886,
+        "trip_duration_minutes__mismatch_groups": 0
+      },
+      "metric_tolerances": {
+        "trip_duration_minutes": 1e-09
+      },
+      "mismatch_sample": []
+    },
+    "both_partitions_match": true,
+    "reference": {
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-01\\1.0.0\\85e9598d3c9d\\c4d59da7bbc8abae\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1\\partitions\\2024-01\\1.0.0\\85e9598d3c9d\\c4d59da7bbc8abae\\rejected"
+    }
+  },
+  "recommend_adoption": false,
+  "scratch_output_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\cache_benchmark\\2024-01_20261223T124325",
+  "limitations": [
+    "Single-month benchmark; annual performance is not established.",
+    "ABBA execution order reduces but does not eliminate warm-up bias.",
+    "Cache storage may use both memory and local disk.",
+    "Benchmark timing excludes Spark session startup but includes source read, transformation, both writes and cache cleanup.",
+    "Production output directories are not modified."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+    "project":  "NYC Urban Mobility \u0026 City Services Intelligence",
+    "batch_run_id":  "20261223_170903_865",
+    "started_at_local":  null,
+    "finished_at_local":  "2026-12-23T17:19:38.6146860+03:00",
+    "status":  "INCOMPLETE",
+    "months_planned":  11,
+    "months_completed":  0,
+    "months_passed":  0,
+    "months_with_quality_failures":  0,
+    "fatal_error":  "2024-02 did not satisfy execution acceptance.",
+    "production_data_modified":  false,
+    "january_baseline":  {
+                             "accepted_rows":  2963738,
+                             "rejected_rows":  886,
+                             "total_rows":  2964624,
+                             "status":  "PASS",
+                             "report":  "reports/spark/deequ/deequ_quality_contract_2024-01_20261223_165451_444.json"
+                         },
+    "remaining_period":  {
+                             "accepted_rows":  0,
+                             "rejected_rows":  0,
+                             "total_rows":  0
+                         },
+    "annual_reconciliation":  {
+                                  "accepted_rows":  2963738,
+                                  "expected_accepted_rows":  41155980,
+                                  "rejected_rows":  886,
+                                  "expected_rejected_rows":  13740,
+                                  "total_rows":  2964624,
+                                  "expected_total_rows":  41169720,
+                                  "passed":  false
+                              },
+    "results":  [
+                    {
+                        "Month":  "2024-02",
+                        "RunId":  "20261223_170903_865_202402",
+                        "Status":  "EXECUTION_ERROR",
+                        "ExitCode":  0,
+                        "AcceptedRows":  null,
+                        "RejectedRows":  null,
+                        "TotalRows":  null,
+                        "ExpectedSourceRows":  3007526,
+                        "AcceptedConstraints":  null,
+                        "RejectedConstraints":  null,
+                        "TotalConstraints":  null,
+                        "FailedConstraints":  null,
+                        "ReportStatus":  null,
+                        "ProductionDataModified":  null,
+                        "ProcessCleanup":  "NO_ORPHANS",
+                        "ElapsedSeconds":  631,
+                        "ReportPath":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence\\reports\\spark\\deequ\\deequ_quality_contract_2024-02_20261223_170903_865_202402.json",
+                        "StdoutPath":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence\\reports\\spark\\deequ\\execution_logs\\deequ_stdout_2024-02_20261223_170903_865_202402.log",
+                        "StderrPath":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence\\reports\\spark\\deequ\\execution_logs\\deequ_stderr_2024-02_20261223_170903_865_202402.log",
+                        "Error":  "No JSON report was produced."
+                    }
+                ]
+}

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "audit_type": "Silver-to-Gold source reconciliation for zero-filled zone-day combinations",
+  "year": 2024,
+  "gold_file": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\tlc_annual_2024_v1\\fact_tlc_zone_daily_2024.parquet",
+  "gold_sha256_before": "fe8fa54baf2549fe13ea66ea283e3f4a6aeeb6c2282d8431c99f9d424fda1427",
+  "gold_sha256_after": "fe8fa54baf2549fe13ea66ea283e3f4a6aeeb6c2282d8431c99f9d424fda1427",
+  "gold_input_unchanged": true,
+  "silver_root_files": 24,
+  "silver_date_column_used": "pickup_date",
+  "silver_zone_column_used": "PULocationID",
+  "silver_metrics": {
+    "rows_in_2024": 41155924,
+    "rows_with_null_pickup_zone": 0,
+    "unparseable_date_rows_across_accepted_files": 0,
+    "distinct_dates": 366,
+    "distinct_non_null_pickup_zones": 263
+  },
+  "gold_metrics": {
+    "rows": 84922,
+    "null_key_or_count_rows": 0,
+    "negative_trip_count_rows": 0,
+    "distinct_dates": 366,
+    "distinct_pickup_zones": 263,
+    "trip_count_sum": 41155924,
+    "duplicate_zone_date_groups": 0
+  },
+  "zone_day_reconciliation": {
+    "expected_zone_day_pairs": 96258,
+    "gold_present_pairs": 84922,
+    "gold_absent_pairs": 11336,
+    "absent_pairs_with_source_trips": 0,
+    "source_gold_count_mismatches": 0,
+    "silver_trip_count_for_gold_zone_universe": 41155924,
+    "gold_trip_count_in_grid": 41155924,
+    "silver_rows_outside_gold_zone_universe": 0,
+    "silver_zone_day_groups_missing_from_gold": 0
+  },
+  "checks": {
+    "source_gold_zone_day_counts_match": true,
+    "all_absent_gold_zone_days_have_zero_source_trips": true,
+    "source_zone_universe_matches_gold": true,
+    "gold_zone_date_grain_is_unique": true,
+    "gold_keys_and_trip_counts_are_non_null": true,
+    "gold_trip_counts_are_nonnegative": true,
+    "gold_and_silver_trip_totals_match_for_gold_zones": true
+  },
+  "interpretation": "PASS confirms each absent Gold zone-day combination has no corresponding accepted Silver trip and all present Gold trip counts reconcile to Silver for the Gold zone universe. This validates zero-fill semantics for this source snapshot; it does not prove every possible operational zone is represented."
+}

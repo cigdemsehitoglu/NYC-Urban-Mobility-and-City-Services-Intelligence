@@ -1,0 +1,447 @@
+{
+  "application": "NYC-TLC-Deequ-Quality-Contract-20261223_165451_444",
+  "month": "2024-01",
+  "started_at_utc": "2026-12-23T13:54:56.643291+00:00",
+  "spark_version_expected": "4.1.4",
+  "pydeequ_version": "1.7.0",
+  "pyspark_version": "4.1.4",
+  "deequ_maven_coordinate": "com.amazon.deequ:deequ:2.0.18-spark-4.1",
+  "scope": {
+    "accepted_files": 2,
+    "rejected_files": 2,
+    "accepted_rows": 2963738,
+    "rejected_rows": 886,
+    "total_rows": 2964624
+  },
+  "profiling": {
+    "accepted": [
+      {
+        "entity": "Column",
+        "instance": "trip_distance",
+        "name": "Maximum",
+        "value": 312722.3
+      },
+      {
+        "entity": "Column",
+        "instance": "trip_speed_mph",
+        "name": "Minimum",
+        "value": 0.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_missing_passenger_count",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_missing_ratecode",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "fare_amount",
+        "name": "Minimum",
+        "value": -899.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_speed_over_100",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "source_month",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "fare_amount",
+        "name": "Maximum",
+        "value": 1616.5
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_negative_fare",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_extreme_distance_missing_ratecode",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "trip_speed_mph",
+        "name": "Maximum",
+        "value": 1443333.6923076923
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_distance_over_500",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_review_required",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Dataset",
+        "instance": "*",
+        "name": "Size",
+        "value": 2963738.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_status",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_distance_over_100",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_zero_distance",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "quality_distance_over_1000",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "source_file",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "trip_distance",
+        "name": "Minimum",
+        "value": 0.0
+      }
+    ],
+    "rejected": [
+      {
+        "entity": "Dataset",
+        "instance": "*",
+        "name": "Size",
+        "value": 886.0
+      },
+      {
+        "entity": "Column",
+        "instance": "source_file",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "source_month",
+        "name": "Completeness",
+        "value": 1.0
+      },
+      {
+        "entity": "Column",
+        "instance": "reject_reason",
+        "name": "Completeness",
+        "value": 1.0
+      }
+    ]
+  },
+  "verification": {
+    "accepted": {
+      "overall_status": "Success",
+      "constraint_count": 26,
+      "failed_constraint_count": 0,
+      "constraints": [
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "SizeConstraint(Size(None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(source_file,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(source_month,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_status,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(source_month contained in 2024-01,`source_month` IS NULL OR `source_month` IN ('2024-01'),None,List(source_month),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(quality_status contained in CLEAN,REVIEW,HIGH_PRIORITY_REVIEW,`quality_status` IS NULL OR `quality_status` IN ('CLEAN','REVIEW','HIGH_PRIORITY_REVIEW'),None,List(quality_status),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_zero_distance,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_negative_fare,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_missing_passenger_count,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_distance_over_100,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_distance_over_500,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_distance_over_1000,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_speed_over_100,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_extreme_distance_missing_ratecode,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_missing_ratecode,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(quality_review_required,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(zero_distance_flag_matches_source,quality_zero_distance <=> (trip_distance = 0.0),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(negative_fare_flag_matches_source,quality_negative_fare <=> (fare_amount < 0.0),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(missing_passenger_flag_matches_source,quality_missing_passenger_count <=> (passenger_count IS NULL),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(distance_over_100_flag_matches_source,quality_distance_over_100 <=> (trip_distance > 100.0),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(distance_over_500_flag_matches_source,quality_distance_over_500 <=> (trip_distance > 500.0),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(distance_over_1000_flag_matches_source,quality_distance_over_1000 <=> (trip_distance > 1000.0),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(speed_over_100_flag_matches_source,quality_speed_over_100 <=> (trip_speed_mph > 100.0),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(extreme_distance_ratecode_flag_matches_source,quality_extreme_distance_missing_ratecode <=> ( trip_distance > 1000.0 AND RatecodeID IS NULL ),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(missing_ratecode_flag_matches_source,quality_missing_ratecode <=> (RatecodeID IS NULL),None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 accepted quality contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(quality_status_matches_source_precedence,quality_status <=> CASE WHEN trip_distance > 1000.0 THEN 'HIGH_PRIORITY_REVIEW' WHEN trip_distance > 500.0 THEN 'REVIEW' WHEN quality_review_required THEN 'REVIEW' ELSE 'CLEAN' END,None,List(),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        }
+      ]
+    },
+    "rejected": {
+      "overall_status": "Success",
+      "constraint_count": 6,
+      "failed_constraint_count": 0,
+      "constraints": [
+        {
+          "check": "NYC TLC 2024-01 rejected data contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "SizeConstraint(Size(None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 rejected data contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(source_file,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 rejected data contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(source_month,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 rejected data contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "CompletenessConstraint(Completeness(reject_reason,None,None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 rejected data contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(source_month contained in 2024-01,`source_month` IS NULL OR `source_month` IN ('2024-01'),None,List(source_month),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        },
+        {
+          "check": "NYC TLC 2024-01 rejected data contract",
+          "check_level": "Error",
+          "check_status": "Success",
+          "constraint": "ComplianceConstraint(Compliance(reject_reason contained in INVALID_TIME_ORDER,DURATION_OVER_24_HOURS,`reject_reason` IS NULL OR `reject_reason` IN ('INVALID_TIME_ORDER','DURATION_OVER_24_HOURS'),None,List(reject_reason),None))",
+          "constraint_status": "Success",
+          "constraint_message": ""
+        }
+      ]
+    }
+  },
+  "status": "PASS",
+  "summary": {
+    "total_constraints": 32,
+    "failed_constraints": 0,
+    "accepted_status": "Success",
+    "rejected_status": "Success",
+    "production_data_modified": false
+  },
+  "finished_at_utc": "2026-12-23T13:55:46.405234+00:00"
+}

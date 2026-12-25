@@ -1,0 +1,10 @@
+﻿Decision ID,Decision,Status,Rationale,Impact
+ADR-001,Separate annual TLC Gold from Q2 integrated Gold,Accepted,Annual TLC coverage is full-year; 311 and NOAA are Q2-only.,Avoids implying annual 311/weather coverage.
+ADR-002,Retain DuckDB and Spark Silver implementations,Accepted,"Independent reconciliation, row-multiset parity, and physical output validation are demonstrated.",Keep both as implementation and parity evidence.
+ADR-003,Retain Deequ for Spark-scale quality contracts,Accepted,Annual monthly contracts completed 12/12 with 384 applications and zero failures.,Do not duplicate the same quality coverage without a gap.
+ADR-004,Do not add GX/Soda/Pandera as redundant layers,Deferred / not adopted,Current validation layers cover existing boundaries; no unmet requirement justified another framework.,Revisit only for a specific missing validation boundary.
+ADR-005,Do not add scikit-learn without a defined ML use case,Accepted,"Current scope is descriptive analytics, statistical diagnostics, and data quality.",Avoid technology padding.
+ADR-006,Snowflake intended primary; BigQuery comparative,Accepted as architecture direction,Both targets have different levels of execution evidence.,Publish per-target status precisely; no equal-execution claim.
+ADR-007,Power BI as final presentation layer,Planned,"Engineering, validation, and analytics outputs are ready for BI handoff.",Dashboard build pending.
+ADR-008,Retain and investigate negative-fare anomalies,Accepted,Source context and population definitions differ; not all negative amounts are automatically invalid.,Do not indiscriminately filter.
+ADR-009,Define 311 closures by creation cohort where applicable,Accepted,Same-day closure alone is not a complete resolution measure.,Expose cohort/window in metric documentation.

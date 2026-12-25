@@ -1,0 +1,27 @@
+area,object_or_evidence,observed_result,status,notes
+Gold ingestion,7 Landing tables,22285 rows total,PASS,7 of 7 Parquet files round-trip SHA-256 verified
+Gold ingestion,INGESTION_RECONCILIATION,22285 expected and loaded; delta 0,PASS,Run ID NYC_GOLD_Q2_2024_20261221_152314
+dbt,dbt Snowflake build,14 models + 34 tests = 48 successful results,PASS,7 staging; 4 intermediate; 3 marts
+Data quality,Key integrity,23 of 23 PASS,PASS,No null or duplicate key issues in recorded validation
+Data quality,Business rules,11 PASS; 1 SOURCE_REVIEW; 0 FAIL,PASS_WITH_SOURCE_REVIEW,17 negative AVG_FARE records existed in Bronze source
+CDC,Task graph,Root + 3 child tasks SUCCEEDED,PASS,Root task subsequently suspended
+CDC,CDC reconciliation,Source 21196; target 21196; bidirectional difference 0,PASS,Test update insert and delete applied; audit had 4 events
+CDC,CDC reset,11 of 11 checks PASS,PASS,Streams recreated empty; audit evidence retained
+Dynamic Tables,dbt mart parity,261 rows; bidirectional difference 0,PASS,DT_ZONE_ACTIVITY_Q2
+Dynamic Tables,Incremental refresh,3 INCREMENTAL successful refreshes; 1 scheduled NO_DATA,PASS,2 manual; 1 creation; refresh evidence archived
+Dynamic Tables,Test parity,261 rows; bidirectional difference 0; duplicate zone IDs 0,PASS,Test source and test Dynamic Table
+Time Travel,Zero-copy clone parity,261 rows; bidirectional difference 0,PASS,TLC_ZONE_TIME_TRAVEL_BACKUP
+Time Travel,BEFORE STATEMENT recovery,261 rows; baseline zone 1 value 1585; bidirectional difference 0,PASS,Query ID 01c9392e-0000-cc07-0001-69ee000153de
+Time Travel,UNDROP recovery,261 rows; baseline zone 1 value 1585; bidirectional difference 0,PASS,TLC_ZONE_UNDROP_DEMO restored
+Performance,Recovery SELECT Query Profile,49 ms; 0.04 MB scanned; cache 100%; 5 of 5 partitions,PASS,Query Insights none detected
+Performance,Controlled UPDATE Query Profile,96 ms; 0.01 MB scanned and written; 1 row updated,PASS,Cache 100%; 1 of 1 partitions
+Performance,Warehouse Load History,AVG_RUNNING max 0.02; all queue and blocked metrics 0,PASS,Observed recent intervals only
+Cost,Warehouse metering 6-hour sample,1.313616115 total credits,PASS,1.300277780 compute; 0.013338335 cloud services
+Cost,Query Attribution History,0 rows in inspected 7-day window,LIMITATION,Does not prove zero query compute or zero idle cost; attribution latency/eligibility noted
+Cost,Resource Monitor,5.00 quota; 1.65 used; 3.35 remaining,PASS,Snapshot; notify 60 and 80 percent; suspend 90 percent; frequency NEVER
+Governance,DATA_CLASSIFICATION tag,INTERNAL table default; BOROUGH PUBLIC; TOTAL_TRIPS_Q2 INTERNAL,PASS,Other columns inherit INTERNAL
+Governance,Masking and Row Access policies,2 policies attached; both ACTIVE,PASS,Masking on TOTAL_TRIPS_Q2; row access on BOROUGH
+Governance,Analyst access,67 Manhattan rows; metric NULL; direct source denied with secondary roles NONE,PASS,Secure View only
+Governance,Advanced access,261 rows; 8 boroughs; 10777308 trips; 67 Manhattan zones,PASS,Secondary roles NONE
+Cost controls,NYC_TRANSFORM_WH,X-Small; auto suspend 300; auto resume true; one cluster,PASS,Warehouse manually suspended at handoff
+Cost controls,CDC and Dynamic Table automations,CDC root suspended; both Dynamic Tables suspended,PASS,Lab tables and evidence retained

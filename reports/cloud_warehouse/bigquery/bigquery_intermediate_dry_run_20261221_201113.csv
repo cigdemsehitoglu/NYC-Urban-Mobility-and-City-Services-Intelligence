@@ -1,0 +1,5 @@
+﻿model,target_dataset,status,sql_file,bytes_processed,error,verified_at_utc
+int_311_daily_borough_enriched,dbt_intermediate,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\intermediate\int_311_daily_borough_enriched.sql,24205,,2026-12-21T20:11:15.379227+00:00
+int_tlc_daily_enriched,dbt_intermediate,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\intermediate\int_tlc_daily_enriched.sql,8020,,2026-12-21T20:11:15.960238+00:00
+int_tlc_zone_daily_enriched,dbt_intermediate,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\intermediate\int_tlc_zone_daily_enriched.sql,867679,,2026-12-21T20:11:17.094050+00:00
+int_weather_daily_enriched,dbt_intermediate,PASS,E:\Projects\NYC Urban Mobility & City Services Intelligence\dbt\target\compiled\nyc_mobility_services_intelligence\models\intermediate\int_weather_daily_enriched.sql,9203,,2026-12-21T20:11:18.380261+00:00

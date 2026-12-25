@@ -1,0 +1,18 @@
+﻿{
+    "run_id":  "20261223T183736Z",
+    "status":  "PASS",
+    "project":  "nyc-mobility-intel-2026",
+    "adapter":  "bigquery",
+    "target":  "bigquery",
+    "location":  "europe-west6",
+    "default_dataset":  "dbt_staging",
+    "dbt_models":  14,
+    "dbt_tests":  35,
+    "q2_mart_row_count_contract_present":  true,
+    "store_failures_tests":  0,
+    "dbt_debug":  "PASS",
+    "dbt_compile":  "PASS",
+    "dbt_test":  "PASS",
+    "warehouse_mutations":  false,
+    "target_path":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence\\reports\\warehouse_validation\\bigquery\\20261223T183736Z\\dbt_target"
+}

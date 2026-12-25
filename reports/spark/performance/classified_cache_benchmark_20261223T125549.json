@@ -1,0 +1,266 @@
+{
+  "status": "PASS",
+  "benchmark_type": "Classified DataFrame MEMORY_AND_DISK benchmark",
+  "generated_at_utc": "2026-12-23T12:59:27.054296+00:00",
+  "spark_version": "4.1.4",
+  "execution_mode": "local[2]",
+  "month": "2024-01",
+  "source_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+  "expected_counts": {
+    "input": 2964624,
+    "accepted": 2963738,
+    "rejected": 886
+  },
+  "schedule": [
+    "baseline_01",
+    "classified_cache_01",
+    "classified_cache_02",
+    "baseline_02",
+    "baseline_03",
+    "classified_cache_03"
+  ],
+  "runs": [
+    {
+      "case": "baseline_01",
+      "mode": "baseline",
+      "elapsed_seconds": 37.322,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "manifest_counts_match": true,
+      "storage_level": null,
+      "accepted_plan": {
+        "contains_in_memory_table_scan": false,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "rejected_plan": {
+        "contains_in_memory_table_scan": false,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\baseline_01\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\baseline_01\\rejected"
+    },
+    {
+      "case": "classified_cache_01",
+      "mode": "classified_cache",
+      "elapsed_seconds": 22.253,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "manifest_counts_match": true,
+      "storage_level": {
+        "use_memory": true,
+        "use_disk": true,
+        "deserialized": false,
+        "replication": 1
+      },
+      "accepted_plan": {
+        "contains_in_memory_table_scan": true,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "rejected_plan": {
+        "contains_in_memory_table_scan": true,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\classified_cache_01\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\classified_cache_01\\rejected"
+    },
+    {
+      "case": "classified_cache_02",
+      "mode": "classified_cache",
+      "elapsed_seconds": 21.068,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "manifest_counts_match": true,
+      "storage_level": {
+        "use_memory": true,
+        "use_disk": true,
+        "deserialized": false,
+        "replication": 1
+      },
+      "accepted_plan": {
+        "contains_in_memory_table_scan": true,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "rejected_plan": {
+        "contains_in_memory_table_scan": true,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\classified_cache_02\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\classified_cache_02\\rejected"
+    },
+    {
+      "case": "baseline_02",
+      "mode": "baseline",
+      "elapsed_seconds": 13.005,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "manifest_counts_match": true,
+      "storage_level": null,
+      "accepted_plan": {
+        "contains_in_memory_table_scan": false,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "rejected_plan": {
+        "contains_in_memory_table_scan": false,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\baseline_02\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\baseline_02\\rejected"
+    },
+    {
+      "case": "baseline_03",
+      "mode": "baseline",
+      "elapsed_seconds": 17.164,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "manifest_counts_match": true,
+      "storage_level": null,
+      "accepted_plan": {
+        "contains_in_memory_table_scan": false,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "rejected_plan": {
+        "contains_in_memory_table_scan": false,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\baseline_03\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\baseline_03\\rejected"
+    },
+    {
+      "case": "classified_cache_03",
+      "mode": "classified_cache",
+      "elapsed_seconds": 42.738,
+      "accepted_records": 2963738,
+      "rejected_records": 886,
+      "total_records": 2964624,
+      "accepted_bytes": 96578113,
+      "rejected_bytes": 41400,
+      "manifest_counts_match": true,
+      "storage_level": {
+        "use_memory": true,
+        "use_disk": true,
+        "deserialized": false,
+        "replication": 1
+      },
+      "accepted_plan": {
+        "contains_in_memory_table_scan": true,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "rejected_plan": {
+        "contains_in_memory_table_scan": true,
+        "contains_parquet_scan": true,
+        "contains_filter": true
+      },
+      "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\classified_cache_03\\accepted",
+      "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549\\classified_cache_03\\rejected"
+    }
+  ],
+  "timing_comparison": {
+    "baseline_median_seconds": 17.164,
+    "classified_cache_median_seconds": 22.253,
+    "improvement_percent": -29.65,
+    "cache_faster": false
+  },
+  "validation": {
+    "all_manifest_counts_match": true,
+    "classified_cache_reuses_memory_scan": true,
+    "cached_outputs_match_production": true
+  },
+  "production_parity": {
+    "accepted": {
+      "partition": "classified_cache_vs_production_accepted",
+      "checks": {
+        "No fingerprints only in Spark": true,
+        "No fingerprints only in DuckDB": true,
+        "Duplicate multiplicities match": true,
+        "Derived numeric metrics match within tolerance": true,
+        "Total represented row counts match": true
+      },
+      "checks_passed": 5,
+      "checks_total": 5,
+      "multiset_match": true,
+      "statistics": {
+        "fingerprint_groups_union": 2963738,
+        "fingerprint_groups_only_in_spark": 0,
+        "fingerprint_groups_only_in_duckdb": 0,
+        "multiplicity_mismatch_groups": 0,
+        "numeric_mismatch_groups": 0,
+        "total_mismatch_groups": 0,
+        "spark_rows_represented": 2963738,
+        "duckdb_rows_represented": 2963738,
+        "trip_duration_minutes__mismatch_groups": 0,
+        "trip_speed_mph__mismatch_groups": 0,
+        "fare_per_mile__mismatch_groups": 0
+      },
+      "metric_tolerances": {
+        "trip_duration_minutes": 1e-09,
+        "trip_speed_mph": 1e-09,
+        "fare_per_mile": 1e-09
+      },
+      "mismatch_sample": []
+    },
+    "rejected": {
+      "partition": "classified_cache_vs_production_rejected",
+      "checks": {
+        "No fingerprints only in Spark": true,
+        "No fingerprints only in DuckDB": true,
+        "Duplicate multiplicities match": true,
+        "Derived numeric metrics match within tolerance": true,
+        "Total represented row counts match": true
+      },
+      "checks_passed": 5,
+      "checks_total": 5,
+      "multiset_match": true,
+      "statistics": {
+        "fingerprint_groups_union": 886,
+        "fingerprint_groups_only_in_spark": 0,
+        "fingerprint_groups_only_in_duckdb": 0,
+        "multiplicity_mismatch_groups": 0,
+        "numeric_mismatch_groups": 0,
+        "total_mismatch_groups": 0,
+        "spark_rows_represented": 886,
+        "duckdb_rows_represented": 886,
+        "trip_duration_minutes__mismatch_groups": 0
+      },
+      "metric_tolerances": {
+        "trip_duration_minutes": 1e-09
+      },
+      "mismatch_sample": []
+    },
+    "both_partitions_match": true
+  },
+  "recommend_adoption": false,
+  "scratch_output_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\temp\\spark\\classified_cache_benchmark\\2024-01_20261223T125549",
+  "limitations": [
+    "Single-month benchmark only.",
+    "Three runs per strategy; not a formal statistical study.",
+    "Warm OS filesystem cache can affect later iterations.",
+    "MEMORY_AND_DISK can increase local disk and memory pressure.",
+    "Production Silver outputs are never modified."
+  ]
+}

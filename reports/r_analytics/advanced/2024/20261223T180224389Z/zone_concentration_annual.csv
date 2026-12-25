@@ -1,0 +1,2 @@
+"known_zone_groups","known_zone_trips","hhi_0_1","hhi_0_10000","gini","top_1_share","top_5_share","top_10_share","top_20_share","top_50_share","note"
+263,41155924,0.0252136810469441,252.136810469441,0.851028965036579,0.0483347427699594,0.217866059816808,0.37673444046597,0.623509315451161,0.949299886937297,"Concentration across known pickup_location_id groups; not population-normalized demand."

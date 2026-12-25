@@ -1,0 +1,10 @@
+{
+  "observed_difference_treatment_minus_control": -25.452571681143908,
+  "permutations": 10000,
+  "seed": 20261324,
+  "two_sided_p_value": 0.00029997000299970003,
+  "one_sided_reduction_p_value": 0.00029997000299970003,
+  "null_hypothesis": "No treatment effect under the stratified randomization scheme.",
+  "test_type": "Stratified randomization permutation test on baseline-adjusted changes",
+  "statistic": "Stratum-weighted treatment-control difference in evaluation-minus-baseline means"
+}

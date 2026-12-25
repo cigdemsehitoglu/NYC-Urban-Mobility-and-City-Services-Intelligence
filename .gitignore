@@ -95,3 +95,59 @@ dbt/README.before_*.md
 !/reports/time_series/tlc_weekday_trend_refinement/run_20261221_135936/**
 !/reports/time_series/tlc_weekday_arima_errors/run_20261221_143347/
 !/reports/time_series/tlc_weekday_arima_errors/run_20261221_143347/**
+
+# Local Snowflake authentication keys
+/.secrets/
+*.backup_*
+/backups/
+
+# Local-only visualization review archive
+/.local_archive/
+
+# BEGIN NYC PUBLICATION SAFETY RULES
+
+# Local credentials and environment files
+/.env*
+!/.env.example
+/config/dbt/
+/secrets/
+/.secrets/
+/.streamlit/secrets.toml
+*.p8
+*.p12
+*.pfx
+
+# Local generated ZIP archives; publish source folders instead
+*.zip
+
+# Include selected verified Streamlit runtime data
+!data/bronze/city_services_311/
+!data/bronze/city_services_311/311_top_complaints.csv
+
+# Re-open the Gold parent before selectively including audited datasets.
+!data/gold/
+
+# Q2 2024 integrated Gold package
+!data/gold/nyc_mobility_services_q2_2024/
+!data/gold/nyc_mobility_services_q2_2024/**
+
+# Legacy Power BI assets are retained locally, not published.
+data/gold/nyc_mobility_services_q2_2024/powerbi/
+
+# Annual 2024 Gold package used by the BI export lineage
+!data/gold/tlc_annual_2024_v1/
+!data/gold/tlc_annual_2024_v1/**
+
+# Historical monitoring snapshot used by the Streamlit evidence page
+!reports/monitoring/monitoring_20261220T172955Z_d36b48b2/
+!reports/monitoring/monitoring_20261220T172955Z_d36b48b2/**
+
+# END NYC PUBLICATION SAFETY RULES
+
+# BEGIN README LANGUAGE PUBLICATION RULES
+**/README_TR.md
+# END README LANGUAGE PUBLICATION RULES
+
+# Generated dbt artifacts are excluded; curated evidence reports are retained.
+/dbt/target/
+/reports/**/dbt_target/

@@ -1,0 +1,6 @@
+database_name,schema_name,purpose,owner,status,retention_days
+NYC_MOBILITY,LANDING,Validated Gold source datasets,ACCOUNTADMIN,CREATED,1
+NYC_MOBILITY,DBT_STAGING,dbt staging models,ACCOUNTADMIN,CREATED,1
+NYC_MOBILITY,DBT_INTERMEDIATE,dbt intermediate enrichment models,ACCOUNTADMIN,CREATED,1
+NYC_MOBILITY,DBT_MARTS,Analytical data marts,ACCOUNTADMIN,CREATED,1
+NYC_MOBILITY,AUDIT,Ingestion and validation audit records,ACCOUNTADMIN,CREATED,1

@@ -1,0 +1,91 @@
+{
+  "package": "NYC_Mobility_Jira_Pack",
+  "file_count": 17,
+  "files": [
+    {
+      "path": "PACK_SCOPE.md",
+      "bytes": 480,
+      "sha256": "96226194d07a6535a23d3e2c5d2cc6caa6e2770840653ceac7f740fb5db71fe7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8355,
+      "sha256": "1d6a2d4a1cedf4f86875172730180ba61baf2041d12103a39ff1960e1f4659ef"
+    },
+    {
+      "path": "README_TR.md",
+      "bytes": 2168,
+      "sha256": "096fe359f0620129c7d5ce6c4910f06de586c2419dcf1b5ac8efce183a491af1"
+    },
+    {
+      "path": "backlog/CSV_FIELD_MAPPING.md",
+      "bytes": 1627,
+      "sha256": "e449be0f1082a4e1dd1a076021716ca44d6dae7cf1309d7f898c1e76829f0c27"
+    },
+    {
+      "path": "backlog/acceptance_criteria_register.csv",
+      "bytes": 10296,
+      "sha256": "173d8f9afae4362eda2ca3ef079a2b526b162d27fece8f0d36889cba05a7d6b7"
+    },
+    {
+      "path": "backlog/epic_work_item_map.csv",
+      "bytes": 4109,
+      "sha256": "c2cb37a4294329052d898813f68fcb82cb12163cab3d3f57193bd877d364f224"
+    },
+    {
+      "path": "backlog/jira_epics.csv",
+      "bytes": 1646,
+      "sha256": "e0fb5531f1b8c0ba47576b43200bb3922cfdd7a25df83c7de10425f51da1dcae"
+    },
+    {
+      "path": "backlog/jira_work_items.csv",
+      "bytes": 9884,
+      "sha256": "fe48c25fdd78b7998417f56271aa1cf80ea858534bd26e26dc92229cea296c91"
+    },
+    {
+      "path": "configuration/01_project_setup.md",
+      "bytes": 2232,
+      "sha256": "c3a9e1a36213bb4a3cd4f042b81e098c487ab6772078d6edffd16c2057044151"
+    },
+    {
+      "path": "configuration/02_workflow_and_reporting.md",
+      "bytes": 2352,
+      "sha256": "86546f6983faaa83c962e0fbdf1170b9329480e0112709bf24b68dd27dcffe0c"
+    },
+    {
+      "path": "configuration/03_components_labels_fields.md",
+      "bytes": 2439,
+      "sha256": "0665bc4aea9ee226f0f0c9d2fde4568aab43cfe3a06b89c74c515b3065e2fea9"
+    },
+    {
+      "path": "configuration/04_definition_of_ready_done.md",
+      "bytes": 1708,
+      "sha256": "1e5e23614b4cb7ad9b768f128174b4df115492c266fd5009c132605a303f1350"
+    },
+    {
+      "path": "design/project_questions_and_metrics.md",
+      "bytes": 2011,
+      "sha256": "7151cbf6ed5155640626e78828ef1d0b84af7e95508f1c85f1b935ffa311586f"
+    },
+    {
+      "path": "evidence/evidence_traceability.csv",
+      "bytes": 1784,
+      "sha256": "37d1bde0a4c39c3e3030fcf8fa5ec366c8721dcfadaef3f5e9958df48c98de62"
+    },
+    {
+      "path": "templates/bug_template.md",
+      "bytes": 635,
+      "sha256": "e91923e7c324439ff8e362e519cb012a79a8b86de2bbae1d8b329dca350120a1"
+    },
+    {
+      "path": "templates/spike_template.md",
+      "bytes": 438,
+      "sha256": "32887172e6c6f16b1cdeb9428fc3262a22af78fa18552b22893ae30a0990cd7f"
+    },
+    {
+      "path": "templates/task_template.md",
+      "bytes": 594,
+      "sha256": "183680d412823ad0146b50917ec901fddbf6a73b115dfb299839a206a04eb000"
+    }
+  ]
+}

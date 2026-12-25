@@ -1,0 +1,5 @@
+"standardized_effect_d","alpha","target_power","estimated_n_per_arm","estimated_total_n","assumptions"
+0.1,0.05,0.8,1571,3142,"Independent units, equal variance, two-sided two-sample t-test; no clustering, attrition, or serial dependence adjustment."
+0.2,0.05,0.8,394,788,"Independent units, equal variance, two-sided two-sample t-test; no clustering, attrition, or serial dependence adjustment."
+0.3,0.05,0.8,176,352,"Independent units, equal variance, two-sided two-sample t-test; no clustering, attrition, or serial dependence adjustment."
+0.5,0.05,0.8,64,128,"Independent units, equal variance, two-sided two-sample t-test; no clustering, attrition, or serial dependence adjustment."

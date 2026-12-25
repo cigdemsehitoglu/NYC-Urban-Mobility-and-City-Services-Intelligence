@@ -1,0 +1,13 @@
+source,url,usage_note,retrieved
+Google Data Studio overview,https://docs.cloud.google.com/data-studio/welcome,No-cost dashboard editor; supported connectors and report components; docs call product Data Studio (formerly Looker Studio).,Retrieved 2026-12-24
+Data Studio CSV upload,https://docs.cloud.google.com/data-studio/upload-csv-files,"CSV upload free; appends rather than merges; 100 MB file, 2 GB storage and upload limits documented.",Retrieved 2026-12-24
+Tableau Public About,https://public.tableau.com/app/about,Free public portfolio platform; published data is public; CSV/Google Sheets etc.,Retrieved 2026-12-24
+Tableau Public FAQ,https://help.tableau.com/current/pro/desktop/en-us/public_faq.htm,Public visibility and 15 million rows per workbook.,Retrieved 2026-12-24
+Tableau Public extract publishing,https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-share.htm,Tableau Public uses extracts rather than live connections when publishing.,Retrieved 2026-12-24
+Metabase JAR runtime,https://www.metabase.com/docs/latest/installation-and-operation/running-the-metabase-jar-file,Java JRE runtime requirements; current docs recommend Java 25.,Retrieved 2026-12-24
+Metabase 0.66.1 release,https://github.com/metabase/metabase/releases/tag/v0.66.1,Metabase OSS release 66.1; Metabot dashboard build/edit features in v66 release notes.,Retrieved 2026-12-24
+Metabase Metabot,https://www.metabase.com/docs/latest/ai/metabot,"Natural language questions, SQL generation, chart creation/edit and review caveat.",Retrieved 2026-12-24
+Metabase Ollama provider,https://www.metabase.com/docs/latest/ai/providers,"Ollama provider configuration and minimum 16,384 token context window.",Retrieved 2026-12-24
+Metabase SQLite/official data sources,https://www.metabase.com/data-sources,Official connector catalogue includes SQLite.,Retrieved 2026-12-24
+NYC TLC Taxi Zone data,https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page,Official taxi-zone lookup and shapefile resources.,Retrieved 2026-12-24
+NYC Open Data Taxi Zones,https://data.cityofnewyork.us/Transportation/NYC-Taxi-Zones/8meu-9t5y,"Zone, Location ID, borough and geometry metadata; license unspecified in dataset listing.",Retrieved 2026-12-24

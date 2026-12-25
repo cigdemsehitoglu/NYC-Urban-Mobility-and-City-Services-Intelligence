@@ -1,0 +1,198 @@
+{
+  "status": "FAIL",
+  "month": "2024-01",
+  "generated_at_utc": "2026-12-23T09:18:13.837680+00:00",
+  "spark_version": "4.1.4",
+  "source_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw\\yellow_tripdata_2024-01.parquet",
+  "source_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+  "duckdb_manifest": {
+    "pipeline_version": "1.0.0",
+    "run_id": "20261220T163705Z_fe6cf142",
+    "input_records": 2964624,
+    "accepted_records": 2963738,
+    "rejected_records": 886,
+    "accepted_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_incremental_v1\\partitions\\2024-01\\1.0.0\\a585f0347f55\\c4d59da7bbc8abae\\accepted.parquet",
+    "rejected_path": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_incremental_v1\\partitions\\2024-01\\1.0.0\\a585f0347f55\\c4d59da7bbc8abae\\rejected.parquet"
+  },
+  "accepted": {
+    "partition": "accepted",
+    "checks": {
+      "No fingerprints only in Spark": false,
+      "No fingerprints only in DuckDB": false,
+      "Duplicate multiplicities match": true,
+      "Derived numeric metrics match within tolerance": true,
+      "Total represented row counts match": true
+    },
+    "checks_passed": 3,
+    "checks_total": 5,
+    "multiset_match": false,
+    "statistics": {
+      "fingerprint_groups_union": 5927476,
+      "fingerprint_groups_only_in_spark": 2963738,
+      "fingerprint_groups_only_in_duckdb": 2963738,
+      "multiplicity_mismatch_groups": 0,
+      "numeric_mismatch_groups": 0,
+      "total_mismatch_groups": 5927476,
+      "spark_rows_represented": 2963738,
+      "duckdb_rows_represented": 2963738,
+      "trip_duration_minutes__mismatch_groups": 0,
+      "trip_speed_mph__mismatch_groups": 0,
+      "fare_per_mile__mismatch_groups": 0
+    },
+    "metric_tolerances": {
+      "trip_duration_minutes": 1e-09,
+      "trip_speed_mph": 1e-09,
+      "fare_per_mile": 1e-09
+    },
+    "mismatch_sample": [
+      {
+        "row_fingerprint": "00000b0d3433428b66aac957d9240fc4a51a89ccd0b23925e338f6c52af87c2e",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "00001d1bada7023518fe0f8532516894574e3da94210b9794a95a7c585ee18c2",
+        "spark_row_count": 1,
+        "duckdb_row_count": null
+      },
+      {
+        "row_fingerprint": "000036f3d93e460beaaef9dbdf6c7ad4912c3948b0eef5f10429514b512adac9",
+        "spark_row_count": 1,
+        "duckdb_row_count": null
+      },
+      {
+        "row_fingerprint": "000067956bf3ec3328d732db82ca245a2e89e2c9ae9d296a42d74849f04dda03",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "000069db5f95fbc7b79ad45ffbbfe032f15b8cd4b1c9670b3beaeaa2406f8892",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "000097257f3751ac0983d4bab1734d05ad9d618b3bceecc27f6a4fe1406e3921",
+        "spark_row_count": 1,
+        "duckdb_row_count": null
+      },
+      {
+        "row_fingerprint": "0000b3edd0feb444a018b1f7a4900fbaa6986c1d7b1f5aea491a8ac20c5b8bdc",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "0000b882a85de3568c2dea53932d98713250c842971871ee5e79f7306ac10f35",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "0000bc7ea1224dbfc9fd073eadb09eaa9609c7ca0d15b04cd33cbe3df709964a",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "0000c2758815f2c34d16b336bde16176bb8359f72b55059900fcae78cbe0b301",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      }
+    ]
+  },
+  "rejected": {
+    "partition": "rejected",
+    "checks": {
+      "No fingerprints only in Spark": false,
+      "No fingerprints only in DuckDB": false,
+      "Duplicate multiplicities match": true,
+      "Derived numeric metrics match within tolerance": true,
+      "Total represented row counts match": true
+    },
+    "checks_passed": 3,
+    "checks_total": 5,
+    "multiset_match": false,
+    "statistics": {
+      "fingerprint_groups_union": 1772,
+      "fingerprint_groups_only_in_spark": 886,
+      "fingerprint_groups_only_in_duckdb": 886,
+      "multiplicity_mismatch_groups": 0,
+      "numeric_mismatch_groups": 0,
+      "total_mismatch_groups": 1772,
+      "spark_rows_represented": 886,
+      "duckdb_rows_represented": 886,
+      "trip_duration_minutes__mismatch_groups": 0
+    },
+    "metric_tolerances": {
+      "trip_duration_minutes": 1e-09
+    },
+    "mismatch_sample": [
+      {
+        "row_fingerprint": "000973e37e34beaa9af6b7519ac13077dcca8b1df2d739b941d9d5801e4f60aa",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "001b1e244da6b5000bfaeadd5db538697f7bc15f6a99df5ae75aade8a17a4881",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "002a7e3575d6bd2289b846ee4287a3be16a01ab5d7a56cc8dee383b24e3fafc7",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "004f4e976b25253d205fce46faf97607a0085c60c74fec17e96529680f80ad21",
+        "spark_row_count": 1,
+        "duckdb_row_count": null
+      },
+      {
+        "row_fingerprint": "0060235e59836a4bf3b7d1bab091b8fc1b2b203dadc61f1087d34e7ba210643a",
+        "spark_row_count": 1,
+        "duckdb_row_count": null
+      },
+      {
+        "row_fingerprint": "0068147c8b2103b4974e78b4565cd618ed9d0f6e2d37a07b8876fffe2aebbbda",
+        "spark_row_count": 1,
+        "duckdb_row_count": null
+      },
+      {
+        "row_fingerprint": "006d84f0e7d4737ee5ee141ac781f7fa1b99b98be8bd67b7a511bbf39c407bec",
+        "spark_row_count": 1,
+        "duckdb_row_count": null
+      },
+      {
+        "row_fingerprint": "0072eefcb7caffe904cfc803ab63cd9af440af22bf572a2ba3675f5fa422cde9",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "0073c8f0543543211c41ef598c80410f862256a2e34e3445772132fa3568625c",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      },
+      {
+        "row_fingerprint": "00ff5e4b58b4b1da782222524e4a95cbdf35621301cbdd767fcfb3efcc56c0a8",
+        "spark_row_count": null,
+        "duckdb_row_count": 1
+      }
+    ]
+  },
+  "checks": {
+    "Source checksum matches manifest": true,
+    "Source count matches manifest": true,
+    "Accepted Spark count matches manifest": true,
+    "Rejected Spark count matches manifest": true,
+    "DuckDB accepted count matches manifest": true,
+    "DuckDB rejected count matches manifest": true,
+    "Accepted row-level multiset matches": false,
+    "Rejected row-level multiset matches": false,
+    "Spark record balance matches source": true
+  },
+  "checks_passed": 7,
+  "checks_total": 9,
+  "row_identity_method": "SHA-256 of canonical JSON source and discrete transformation fields, grouped by fingerprint with duplicate multiplicity counts.",
+  "numeric_comparison": "Per-fingerprint min/max and null/NaN counts; absolute tolerance 1e-9.",
+  "limitations": [
+    "SHA-256 collision probability is negligible but non-zero.",
+    "Derived numeric values are compared with tolerance, not bitwise equality."
+  ]
+}

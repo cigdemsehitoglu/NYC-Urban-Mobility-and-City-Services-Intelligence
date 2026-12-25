@@ -1,0 +1,9 @@
+﻿Evidence ID,Workstream,Claim,Project-relative path,Interpretation boundary
+JEV-001,Silver,DuckDB and Spark Silver totals reconcile; Spark monthly parity validation 12/12,data/silver/tlc/ and reports/spark/,Use exact report filenames from local report directories; no new run claimed.
+JEV-002,Annual Gold,"41,155,924 in-scope; 56 out-of-year exceptions; 44/44 post-build validation",data/gold/tlc_annual_2024_v1; reports/gold/annual_tlc_gold_postbuild_validation_20261223T172450Z/,Four annual fact tables reconcile to in-scope count.
+JEV-003,Deequ,12/12 monthly PASS; 384 constraint applications; 0 failures,reports/spark/deequ/,Annual Spark quality contract evidence; do not rerun without a gap.
+JEV-004,R Analytics,Base R and advanced diagnostics complete,reports/r_analytics/2024/20261223T175147064Z/; reports/r_analytics/advanced/2024/20261223T180224389Z/,Observational; residual autocorrelation/heteroskedasticity disclosed.
+JEV-005,BigQuery,dbt debug/compile PASS; 35/35 tests; marts 91/545/261,reports/warehouse_validation/bigquery/20261223T183736Z/bigquery_validation_summary.json,No dbt run/build during this validation.
+JEV-006,Snowflake,Role-scoped key-pair connection PASS; local dbt parse PASS,scripts/warehouse/Test-Snowflake-Keypair-Connection.ps1; dbt/target/snowflake_keypair_parse_20261223_224817/,No Snowflake dbt debug/compile/test/run/build; no SQL or warehouse start in connection-only check.
+JEV-007,Documentation,Separate Jira and Confluence drafts prepared; not imported/published,documentation/portfolio/jira/; documentation/portfolio/confluence/,Local files are not evidence of external Jira/Confluence publication.
+JEV-008,Power BI,Final BI phase planned,documentation/portfolio/docs/10_power_bi_handoff.md,No PBIX/report screenshot exists yet.

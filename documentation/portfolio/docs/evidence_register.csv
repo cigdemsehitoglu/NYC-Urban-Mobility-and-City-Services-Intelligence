@@ -1,0 +1,16 @@
+﻿Evidence ID,Area,Expected Path / Location,Claim / Result,Status,Evidence Source,Boundary / Notes
+EV-001,TLC Bronze inventory,data/bronze/tlc/yellow_tripdata_2024_raw,"12 monthly Parquet files; 41,169,720 rows",Completed,2024 source data; exact hashes/URLs in data/bronze/source_manifest.csv,Do not replace raw source files
+EV-002,DuckDB Silver reconciliation,data/silver/tlc/yellow_trips_2024_incremental_v1,"41,155,980 accepted; 13,740 rejected",Completed,Silver build/validation outputs,Read-only downstream
+EV-003,Spark Silver parity,data/silver/tlc/yellow_trips_2024_spark_incremental_v1,12/12 months; counts match DuckDB; row-multiset and Parquet validation passed,Completed,Spark monthly validation reports,Read-only downstream
+EV-004,Annual TLC Gold post-build validation,reports/gold/annual_tlc_gold_postbuild_validation_20261223T172450Z/postbuild_validation.json,"44/44 PASS; 41,155,924 in-scope; 56 out-of-year exceptions",Completed,Post-build validation JSON and table inventory CSV,Scope is calendar year 2024
+EV-005,Annual Gold documentation closeout,data/gold/tlc_annual_2024_v1,README/data dictionary/model contracts with recorded SHA-256 values,Completed,Closeout output and file hashes in project notes,Regenerate hashes if files change
+EV-006,Deequ annual quality,reports/spark/deequ,12/12 months PASS; 32 constraints/month; 384 applications; 0 failures,Completed,Monthly reports and batch summary,Do not rerun without a change/gap
+EV-007,R Analytics,reports/r_analytics/2024/20261223T175147064Z,Base R annual descriptive output; 7 plots,Completed,Timestamped report folder,Observational; payment codes remain raw
+EV-008,Advanced R Analytics,reports/r_analytics/advanced/2024/20261223T180224389Z,"16 CSV, 1 Markdown summary, 6 plots; diagnostics documented",Completed,Timestamped report folder,Autocorrelation and heteroskedasticity limitations
+EV-009,BigQuery dbt validation,reports/warehouse_validation/bigquery/20261223T183736Z/bigquery_validation_summary.json,debug + compile PASS; 35/35 tests; mart rows 91/545/261,Completed,Validation summary JSON,No run/build or writes in this validation
+EV-010,Snowflake key-pair connection,scripts/warehouse/Test-Snowflake-Keypair-Connection.ps1,Authentication PASS; no warehouse supplied; 0 SQL; no warehouse start requested,Completed,Console output + registered key inventory,Do not store private key or DPAPI material
+EV-011,Snowflake dbt local parse,dbt/target/snowflake_keypair_parse_20261223_224817,dbt parse PASS; Snowflake adapter 1.12.6,Completed,Parse output and perf_info.json,No remote SQL/warehouse execution
+EV-012,Snowflake dbt debug / tests / build,Not generated,Not executed,Pending,No passing execution report exists,COMPUTE_WH configured; cost review required
+EV-013,Power BI dashboard,Not generated,Not implemented,Pending,No PBIX/screenshots exist yet,Final roadmap phase
+EV-014,Jira backlog,documentation/portfolio/jira/jira_import.csv,Prepared import draft; not imported,Prepared only,This documentation pack,Map fields to project workflow
+EV-015,Confluence pages,documentation/portfolio/confluence/,Prepared page drafts; not published,Prepared only,This documentation pack,Create pages in intended Confluence space

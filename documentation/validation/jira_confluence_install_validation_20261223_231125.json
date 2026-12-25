@@ -1,0 +1,24 @@
+﻿{
+    "status":  "PASS",
+    "validated_at":  "2026-12-23T23:11:26.2222334+03:00",
+    "project_root":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence",
+    "jira":  {
+                 "source_zip":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence\\NYC_Mobility_Jira_Pack.zip",
+                 "destination":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence\\documentation\\jira",
+                 "manifest_files_verified":  17,
+                 "epic_rows":  6,
+                 "work_item_rows":  23,
+                 "acceptance_criteria_rows":  74
+             },
+    "confluence":  {
+                       "source_zip":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence\\NYC_Mobility_Confluence_Pack.zip",
+                       "destination":  "E:\\Projects\\NYC Urban Mobility \u0026 City Services Intelligence\\documentation\\confluence",
+                       "manifest_files_verified":  27,
+                       "page_tree_rows":  16,
+                       "question_answer_rows":  15,
+                       "evidence_rows":  15,
+                       "markdown_pages":  16
+                   },
+    "external_publication":  "NOT PERFORMED",
+    "external_service_connections":  "NONE"
+}

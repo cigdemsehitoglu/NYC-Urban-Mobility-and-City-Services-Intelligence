@@ -1,0 +1,1 @@
+Write five Tableau Story captions from the supplied, verified NYC Mobility metrics. Each caption must state date scope, describe only observed data, distinguish hypotheses from findings, and include one limitation. A/B simulation is synthetic; no live treatment occurred. Avoid causal verbs.

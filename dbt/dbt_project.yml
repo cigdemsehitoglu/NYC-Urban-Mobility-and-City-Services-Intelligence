@@ -19,7 +19,10 @@ models:
   nyc_mobility_services_intelligence:
     staging:
       +materialized: view
+      +schema: DBT_STAGING
     intermediate:
       +materialized: view
+      +schema: DBT_INTERMEDIATE
     marts:
       +materialized: table
+      +schema: DBT_MARTS

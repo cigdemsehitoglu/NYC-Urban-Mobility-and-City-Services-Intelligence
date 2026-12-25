@@ -1,0 +1,810 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE",
+  "generated_utc": "2026-12-23T17:10:57.063086+00:00",
+  "duckdb_version": "2.0.1",
+  "bronze_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\bronze\\tlc\\yellow_tripdata_2024_raw",
+  "silver_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1",
+  "bronze_file_count": 12,
+  "silver_accepted_file_count": 24,
+  "bronze_overview": {
+    "bronze_rows": 41169720,
+    "null_or_invalid_pickup_ts": 0,
+    "min_pickup_ts": "2002-12-31T16:46:07",
+    "max_pickup_ts": "2026-06-26T23:53:12",
+    "outside_2024_rows": 56
+  },
+  "accepted_silver_overview": {
+    "accepted_silver_rows": 41155980,
+    "null_or_invalid_pickup_ts": 0,
+    "min_pickup_ts": "2002-12-31T16:46:07",
+    "max_pickup_ts": "2026-06-26T23:53:12",
+    "outside_2024_rows": 56
+  },
+  "bronze_year_distribution": [
+    {
+      "pickup_year": "2002",
+      "row_count": 11,
+      "min_pickup_ts": "2002-12-31T16:46:07",
+      "max_pickup_ts": "2002-12-31T23:19:30"
+    },
+    {
+      "pickup_year": "2008",
+      "row_count": 10,
+      "min_pickup_ts": "2008-12-31T00:00:00",
+      "max_pickup_ts": "2008-12-31T23:58:01"
+    },
+    {
+      "pickup_year": "2009",
+      "row_count": 18,
+      "min_pickup_ts": "2009-01-01T00:01:41",
+      "max_pickup_ts": "2009-01-01T23:58:40"
+    },
+    {
+      "pickup_year": "2023",
+      "row_count": 10,
+      "min_pickup_ts": "2023-12-31T23:39:17",
+      "max_pickup_ts": "2023-12-31T23:58:37"
+    },
+    {
+      "pickup_year": "2024",
+      "row_count": 41169664,
+      "min_pickup_ts": "2024-01-01T00:00:00",
+      "max_pickup_ts": "2024-12-31T23:59:58"
+    },
+    {
+      "pickup_year": "2025",
+      "row_count": 5,
+      "min_pickup_ts": "2025-01-06T13:52:50",
+      "max_pickup_ts": "2025-03-23T20:42:06"
+    },
+    {
+      "pickup_year": "2026",
+      "row_count": 2,
+      "min_pickup_ts": "2026-06-26T23:26:55",
+      "max_pickup_ts": "2026-06-26T23:53:12"
+    }
+  ],
+  "accepted_silver_year_distribution": [
+    {
+      "pickup_year": "2002",
+      "row_count": 11,
+      "min_pickup_ts": "2002-12-31T16:46:07",
+      "max_pickup_ts": "2002-12-31T23:19:30"
+    },
+    {
+      "pickup_year": "2008",
+      "row_count": 10,
+      "min_pickup_ts": "2008-12-31T00:00:00",
+      "max_pickup_ts": "2008-12-31T23:58:01"
+    },
+    {
+      "pickup_year": "2009",
+      "row_count": 18,
+      "min_pickup_ts": "2009-01-01T00:01:41",
+      "max_pickup_ts": "2009-01-01T23:58:40"
+    },
+    {
+      "pickup_year": "2023",
+      "row_count": 10,
+      "min_pickup_ts": "2023-12-31T23:39:17",
+      "max_pickup_ts": "2023-12-31T23:58:37"
+    },
+    {
+      "pickup_year": "2024",
+      "row_count": 41155924,
+      "min_pickup_ts": "2024-01-01T00:00:00",
+      "max_pickup_ts": "2024-12-31T23:59:58"
+    },
+    {
+      "pickup_year": "2025",
+      "row_count": 5,
+      "min_pickup_ts": "2025-01-06T13:52:50",
+      "max_pickup_ts": "2025-03-23T20:42:06"
+    },
+    {
+      "pickup_year": "2026",
+      "row_count": 2,
+      "min_pickup_ts": "2026-06-26T23:26:55",
+      "max_pickup_ts": "2026-06-26T23:53:12"
+    }
+  ],
+  "bronze_per_file": [
+    {
+      "source_filename": "yellow_tripdata_2024-01.parquet",
+      "bronze_rows": 2964624,
+      "bronze_outside_2024_rows": 15,
+      "bronze_min_pickup_ts": "2002-12-31T22:59:39",
+      "bronze_max_pickup_ts": "2024-02-01T00:01:15",
+      "bronze_2002_12_31_rows": 2
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-02.parquet",
+      "bronze_rows": 3007526,
+      "bronze_outside_2024_rows": 2,
+      "bronze_min_pickup_ts": "2008-12-31T22:52:49",
+      "bronze_max_pickup_ts": "2024-03-01T00:01:37",
+      "bronze_2002_12_31_rows": 0
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-03.parquet",
+      "bronze_rows": 3582628,
+      "bronze_outside_2024_rows": 2,
+      "bronze_min_pickup_ts": "2002-12-31T22:17:10",
+      "bronze_max_pickup_ts": "2024-04-01T00:34:55",
+      "bronze_2002_12_31_rows": 2
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "bronze_rows": 3514289,
+      "bronze_outside_2024_rows": 4,
+      "bronze_min_pickup_ts": "2002-12-31T22:10:04",
+      "bronze_max_pickup_ts": "2024-05-01T00:02:36",
+      "bronze_2002_12_31_rows": 3
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "bronze_rows": 3723833,
+      "bronze_outside_2024_rows": 7,
+      "bronze_min_pickup_ts": "2002-12-31T16:46:07",
+      "bronze_max_pickup_ts": "2024-06-01T23:54:14",
+      "bronze_2002_12_31_rows": 3
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-06.parquet",
+      "bronze_rows": 3539193,
+      "bronze_outside_2024_rows": 6,
+      "bronze_min_pickup_ts": "2008-12-31T00:00:00",
+      "bronze_max_pickup_ts": "2026-06-26T23:53:12",
+      "bronze_2002_12_31_rows": 0
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-07.parquet",
+      "bronze_rows": 3076903,
+      "bronze_outside_2024_rows": 3,
+      "bronze_min_pickup_ts": "2009-01-01T00:02:24",
+      "bronze_max_pickup_ts": "2024-08-01T23:51:57",
+      "bronze_2002_12_31_rows": 0
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-08.parquet",
+      "bronze_rows": 2979183,
+      "bronze_outside_2024_rows": 2,
+      "bronze_min_pickup_ts": "2009-01-01T00:02:52",
+      "bronze_max_pickup_ts": "2024-09-10T12:27:29",
+      "bronze_2002_12_31_rows": 0
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-09.parquet",
+      "bronze_rows": 3633030,
+      "bronze_outside_2024_rows": 3,
+      "bronze_min_pickup_ts": "2008-12-31T23:03:46",
+      "bronze_max_pickup_ts": "2024-10-01T21:24:53",
+      "bronze_2002_12_31_rows": 0
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-10.parquet",
+      "bronze_rows": 3833771,
+      "bronze_outside_2024_rows": 1,
+      "bronze_min_pickup_ts": "2009-01-01T00:35:59",
+      "bronze_max_pickup_ts": "2024-11-14T18:30:00",
+      "bronze_2002_12_31_rows": 0
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-11.parquet",
+      "bronze_rows": 3646369,
+      "bronze_outside_2024_rows": 3,
+      "bronze_min_pickup_ts": "2002-12-31T22:17:43",
+      "bronze_max_pickup_ts": "2024-12-01T22:04:33",
+      "bronze_2002_12_31_rows": 1
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-12.parquet",
+      "bronze_rows": 3668371,
+      "bronze_outside_2024_rows": 8,
+      "bronze_min_pickup_ts": "2008-12-31T23:03:59",
+      "bronze_max_pickup_ts": "2025-03-23T20:42:06",
+      "bronze_2002_12_31_rows": 0
+    }
+  ],
+  "accepted_silver_per_source_file": [
+    {
+      "source_filename": "yellow_tripdata_2024-01.parquet",
+      "accepted_silver_rows": 2963738,
+      "silver_outside_2024_rows": 15,
+      "silver_min_pickup_ts": "2002-12-31T22:59:39",
+      "silver_max_pickup_ts": "2024-02-01T00:01:15",
+      "silver_2002_12_31_rows": 2,
+      "bronze_rows": 2964624,
+      "bronze_outside_2024_rows": 15,
+      "bronze_2002_12_31_rows": 2,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-02.parquet",
+      "accepted_silver_rows": 3006711,
+      "silver_outside_2024_rows": 2,
+      "silver_min_pickup_ts": "2008-12-31T22:52:49",
+      "silver_max_pickup_ts": "2024-03-01T00:01:37",
+      "silver_2002_12_31_rows": 0,
+      "bronze_rows": 3007526,
+      "bronze_outside_2024_rows": 2,
+      "bronze_2002_12_31_rows": 0,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-03.parquet",
+      "accepted_silver_rows": 3581480,
+      "silver_outside_2024_rows": 2,
+      "silver_min_pickup_ts": "2002-12-31T22:17:10",
+      "silver_max_pickup_ts": "2024-04-01T00:34:55",
+      "silver_2002_12_31_rows": 2,
+      "bronze_rows": 3582628,
+      "bronze_outside_2024_rows": 2,
+      "bronze_2002_12_31_rows": 2,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "accepted_silver_rows": 3513174,
+      "silver_outside_2024_rows": 4,
+      "silver_min_pickup_ts": "2002-12-31T22:10:04",
+      "silver_max_pickup_ts": "2024-05-01T00:02:36",
+      "silver_2002_12_31_rows": 3,
+      "bronze_rows": 3514289,
+      "bronze_outside_2024_rows": 4,
+      "bronze_2002_12_31_rows": 3,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "accepted_silver_rows": 3722671,
+      "silver_outside_2024_rows": 7,
+      "silver_min_pickup_ts": "2002-12-31T16:46:07",
+      "silver_max_pickup_ts": "2024-06-01T23:54:14",
+      "silver_2002_12_31_rows": 3,
+      "bronze_rows": 3723833,
+      "bronze_outside_2024_rows": 7,
+      "bronze_2002_12_31_rows": 3,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-06.parquet",
+      "accepted_silver_rows": 3538033,
+      "silver_outside_2024_rows": 6,
+      "silver_min_pickup_ts": "2008-12-31T00:00:00",
+      "silver_max_pickup_ts": "2026-06-26T23:53:12",
+      "silver_2002_12_31_rows": 0,
+      "bronze_rows": 3539193,
+      "bronze_outside_2024_rows": 6,
+      "bronze_2002_12_31_rows": 0,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-07.parquet",
+      "accepted_silver_rows": 3075810,
+      "silver_outside_2024_rows": 3,
+      "silver_min_pickup_ts": "2009-01-01T00:02:24",
+      "silver_max_pickup_ts": "2024-08-01T23:51:57",
+      "silver_2002_12_31_rows": 0,
+      "bronze_rows": 3076903,
+      "bronze_outside_2024_rows": 3,
+      "bronze_2002_12_31_rows": 0,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-08.parquet",
+      "accepted_silver_rows": 2978141,
+      "silver_outside_2024_rows": 2,
+      "silver_min_pickup_ts": "2009-01-01T00:02:52",
+      "silver_max_pickup_ts": "2024-09-10T12:27:29",
+      "silver_2002_12_31_rows": 0,
+      "bronze_rows": 2979183,
+      "bronze_outside_2024_rows": 2,
+      "bronze_2002_12_31_rows": 0,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-09.parquet",
+      "accepted_silver_rows": 3631844,
+      "silver_outside_2024_rows": 3,
+      "silver_min_pickup_ts": "2008-12-31T23:03:46",
+      "silver_max_pickup_ts": "2024-10-01T21:24:53",
+      "silver_2002_12_31_rows": 0,
+      "bronze_rows": 3633030,
+      "bronze_outside_2024_rows": 3,
+      "bronze_2002_12_31_rows": 0,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-10.parquet",
+      "accepted_silver_rows": 3832752,
+      "silver_outside_2024_rows": 1,
+      "silver_min_pickup_ts": "2009-01-01T00:35:59",
+      "silver_max_pickup_ts": "2024-11-14T18:30:00",
+      "silver_2002_12_31_rows": 0,
+      "bronze_rows": 3833771,
+      "bronze_outside_2024_rows": 1,
+      "bronze_2002_12_31_rows": 0,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-11.parquet",
+      "accepted_silver_rows": 3644496,
+      "silver_outside_2024_rows": 3,
+      "silver_min_pickup_ts": "2002-12-31T22:17:43",
+      "silver_max_pickup_ts": "2024-12-01T22:04:33",
+      "silver_2002_12_31_rows": 1,
+      "bronze_rows": 3646369,
+      "bronze_outside_2024_rows": 3,
+      "bronze_2002_12_31_rows": 1,
+      "silver_outside_exceeds_bronze": false
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-12.parquet",
+      "accepted_silver_rows": 3667130,
+      "silver_outside_2024_rows": 8,
+      "silver_min_pickup_ts": "2008-12-31T23:03:59",
+      "silver_max_pickup_ts": "2025-03-23T20:42:06",
+      "silver_2002_12_31_rows": 0,
+      "bronze_rows": 3668371,
+      "bronze_outside_2024_rows": 8,
+      "bronze_2002_12_31_rows": 0,
+      "silver_outside_exceeds_bronze": false
+    }
+  ],
+  "bronze_out_of_year_examples": [
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2002-12-31T16:46:07",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 263
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:10:04",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 231
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-03.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:17:10",
+      "VendorID": 2,
+      "PULocationID": 50,
+      "DOLocationID": 162
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-11.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:17:43",
+      "VendorID": 2,
+      "PULocationID": 237,
+      "DOLocationID": 140
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:19:28",
+      "VendorID": 2,
+      "PULocationID": 246,
+      "DOLocationID": 68
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-01.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:59:39",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 170
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-01.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:59:39",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 170
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-03.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:08:30",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 124
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:09:40",
+      "VendorID": 2,
+      "PULocationID": 234,
+      "DOLocationID": 148
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:10:22",
+      "VendorID": 2,
+      "PULocationID": 162,
+      "DOLocationID": 138
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:19:30",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 177
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-06.parquet",
+      "tpep_pickup_datetime": "2008-12-31T00:00:00",
+      "VendorID": 2,
+      "PULocationID": 193,
+      "DOLocationID": 264
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-02.parquet",
+      "tpep_pickup_datetime": "2008-12-31T22:52:49",
+      "VendorID": 2,
+      "PULocationID": 141,
+      "DOLocationID": 211
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-11.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:07",
+      "VendorID": 2,
+      "PULocationID": 230,
+      "DOLocationID": 1
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-09.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:46",
+      "VendorID": 2,
+      "PULocationID": 163,
+      "DOLocationID": 237
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-12.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:59",
+      "VendorID": 2,
+      "PULocationID": 43,
+      "DOLocationID": 170
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:04:30",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 211
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-09.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:05:26",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 100
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:06:01",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 161
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-06.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:36:56",
+      "VendorID": 2,
+      "PULocationID": 230,
+      "DOLocationID": 132
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-12.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:58:01",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 162
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:01:41",
+      "VendorID": 2,
+      "PULocationID": 161,
+      "DOLocationID": 163
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-02.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:13",
+      "VendorID": 2,
+      "PULocationID": 79,
+      "DOLocationID": 148
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-07.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:24",
+      "VendorID": 2,
+      "PULocationID": 163,
+      "DOLocationID": 164
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-07.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:36",
+      "VendorID": 2,
+      "PULocationID": 237,
+      "DOLocationID": 161
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-08.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:52",
+      "VendorID": 2,
+      "PULocationID": 229,
+      "DOLocationID": 262
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-07.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:03:01",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 114
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-08.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:05:17",
+      "VendorID": 2,
+      "PULocationID": 90,
+      "DOLocationID": 79
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-12.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:06:17",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 182
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:13:29",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 238
+    }
+  ],
+  "silver_out_of_year_examples": [
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2002-12-31T16:46:07",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 263
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:10:04",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 231
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-03.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:17:10",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 50,
+      "DOLocationID": 162
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-11.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:17:43",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 237,
+      "DOLocationID": 140
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:19:28",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 246,
+      "DOLocationID": 68
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-01.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:59:39",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 170
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-01.parquet",
+      "tpep_pickup_datetime": "2002-12-31T22:59:39",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 170,
+      "DOLocationID": 170
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-03.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:08:30",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 124
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:09:40",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 234,
+      "DOLocationID": 148
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:10:22",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 162,
+      "DOLocationID": 138
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2002-12-31T23:19:30",
+      "pickup_date": "2002-12-31",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 177
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-06.parquet",
+      "tpep_pickup_datetime": "2008-12-31T00:00:00",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 193,
+      "DOLocationID": 264
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-02.parquet",
+      "tpep_pickup_datetime": "2008-12-31T22:52:49",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 141,
+      "DOLocationID": 211
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-11.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:07",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 230,
+      "DOLocationID": 1
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-09.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:46",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 163,
+      "DOLocationID": 237
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-12.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:03:59",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 43,
+      "DOLocationID": 170
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:04:30",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 211
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-09.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:05:26",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 100
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-04.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:06:01",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 161
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-06.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:36:56",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 230,
+      "DOLocationID": 132
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-12.parquet",
+      "tpep_pickup_datetime": "2008-12-31T23:58:01",
+      "pickup_date": "2008-12-31",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 162
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:01:41",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 161,
+      "DOLocationID": 163
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-02.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:13",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 79,
+      "DOLocationID": 148
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-07.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:24",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 163,
+      "DOLocationID": 164
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-07.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:36",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 237,
+      "DOLocationID": 161
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-08.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:02:52",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 229,
+      "DOLocationID": 262
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-07.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:03:01",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 114
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-08.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:05:17",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 90,
+      "DOLocationID": 79
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-12.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:06:17",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 138,
+      "DOLocationID": 182
+    },
+    {
+      "source_filename": "yellow_tripdata_2024-05.parquet",
+      "tpep_pickup_datetime": "2009-01-01T00:13:29",
+      "pickup_date": "2009-01-01",
+      "VendorID": 2,
+      "PULocationID": 132,
+      "DOLocationID": 238
+    }
+  ],
+  "interpretation": "If out-of-year timestamps occur in Bronze, the anomaly is present in the source snapshot. If Bronze has none but accepted Silver does, investigate the Silver ETL timestamp conversion. Silver counts can be lower than Bronze because only accepted Silver rows are compared."
+}

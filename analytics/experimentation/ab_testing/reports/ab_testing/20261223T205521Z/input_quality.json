@@ -1,0 +1,33 @@
+{
+  "source_table": "fact_tlc_zone_daily_2024",
+  "source_files": 1,
+  "raw_rows": 84922,
+  "resolved_columns": {
+    "date": "calendar_date",
+    "zone": "pickup_location_id",
+    "trip_count": "trip_count"
+  },
+  "null_or_unparseable_dates": 0,
+  "null_or_blank_zone_ids": 0,
+  "null_or_unparseable_trip_counts": 0,
+  "duplicate_zone_date_rows": 0,
+  "duplicate_zone_date_groups": 0,
+  "out_of_configured_year_rows": 0,
+  "calendar_days_expected": 366,
+  "calendar_days_observed": 366,
+  "calendar_dates_missing_globally": [],
+  "unique_pickup_zones": 263,
+  "observed_zone_day_rows": 84922,
+  "expected_zone_day_combinations": 96258,
+  "absent_zone_day_combinations_zero_filled": 11336,
+  "zone_day_observation_coverage_pct": 88.2233,
+  "zero_fill_assumption": "Absent zone/date combinations are interpreted as zero trips; this must be consistent with the Gold fact contract.",
+  "baseline_days": 182,
+  "evaluation_days": 184,
+  "baseline_start": "2024-01-01",
+  "baseline_end": "2024-06-30",
+  "evaluation_start": "2024-07-01",
+  "evaluation_end": "2024-12-31",
+  "baseline_mean_daily_trips_all_zones": 424.639263778047,
+  "evaluation_mean_daily_trips_all_zones": 430.4459621425029
+}

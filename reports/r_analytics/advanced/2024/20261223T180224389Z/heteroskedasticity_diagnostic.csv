@@ -1,0 +1,2 @@
+"test","statistic","df","p_value","note"
+"Breusch-Pagan-style auxiliary regression",5.78190905291076,1,0.0161919455713122,"Base-R auxiliary-regression diagnostic; not a substitute for full model validation."

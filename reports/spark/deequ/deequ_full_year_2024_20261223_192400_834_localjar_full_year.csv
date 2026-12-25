@@ -1,0 +1,13 @@
+﻿month,status,accepted_rows,rejected_rows,total_rows,expected_source_rows,accepted_constraints,rejected_constraints,total_constraints,failed_constraints,elapsed_seconds,report_path,error
+2024-01,PASS,2963738,886,2964624,2964624,26,6,32,0,16.52,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-01_20261223_192400_834_localjar_full_year.json,
+2024-02,PASS,3006711,815,3007526,3007526,26,6,32,0,8.58,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-02_20261223_192400_834_localjar_full_year.json,
+2024-03,PASS,3581480,1148,3582628,3582628,26,6,32,0,9.7,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-03_20261223_192400_834_localjar_full_year.json,
+2024-04,PASS,3513174,1115,3514289,3514289,26,6,32,0,9.79,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-04_20261223_192400_834_localjar_full_year.json,
+2024-05,PASS,3722671,1162,3723833,3723833,26,6,32,0,8.62,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-05_20261223_192400_834_localjar_full_year.json,
+2024-06,PASS,3538033,1160,3539193,3539193,26,6,32,0,7.43,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-06_20261223_192400_834_localjar_full_year.json,
+2024-07,PASS,3075810,1093,3076903,3076903,26,6,32,0,7.93,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-07_20261223_192400_834_localjar_full_year.json,
+2024-08,PASS,2978141,1042,2979183,2979183,26,6,32,0,7.69,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-08_20261223_192400_834_localjar_full_year.json,
+2024-09,PASS,3631844,1186,3633030,3633030,26,6,32,0,8.19,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-09_20261223_192400_834_localjar_full_year.json,
+2024-10,PASS,3832752,1019,3833771,3833771,26,6,32,0,7.61,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-10_20261223_192400_834_localjar_full_year.json,
+2024-11,PASS,3644496,1873,3646369,3646369,26,6,32,0,8.11,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-11_20261223_192400_834_localjar_full_year.json,
+2024-12,PASS,3667130,1241,3668371,3668371,26,6,32,0,7.92,E:\Projects\NYC Urban Mobility & City Services Intelligence\reports\spark\deequ\deequ_quality_contract_2024-12_20261223_192400_834_localjar_full_year.json,

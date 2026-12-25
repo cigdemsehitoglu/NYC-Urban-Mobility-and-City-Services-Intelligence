@@ -1,0 +1,96 @@
+﻿Issue Type,Summary,Description,Priority,Labels,Components
+Task,Freeze and publish project scope and data boundaries,"Document annual TLC scope and Q2-only 311/NOAA integration boundaries.
+
+Acceptance criteria:
+- Annual TLC and Q2 integrated domains are explicitly separated.
+- Each source period and grain is documented.
+- Observational/non-causal limitations are stated.",High,"portfolio,scope,epic-governance",Project Governance
+Task,Publish source inventory and lineage register,"Review the Bronze source manifest and document TLC, 311, NOAA, identifiers, periods, and lineage.
+
+Acceptance criteria:
+- Exact source URLs and retrieval dates come from source_manifest.csv.
+- No source metadata is invented.
+- Raw/accepted/rejected/out-of-scope populations are defined.",High,"portfolio,lineage,epic-governance",Data Engineering
+Task,Publish DuckDB and Spark Silver reconciliation evidence,"Document raw, accepted, rejected counts and Spark parity evidence.
+
+Acceptance criteria:
+- TLC raw 41,169,720; accepted 41,155,980; rejected 13,740 are shown.
+- Spark 12/12 month status and parity scope are stated.
+- Validation report locations are linked.",High,"silver,quality,epic-data-quality",Data Engineering
+Task,Publish annual TLC Gold contract and reconciliation,"Publish four annual facts, scope boundary, retained out-of-year exceptions, and post-build validation.
+
+Acceptance criteria:
+- In-scope population is 41,155,924.
+- 56 out-of-year exceptions are retained separately.
+- Each annual fact reconciles to 41,155,924.
+- 44/44 validation is cited.",High,"gold,contracts,epic-data-quality",Data Engineering
+Task,Publish Deequ annual quality results,"Document 12 monthly reports, 32 constraints per month, 384 applications, and zero failures.
+
+Acceptance criteria:
+- 12/12 month status is recorded.
+- Batch and monthly report paths are retained.
+- No unsupported quality claims are added.",High,"deequ,spark,epic-data-quality",Data Quality
+Task,Document dbt model inventory and grain,"Document 7 staging, 4 intermediate, 3 marts, seven sources, and the three Q2 mart grains.
+
+Acceptance criteria:
+- 14 models total are stated.
+- Mart expected rows 91/545/261 are documented.
+- Q2 scope is explicit.",High,"dbt,models,epic-warehouse",Analytics Engineering
+Task,Publish BigQuery validation evidence,"Publish the 2026-12-23 debug, compile, 35-test, zero stored-failure, and mart row-count evidence.
+
+Acceptance criteria:
+- 35/35 PASS is evidenced.
+- Mart counts 91/545/261 match.
+- No run/build or write is claimed for that validation.
+- Report path is linked.",High,"bigquery,dbt,epic-warehouse",Analytics Engineering
+Task,Publish Snowflake authentication and parse status,"Document key-pair auth PASS and local dbt parse PASS, including all unexecuted stages.
+
+Acceptance criteria:
+- Account/role/database/schema are documented without secrets.
+- 0 SQL and no warehouse start are stated for connection check.
+- dbt debug/compile/test/run/build are marked not completed.
+- COMPUTE_WH cost boundary is included.",High,"snowflake,dbt,epic-warehouse",Analytics Engineering
+Task,Publish R Analytics descriptive results,"Document base R outputs, periods, descriptive statistics, and limitations.
+
+Acceptance criteria:
+- Population, daily/hourly grains, output paths are recorded.
+- Test results and effect size are stated accurately.
+- Raw payment code is not semantically decoded without a source dictionary.",Medium,"r,analytics,epic-analytics",Analytics
+Task,Publish Advanced R diagnostics and limitations,"Document model fit, residual diagnostics, concentration, and non-causal interpretation.
+
+Acceptance criteria:
+- Autocorrelation and heteroskedasticity are disclosed.
+- HAC is not presented as a remedy for all misspecification.
+- No randomized experiment is claimed.",High,"r,statistics,epic-analytics",Analytics
+Task,Create Confluence project home and technical pages,"Create project page tree from the documentation pack.
+
+Acceptance criteria:
+- Home page links all technical pages.
+- Evidence paths are current.
+- BigQuery and Snowflake statuses remain distinct.",Medium,"confluence,documentation,epic-governance",Project Governance
+Task,Import and groom Jira backlog,"Import the draft backlog, map fields, and create native Epic/parent relationships according to project workflow.
+
+Acceptance criteria:
+- No duplicate issues are created.
+- Labels/components are mapped.
+- Owners and priorities are reviewed with the team.",Medium,"jira,backlog,epic-governance",Project Governance
+Task,Build Power BI semantic model from validated Gold,"Create the final BI model using annual TLC and Q2 integrated domains as separate, clearly scoped subject areas.
+
+Acceptance criteria:
+- Dashboard totals reconcile to Gold facts.
+- Q2-only 311/weather cannot appear as annual coverage.
+- Definitions, units, and data-quality caveats are visible.",High,"powerbi,semantic-model,epic-powerbi",Business Intelligence
+Task,Build Power BI executive and analytical pages,"Build executive, temporal, zone, payment, Q2 services/weather, and data-quality pages.
+
+Acceptance criteria:
+- Each page identifies period and grain.
+- Payment code labels remain raw until mapped.
+- Q2 descriptive view includes non-causal caveat.
+- PBIX and screenshots are added to evidence register.",High,"powerbi,dashboard,epic-powerbi",Business Intelligence
+Task,Final portfolio reproducibility and security review,"Verify README, evidence register, run paths, secret exclusions, and final project narrative.
+
+Acceptance criteria:
+- Credential files are not committed or documented.
+- Every key result has a report path.
+- Completed and pending work are separated.
+- Installation and run instructions are tested.",High,"portfolio,security,reproducibility,epic-governance",Project Governance
