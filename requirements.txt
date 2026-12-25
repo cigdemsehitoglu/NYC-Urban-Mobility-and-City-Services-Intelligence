@@ -10,3 +10,5 @@ matplotlib
 jupyterlab
 pytest
 google-cloud-bigquery
+
+plotly>=5.18,<7
