@@ -1,0 +1,8 @@
+﻿table_name,table_type,grain,primary_key,description
+dim_date,Dimension,One row per calendar date,date_key,Calendar attributes for Q2 2024
+dim_zone,Dimension,One row per TLC taxi zone,zone_id,"Zone, borough and service-zone attributes"
+dim_borough,Dimension,One row per borough category,borough_key,Five NYC boroughs plus Unspecified
+fact_tlc_daily,Fact,One row per date,date_key,Daily taxi trip count and average measures
+fact_tlc_zone_daily,Fact,One row per date and pickup zone,"date_key, zone_id",Daily taxi activity by pickup zone
+fact_311_daily_borough,Fact,One row per date and borough category,"date_key, borough_key",Daily 311 request counts. closed_requests counts requests with a non-null closed date; it does not necessarily mean they closed on the same date.
+fact_weather_daily,Fact,One row per date and weather station,"date_key, station_id",Daily NOAA weather observations

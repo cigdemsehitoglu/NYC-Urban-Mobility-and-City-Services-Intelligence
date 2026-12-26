@@ -48,23 +48,114 @@ st.markdown(
       .nyc-note {padding: 12px 14px; border: 1px solid rgba(128,128,128,.22); border-radius: 10px; background: rgba(128,128,128,.045);}
       .nyc-small {font-size: .82rem; opacity: .72;}
       div[data-testid="stDataFrame"] {border-radius: 10px;}
+      /* NYC Urban Intelligence - custom sidebar */
+      [data-testid="stSidebar"] {
+        background: linear-gradient(180deg, #172b43 0%, #102238 100%);
+        border-right: 1px solid rgba(148, 177, 205, .18);
+      }
+      [data-testid="stSidebar"] > div:first-child {
+        padding-top: 1.1rem;
+      }
+      [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+      [data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+        color: #cbd9e8;
+      }
+      .nyc-sidebar-brand {
+        padding: 1rem;
+        margin: 0 0 1.15rem 0;
+        border: 1px solid rgba(164, 195, 222, .23);
+        border-radius: 15px;
+        background: linear-gradient(135deg, #263f5b, #1b314b);
+        box-shadow: 0 8px 22px rgba(0, 0, 0, .15);
+      }
+      .nyc-sidebar-brand__mark {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        margin-bottom: .75rem;
+        border-radius: 10px;
+        background: #d7e8f5;
+        color: #172b43;
+        font-size: .9rem;
+        font-weight: 850;
+        letter-spacing: .04em;
+      }
+      .nyc-sidebar-brand__title {
+        color: #f5f8fc;
+        font-size: 1.02rem;
+        line-height: 1.2;
+        font-weight: 800;
+        letter-spacing: .035em;
+      }
+      .nyc-sidebar-brand__subtitle {
+        margin-top: .55rem;
+        color: #b9cadd;
+        font-size: .66rem;
+        line-height: 1.5;
+        letter-spacing: .09em;
+        font-weight: 650;
+      }
+      .nyc-sidebar-section-label {
+        margin: 1.05rem .15rem .45rem .15rem;
+        color: #91acc6;
+        font-size: .67rem;
+        font-weight: 800;
+        letter-spacing: .15em;
+      }
+      .nyc-sidebar-scope {
+        margin-top: .55rem;
+        padding: .8rem .9rem;
+        border: 1px solid rgba(164, 195, 222, .18);
+        border-radius: 12px;
+        background: rgba(255, 255, 255, .045);
+      }
+      .nyc-sidebar-scope__item + .nyc-sidebar-scope__item {
+        margin-top: .7rem;
+        padding-top: .65rem;
+        border-top: 1px solid rgba(164, 195, 222, .16);
+      }
+      .nyc-sidebar-scope__label {
+        display: block;
+        color: #91acc6;
+        font-size: .65rem;
+        letter-spacing: .1em;
+        font-weight: 750;
+      }
+      .nyc-sidebar-scope__value {
+        display: block;
+        margin-top: .15rem;
+        color: #edf4fb;
+        font-size: .82rem;
+        font-weight: 650;
+      }
+      [data-testid="stSidebar"] a {
+        border-radius: 9px;
+        transition: background .15s ease, color .15s ease;
+      }
+      [data-testid="stSidebar"] a:hover {
+        background: rgba(151, 190, 224, .13);
+      }
+      [data-testid="stSidebar"] a[aria-current="page"] {
+        border-radius: 9px;
+        background: rgba(107, 159, 204, .25);
+        box-shadow: inset 3px 0 0 #a7d2f2;
+      }
+      [data-testid="stSidebar"] [data-testid="stExpander"] {
+        border: 1px solid rgba(164, 195, 222, .18);
+        border-radius: 11px;
+        background: rgba(255, 255, 255, .035);
+      }
+      [data-testid="stSidebar"] [data-testid="stExpander"] summary {
+        color: #edf4fb;
+        font-weight: 700;
+      }
     </style>
     """,
     unsafe_allow_html=True,
 )
 
-with st.sidebar:
-    st.markdown("### NYC URBAN INTELLIGENCE")
-    st.caption("Mobility | City Services | Data Engineering")
-    st.divider()
-    st.markdown("**An evidence-led view of New York City**")
-    st.caption(
-        "Explore taxi mobility, 311 service demand, environmental context, "
-        "and the data products behind the analysis."
-    )
-    st.divider()
-    st.caption("Annual TLC analysis: January-December 2024")
-    st.caption("Integrated mobility and city-services study: Q2 2024 (91 days)")
 
 
 # ------------------------------------------------------------
@@ -247,8 +338,85 @@ navigation = st.navigation(
         presentations_docs_page,
         interview_studio_page,
     ],
-    position="sidebar",
+    position="hidden",
 )
+
+with st.sidebar:
+    st.markdown(
+        """
+        <div class="nyc-sidebar-brand">
+            <div class="nyc-sidebar-brand__mark">NYC</div>
+            <div class="nyc-sidebar-brand__title">
+                NYC URBAN<br>INTELLIGENCE
+            </div>
+            <div class="nyc-sidebar-brand__subtitle">
+                MOBILITY · CITY SERVICES · DATA ENGINEERING
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    st.markdown(
+        '<div class="nyc-sidebar-section-label">WORKSPACE</div>',
+        unsafe_allow_html=True,
+    )
+
+    st.page_link(
+        overview_page,
+        label="Overview",
+        icon=":material/dashboard:",
+    )
+    st.page_link(
+        mobility_page,
+        label="Mobility Intelligence",
+        icon=":material/local_taxi:",
+    )
+    st.page_link(
+        city_services_page,
+        label="City Services",
+        icon=":material/support_agent:",
+    )
+    st.page_link(
+        geographic_page,
+        label="Geographic Explorer",
+        icon=":material/map:",
+    )
+    st.page_link(
+        weather_page,
+        label="Weather & Patterns",
+        icon=":material/cloud:",
+    )
+    st.page_link(
+        data_quality_page,
+        label="Data Quality",
+        icon=":material/fact_check:",
+    )
+    st.page_link(
+        data_engineering_page,
+        label="Data Engineering",
+        icon=":material/engineering:",
+    )
+
+    st.markdown(
+        '<div class="nyc-sidebar-section-label">ANALYTICAL SCOPE</div>',
+        unsafe_allow_html=True,
+    )
+    st.markdown(
+        """
+        <div class="nyc-sidebar-scope">
+            <div class="nyc-sidebar-scope__item">
+                <span class="nyc-sidebar-scope__label">ANNUAL TLC</span>
+                <span class="nyc-sidebar-scope__value">January - December 2024</span>
+            </div>
+            <div class="nyc-sidebar-scope__item">
+                <span class="nyc-sidebar-scope__label">INTEGRATED STUDY</span>
+                <span class="nyc-sidebar-scope__value">Q2 2024 · 91 days</span>
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
 with st.sidebar.expander("PORTFOLIO RESOURCES", expanded=False):
     st.caption(

@@ -1,0 +1,77 @@
+{
+    "relationship": "dim_borough to dim_zone",
+    "period": "2024-04-01 to 2024-06-30",
+    "generated_at_utc": "2026-12-20T13:20:09.915503+00:00",
+    "summary": {
+        "total_zone_records": 265,
+        "nyc_zone_records": 262,
+        "nyc_borough_keys": 5,
+        "matched_nyc_zone_records": 262,
+        "unmatched_nyc_zone_records": 0,
+        "matched_nyc_borough_keys": 5,
+        "special_zone_records": 3,
+        "special_zone_records_matched": 0,
+        "special_zone_records_unmatched": 3
+    },
+    "borough_mapping": [
+        {
+            "borough_key": "EWR",
+            "geography_type": "AIRPORT_OUTSIDE_NYC",
+            "zone_records": 1,
+            "matched_records": 0
+        },
+        {
+            "borough_key": "BRONX",
+            "geography_type": "NYC_BOROUGH",
+            "zone_records": 43,
+            "matched_records": 43
+        },
+        {
+            "borough_key": "BROOKLYN",
+            "geography_type": "NYC_BOROUGH",
+            "zone_records": 61,
+            "matched_records": 61
+        },
+        {
+            "borough_key": "MANHATTAN",
+            "geography_type": "NYC_BOROUGH",
+            "zone_records": 69,
+            "matched_records": 69
+        },
+        {
+            "borough_key": "QUEENS",
+            "geography_type": "NYC_BOROUGH",
+            "zone_records": 69,
+            "matched_records": 69
+        },
+        {
+            "borough_key": "STATEN ISLAND",
+            "geography_type": "NYC_BOROUGH",
+            "zone_records": 20,
+            "matched_records": 20
+        },
+        {
+            "borough_key": "N/A",
+            "geography_type": "OUTSIDE_NYC",
+            "zone_records": 1,
+            "matched_records": 0
+        },
+        {
+            "borough_key": "UNKNOWN",
+            "geography_type": "UNKNOWN",
+            "zone_records": 1,
+            "matched_records": 0
+        }
+    ],
+    "checks": {
+        "all_five_nyc_boroughs_present": true,
+        "all_nyc_zone_records_match": true,
+        "no_unmatched_nyc_zone_records": true,
+        "all_five_borough_keys_match": true,
+        "special_zones_not_assigned_to_311_boroughs": true,
+        "special_zone_records_preserved": true
+    },
+    "passed_checks": 6,
+    "total_checks": 6,
+    "overall_validation": "PASS"
+}

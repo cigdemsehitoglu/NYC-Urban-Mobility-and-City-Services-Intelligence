@@ -1,0 +1,49 @@
+{
+    "layer": "Gold",
+    "model_version": "1.0",
+    "period": "2024-04-01 to 2024-06-30",
+    "generated_at_utc": "2026-12-20T13:18:31.054307+00:00",
+    "source_layer": "Silver",
+    "source_directory": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\curated_q2_2024",
+    "output_directory": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\nyc_mobility_services_q2_2024",
+    "tables": {
+        "dim_date": {
+            "source": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\curated_q2_2024\\dim_date_v2.parquet",
+            "output": "dim_date.parquet",
+            "records": 91
+        },
+        "dim_zone": {
+            "source": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\curated_q2_2024\\dim_zone.parquet",
+            "output": "dim_zone.parquet",
+            "records": 265
+        },
+        "dim_borough": {
+            "source": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\curated_q2_2024\\dim_borough.parquet",
+            "output": "dim_borough.parquet",
+            "records": 6
+        },
+        "fact_tlc_daily": {
+            "source": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\curated_q2_2024\\fact_tlc_daily.parquet",
+            "output": "fact_tlc_daily.parquet",
+            "records": 91
+        },
+        "fact_tlc_zone_daily": {
+            "source": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\curated_q2_2024\\fact_tlc_zone_daily.parquet",
+            "output": "fact_tlc_zone_daily.parquet",
+            "records": 21196
+        },
+        "fact_311_daily_borough": {
+            "source": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\curated_q2_2024\\fact_311_daily_borough.parquet",
+            "output": "fact_311_daily_borough.parquet",
+            "records": 545
+        },
+        "fact_weather_daily": {
+            "source": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\curated_q2_2024\\fact_weather_daily.parquet",
+            "output": "fact_weather_daily.parquet",
+            "records": 91
+        }
+    },
+    "relationship_count": 6,
+    "validation_status": "PASS",
+    "validation_checks": "32/32"
+}

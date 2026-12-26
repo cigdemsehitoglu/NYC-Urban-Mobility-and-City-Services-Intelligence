@@ -39,7 +39,7 @@ The diagram below summarizes the project's actual data engineering and analytics
 <p align="center"><img src="../../assets/images/nyc-five-stage-data-engineering-pipeline.png" alt="Five-stage NYC project data engineering and analytics pipeline" width="100%" /></p>
 
 1. **Source acquisition and profiling** — [Public datasets](../../README.md#6-datasets) and [source references](../../README.md#5-public-data-sources).
-2. **Bronze–Silver engineering** — [Incremental ETL](../../scripts/etl/tlc_incremental_pipeline.py) and [annual Spark validation](../../data/silver/tlc/yellow_trips_2024_spark_incremental_v1/).
+2. **Bronze–Silver engineering** — [Incremental ETL](../../scripts/etl/tlc_incremental_pipeline.py) and [annual Spark validation](../spark/README.md).
 3. **Gold products and dbt** — [Q2 Gold tables](../../data/gold/nyc_mobility_services_q2_2024/) and [dbt project](../../dbt/).
 4. **Quality and cloud validation** — [Validation evidence](../../reports/) and [cloud warehouse walkthroughs](#06-cloud-warehouse-walkthroughs).
 5. **Analytics, BI, and delivery** — [R analysis](../../R/), [BI products](../../README.md#15-bi-products-and-dashboard-gallery), and [Streamlit application](../../streamlit_app.py).
@@ -64,7 +64,7 @@ The diagram below summarizes the project's actual data engineering and analytics
 
 - [Data engineering implementation overview](../../README.md#9-data-engineering-implementation)
 - [Incremental TLC ETL implementation](../../scripts/etl/tlc_incremental_pipeline.py)
-- [Annual TLC Silver output directory](../../data/silver/tlc/yellow_trips_2024_spark_incremental_v1/)
+- [Annual TLC Silver output directory](../spark/README.md)
 - [Reusable ETL scripts](../../scripts/etl/)
 - [Project reports and run evidence](../../reports/)
 
@@ -76,7 +76,7 @@ The diagram below summarizes the project's actual data engineering and analytics
 **What you will learn:** how Spark was used as an independent annual-scale processing and validation path, how monthly parity was checked against DuckDB outputs, and why Deequ was applied to the annual workload.
 
 - [Spark and Deequ evidence](../../README.md#9-data-engineering-implementation)
-- [Spark annual Silver outputs](../../data/silver/tlc/yellow_trips_2024_spark_incremental_v1/)
+- [Spark annual Silver outputs](../spark/README.md)
 - [Validation and analytical reports](../../reports/)
 - [Apache Spark documentation](https://spark.apache.org/docs/latest/)
 - [Deequ repository](https://github.com/awslabs/deequ)

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-12-23T17:18:19.712417+00:00",
+  "model_version": "v2",
+  "outputs": {
+    "dim_date_2024": "dim_date_2024.parquet",
+    "fact_tlc_daily_2024": "fact_tlc_daily_2024.parquet",
+    "fact_tlc_hourly_2024": "fact_tlc_hourly_2024.parquet",
+    "fact_tlc_zone_daily_2024": "fact_tlc_zone_daily_2024.parquet",
+    "fact_tlc_payment_daily_2024": "fact_tlc_payment_daily_2024.parquet",
+    "exception_tlc_out_of_scope_2024": "exception_tlc_out_of_scope_2024.parquet"
+  },
+  "output_row_counts": {
+    "dim_date_2024": 366,
+    "fact_tlc_daily_2024": 366,
+    "fact_tlc_hourly_2024": 8784,
+    "fact_tlc_zone_daily_2024": 84922,
+    "fact_tlc_payment_daily_2024": 1830,
+    "exception_tlc_out_of_scope_2024": 56
+  }
+}

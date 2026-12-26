@@ -1,0 +1,140 @@
+{
+    "model": "NYC Mobility and City Services Intelligence",
+    "layer": "Gold",
+    "period": "2024-04-01 to 2024-06-30",
+    "generated_at_utc": "2026-12-20T13:18:31.051293+00:00",
+    "overall_validation": "PASS",
+    "passed_checks": 32,
+    "total_checks": 32,
+    "checks": {
+        "dim_date_expected_records": true,
+        "dim_date_unique_keys": true,
+        "dim_date_no_null_keys": true,
+        "dim_zone_expected_records": true,
+        "dim_zone_unique_keys": true,
+        "dim_zone_no_null_keys": true,
+        "dim_borough_expected_records": true,
+        "dim_borough_unique_keys": true,
+        "dim_borough_no_null_keys": true,
+        "fact_tlc_daily_source_row_count_preserved": true,
+        "fact_tlc_daily_unique_grain": true,
+        "fact_tlc_daily_no_null_grain_keys": true,
+        "fact_tlc_daily_complete_date_coverage": true,
+        "fact_tlc_zone_daily_source_row_count_preserved": true,
+        "fact_tlc_zone_daily_unique_grain": true,
+        "fact_tlc_zone_daily_no_null_grain_keys": true,
+        "fact_tlc_zone_daily_complete_date_coverage": true,
+        "fact_311_daily_borough_source_row_count_preserved": true,
+        "fact_311_daily_borough_unique_grain": true,
+        "fact_311_daily_borough_no_null_grain_keys": true,
+        "fact_311_daily_borough_complete_date_coverage": true,
+        "fact_weather_daily_source_row_count_preserved": true,
+        "fact_weather_daily_unique_grain": true,
+        "fact_weather_daily_no_null_grain_keys": true,
+        "fact_weather_daily_complete_date_coverage": true,
+        "relationship_tlc_daily_to_date": true,
+        "relationship_tlc_zone_to_date": true,
+        "relationship_tlc_zone_to_zone": true,
+        "relationship_311_to_date": true,
+        "relationship_311_to_borough": true,
+        "relationship_weather_to_date": true,
+        "tlc_daily_zone_total_reconciliation": true
+    },
+    "dimension_metrics": {
+        "dim_date": {
+            "records": 91,
+            "unique_keys": 91,
+            "null_keys": 0,
+            "expected_records": 91
+        },
+        "dim_zone": {
+            "records": 265,
+            "unique_keys": 265,
+            "null_keys": 0,
+            "expected_records": 265
+        },
+        "dim_borough": {
+            "records": 6,
+            "unique_keys": 6,
+            "null_keys": 0,
+            "expected_records": 6
+        }
+    },
+    "fact_metrics": {
+        "fact_tlc_daily": {
+            "gold_records": 91,
+            "source_records": 91,
+            "duplicate_grain_rows": 0,
+            "null_grain_rows": 0,
+            "distinct_dates": 91,
+            "grain": [
+                "date_key"
+            ]
+        },
+        "fact_tlc_zone_daily": {
+            "gold_records": 21196,
+            "source_records": 21196,
+            "duplicate_grain_rows": 0,
+            "null_grain_rows": 0,
+            "distinct_dates": 91,
+            "grain": [
+                "date_key",
+                "zone_id"
+            ]
+        },
+        "fact_311_daily_borough": {
+            "gold_records": 545,
+            "source_records": 545,
+            "duplicate_grain_rows": 0,
+            "null_grain_rows": 0,
+            "distinct_dates": 91,
+            "grain": [
+                "date_key",
+                "borough_key"
+            ]
+        },
+        "fact_weather_daily": {
+            "gold_records": 91,
+            "source_records": 91,
+            "duplicate_grain_rows": 0,
+            "null_grain_rows": 0,
+            "distinct_dates": 91,
+            "grain": [
+                "date_key",
+                "station_id"
+            ]
+        }
+    },
+    "relationship_metrics": {
+        "tlc_daily_to_date": {
+            "unmatched_rows": 0,
+            "validation": "PASS"
+        },
+        "tlc_zone_to_date": {
+            "unmatched_rows": 0,
+            "validation": "PASS"
+        },
+        "tlc_zone_to_zone": {
+            "unmatched_rows": 0,
+            "validation": "PASS"
+        },
+        "311_to_date": {
+            "unmatched_rows": 0,
+            "validation": "PASS"
+        },
+        "311_to_borough": {
+            "unmatched_rows": 0,
+            "validation": "PASS"
+        },
+        "weather_to_date": {
+            "unmatched_rows": 0,
+            "validation": "PASS"
+        }
+    },
+    "tlc_reconciliation": {
+        "unmatched_dates": 0,
+        "differing_daily_totals": 0,
+        "daily_total_trips": 10777308,
+        "zone_total_trips": 10777308
+    }
+}

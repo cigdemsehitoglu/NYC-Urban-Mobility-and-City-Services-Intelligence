@@ -1,0 +1,7 @@
+﻿relationship_id,from_table,from_column,to_table,to_column,cardinality,cross_filter_direction,active,join_rule
+R01,fact_tlc_daily,date_key,dim_date,date_key,Many-to-one,Single,True,Exact integer key
+R02,fact_tlc_zone_daily,date_key,dim_date,date_key,Many-to-one,Single,True,Exact integer key
+R03,fact_tlc_zone_daily,zone_id,dim_zone,zone_id,Many-to-one,Single,True,Exact zone identifier
+R04,fact_311_daily_borough,date_key,dim_date,date_key,Many-to-one,Single,True,Exact integer key
+R05,fact_311_daily_borough,borough_key,dim_borough,borough_key,Many-to-one,Single,True,Normalized uppercase borough key
+R06,fact_weather_daily,date_key,dim_date,date_key,Many-to-one,Single,True,Exact integer key

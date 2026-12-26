@@ -168,7 +168,7 @@ Follow the project in the same order as its engineering lifecycle: understand th
 
 [![04 Architecture](https://img.shields.io/badge/04-Architecture-2874A6?style=for-the-badge)](#8-end-to-end-architecture)
 [![05 Incremental ETL](https://img.shields.io/badge/05-Incremental_ETL-2874A6?style=for-the-badge)](scripts/etl/tlc_incremental_pipeline.py)
-[![06 Spark & Deequ](https://img.shields.io/badge/06-Spark_&_Deequ-2874A6?style=for-the-badge)](data/silver/tlc/yellow_trips_2024_spark_incremental_v1/)
+[![06 Spark & Deequ](https://img.shields.io/badge/06-Spark_&_Deequ-2874A6?style=for-the-badge)](docs/spark/README.md)
 [![07 Gold Data Catalog](https://img.shields.io/badge/07-Gold_Data_Catalog-2874A6?style=for-the-badge)](#10-gold-data-products-and-table-catalog)
 [![08 dbt Models](https://img.shields.io/badge/08-dbt_Models-FF694B?style=for-the-badge&logo=dbt&logoColor=white)](dbt/)
 
@@ -289,7 +289,7 @@ The annual 2024 Yellow Taxi workflow has a distinct Silver processing output. Th
 
 | Project dataset | Period / partitions | Input rows | Accepted rows | Rejected rows | Project access |
 |---|---|---:|---:|---:|---|
-| **Annual Yellow Taxi Silver — Spark validation output** | January–December 2024; 12 monthly partitions | 41,169,720 | 41,155,980 | 13,740 | [Spark Silver output directory](data/silver/tlc/yellow_trips_2024_spark_incremental_v1/) |
+| **Annual Yellow Taxi Silver — Spark validation output** | January–December 2024; 12 monthly partitions | 41,169,720 | 41,155,980 | 13,740 | [Spark Silver output directory](docs/spark/README.md) |
 
 The counts reconcile exactly: accepted plus rejected equals input. They are tied to the recorded processing run and should not be interpreted as a Q2 Gold row count.
 

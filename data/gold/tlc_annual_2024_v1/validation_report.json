@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "model_version": "v2",
+  "generated_utc": "2026-12-23T17:18:19.712417+00:00",
+  "project_root": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence",
+  "silver_root_read_only": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\silver\\tlc\\yellow_trips_2024_spark_incremental_v1",
+  "gold_target": "E:\\Projects\\NYC Urban Mobility & City Services Intelligence\\data\\gold\\tlc_annual_2024_v1",
+  "calendar_year_scope": 2024,
+  "input_summary": {
+    "accepted_rows": 41155980,
+    "invalid_or_null_pickup_timestamps": 0,
+    "invalid_or_null_pickup_dates": 0,
+    "pickup_date_timestamp_date_mismatches": 0,
+    "in_scope_2024_rows": 41155924,
+    "valid_out_of_year_rows": 56,
+    "min_pickup_timestamp": "2002-12-31T16:46:07",
+    "max_pickup_timestamp": "2026-06-26T23:53:12",
+    "min_pickup_date": "2002-12-31",
+    "max_pickup_date": "2026-06-26",
+    "accepted_parquet_file_count": 24,
+    "source_file_breakdown": [
+      {
+        "source_filename": "yellow_tripdata_2024-01.parquet",
+        "accepted_rows": 2963738,
+        "out_of_year_rows": 15,
+        "in_year_rows": 2963723
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-02.parquet",
+        "accepted_rows": 3006711,
+        "out_of_year_rows": 2,
+        "in_year_rows": 3006709
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-03.parquet",
+        "accepted_rows": 3581480,
+        "out_of_year_rows": 2,
+        "in_year_rows": 3581478
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-04.parquet",
+        "accepted_rows": 3513174,
+        "out_of_year_rows": 4,
+        "in_year_rows": 3513170
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-05.parquet",
+        "accepted_rows": 3722671,
+        "out_of_year_rows": 7,
+        "in_year_rows": 3722664
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-06.parquet",
+        "accepted_rows": 3538033,
+        "out_of_year_rows": 6,
+        "in_year_rows": 3538027
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-07.parquet",
+        "accepted_rows": 3075810,
+        "out_of_year_rows": 3,
+        "in_year_rows": 3075807
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-08.parquet",
+        "accepted_rows": 2978141,
+        "out_of_year_rows": 2,
+        "in_year_rows": 2978139
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-09.parquet",
+        "accepted_rows": 3631844,
+        "out_of_year_rows": 3,
+        "in_year_rows": 3631841
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-10.parquet",
+        "accepted_rows": 3832752,
+        "out_of_year_rows": 1,
+        "in_year_rows": 3832751
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-11.parquet",
+        "accepted_rows": 3644496,
+        "out_of_year_rows": 3,
+        "in_year_rows": 3644493
+      },
+      {
+        "source_filename": "yellow_tripdata_2024-12.parquet",
+        "accepted_rows": 3667130,
+        "out_of_year_rows": 8,
+        "in_year_rows": 3667122
+      }
+    ],
+    "pickup_year_distribution": [
+      {
+        "pickup_year": 2002,
+        "row_count": 11,
+        "min_pickup_timestamp": "2002-12-31T16:46:07",
+        "max_pickup_timestamp": "2002-12-31T23:19:30"
+      },
+      {
+        "pickup_year": 2008,
+        "row_count": 10,
+        "min_pickup_timestamp": "2008-12-31T00:00:00",
+        "max_pickup_timestamp": "2008-12-31T23:58:01"
+      },
+      {
+        "pickup_year": 2009,
+        "row_count": 18,
+        "min_pickup_timestamp": "2009-01-01T00:01:41",
+        "max_pickup_timestamp": "2009-01-01T23:58:40"
+      },
+      {
+        "pickup_year": 2023,
+        "row_count": 10,
+        "min_pickup_timestamp": "2023-12-31T23:39:17",
+        "max_pickup_timestamp": "2023-12-31T23:58:37"
+      },
+      {
+        "pickup_year": 2024,
+        "row_count": 41155924,
+        "min_pickup_timestamp": "2024-01-01T00:00:00",
+        "max_pickup_timestamp": "2024-12-31T23:59:58"
+      },
+      {
+        "pickup_year": 2025,
+        "row_count": 5,
+        "min_pickup_timestamp": "2025-01-06T13:52:50",
+        "max_pickup_timestamp": "2025-03-23T20:42:06"
+      },
+      {
+        "pickup_year": 2026,
+        "row_count": 2,
+        "min_pickup_timestamp": "2026-06-26T23:26:55",
+        "max_pickup_timestamp": "2026-06-26T23:53:12"
+      }
+    ]
+  },
+  "output_row_counts": {
+    "dim_date_2024": 366,
+    "fact_tlc_daily_2024": 366,
+    "fact_tlc_hourly_2024": 8784,
+    "fact_tlc_zone_daily_2024": 84922,
+    "fact_tlc_payment_daily_2024": 1830,
+    "exception_tlc_out_of_scope_2024": 56
+  },
+  "fact_trip_count_reconciliation": {
+    "fact_tlc_daily_2024": 41155924,
+    "fact_tlc_hourly_2024": 41155924,
+    "fact_tlc_zone_daily_2024": 41155924,
+    "fact_tlc_payment_daily_2024": 41155924
+  },
+  "output_paths": {
+    "dim_date_2024": "dim_date_2024.parquet",
+    "fact_tlc_daily_2024": "fact_tlc_daily_2024.parquet",
+    "fact_tlc_hourly_2024": "fact_tlc_hourly_2024.parquet",
+    "fact_tlc_zone_daily_2024": "fact_tlc_zone_daily_2024.parquet",
+    "fact_tlc_payment_daily_2024": "fact_tlc_payment_daily_2024.parquet",
+    "exception_tlc_out_of_scope_2024": "exception_tlc_out_of_scope_2024.parquet"
+  },
+  "reconciliation": {
+    "accepted_silver_rows": 41155980,
+    "in_scope_2024_rows": 41155924,
+    "out_of_year_exception_rows": 56,
+    "accepted_rows_equal_scope_plus_exceptions": true,
+    "all_fact_trip_counts_equal_in_scope_rows": true
+  }
+}
