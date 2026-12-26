@@ -4,71 +4,249 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from streamlit_app.data_access import detect_column, load_export_csv, load_csv
+from streamlit_app.config import Q2_311_DAILY_BOROUGH_FACT
+from streamlit_app.data_access import load_csv
 from streamlit_app.ui import empty_state, interpretation, page_header
+
+
+def _parse_date_key(values: pd.Series) -> pd.Series:
+    clean = values.astype("string").str.replace(r"\.0$", "", regex=True)
+    return pd.to_datetime(clean, format="%Y%m%d", errors="coerce")
 
 
 def render() -> None:
     page_header(
-        "NYC OPEN DATA · 311 SERVICE REQUESTS",
+        "NYC OPEN DATA | 311 SERVICE REQUESTS",
         "City Services Intelligence",
-        "Explore Q2 2024 request volumes and borough-level service activity without conflating request creation and closure events.",
+        "Explore the Q2 2024 created-request cohort by date and borough, while keeping request creation and closure interpretations separate.",
     )
-    platform = st.selectbox("Visualization export package", ["Metabase", "Tableau", "Looker Studio"], index=0)
-    frame = load_export_csv("q2_fact_311_daily_borough.csv", platform)
+
+    source_path = Q2_311_DAILY_BOROUGH_FACT.as_posix()
+    frame = load_csv(source_path)
+
     if frame.empty:
-        empty_state("Q2 311 daily-borough export was not found for the selected package.")
+        empty_state(
+            "The reviewed Q2 2024 311 daily-borough fact is not available."
+        )
         return
 
-    st.caption(f"Selected export: {platform} · Q2 2024")
-    date_col = detect_column(frame, ["calendar_date", "request_date", "date"])
-    borough_col = detect_column(frame, ["borough", "borough_name"])
-    count_col = detect_column(frame, ["total_requests", "request_count", "requests", "total_311_requests"])
-    closed_col = detect_column(frame, ["closed_requests", "closed_count"])
+    required = {
+        "date_key",
+        "borough_key",
+        "total_requests",
+        "closed_requests",
+    }
 
-    if count_col:
-        frame[count_col] = pd.to_numeric(frame[count_col], errors="coerce")
-        st.metric("Requests represented in export", f"{frame[count_col].sum(skipna=True):,.0f}")
-    if date_col and count_col:
-        frame[date_col] = pd.to_datetime(frame[date_col], errors="coerce")
-        daily = frame.dropna(subset=[date_col, count_col]).groupby(date_col, as_index=False)[count_col].sum()
-        fig = px.line(daily, x=date_col, y=count_col, template="plotly_white", labels={date_col: "Date", count_col: "Requests"})
-        fig.update_layout(height=360, margin=dict(l=20, r=20, t=25, b=20))
-        st.subheader("Daily 311 request volume")
-        st.plotly_chart(fig, width="stretch")
-    if borough_col and count_col:
-        by_borough = frame.groupby(borough_col, as_index=False)[count_col].sum().sort_values(count_col, ascending=False)
-        fig = px.bar(by_borough, x=borough_col, y=count_col, template="plotly_white", labels={borough_col: "Borough", count_col: "Requests"}, title="Requests by borough")
-        fig.update_layout(height=360, margin=dict(l=20, r=20, t=55, b=20))
-        st.plotly_chart(fig, width="stretch")
-    if closed_col and count_col:
-        frame[closed_col] = pd.to_numeric(frame[closed_col], errors="coerce")
-        total = frame[count_col].sum(skipna=True)
-        closed = frame[closed_col].sum(skipna=True)
-        st.metric("Closed requests in export", f"{closed:,.0f}", help="Aggregated closed count; not necessarily same-day closures.")
-        if total:
-            st.metric("Cohort closure ratio", f"{closed / total:.1%}", help="Interpret according to the source mart's created-request cohort definition.")
+    if not required.issubset(frame.columns):
+        st.error(
+            "The Q2 311 source does not match its reviewed schema. "
+            f"Available columns: {', '.join(frame.columns)}"
+        )
+        return
 
-    category = load_csv("data/bronze/city_services_311/311_top_complaints.csv")
-    if not category.empty:
-        st.divider()
-        st.subheader("Most frequent complaint categories")
-        complaint_col = detect_column(category, ["complaint_type", "complaint_category", "descriptor", "category", "problem"])
-        complaint_count_col = detect_column(category, ["count", "request_count", "total_requests", "complaints", "number_of_requests"])
-        if complaint_col and complaint_count_col:
-            category[complaint_count_col] = pd.to_numeric(category[complaint_count_col], errors="coerce")
-            category = category.dropna(subset=[complaint_count_col]).sort_values(complaint_count_col, ascending=True).tail(15)
-            fig = px.bar(category, x=complaint_count_col, y=complaint_col, orientation="h", template="plotly_white", title="Top complaint categories")
-            fig.update_layout(height=480, margin=dict(l=20, r=20, t=55, b=20), yaxis_title="Complaint category", xaxis_title="Requests")
-            st.plotly_chart(fig, width="stretch")
-            st.caption("Source: data/bronze/city_services_311/311_top_complaints.csv. Confirm this file's date scope before comparing it with the Q2 daily-borough mart.")
-        else:
-            st.warning(f"Complaint category columns were not recognized: {', '.join(category.columns)}")
-            st.dataframe(category.head(20), width="stretch")
+    frame = frame.copy()
+
+    frame["request_date"] = _parse_date_key(frame["date_key"])
+    frame["borough_key"] = (
+        frame["borough_key"]
+        .astype("string")
+        .str.strip()
+        .str.upper()
+    )
+
+    frame["total_requests"] = pd.to_numeric(
+        frame["total_requests"],
+        errors="coerce",
+    )
+
+    frame["closed_requests"] = pd.to_numeric(
+        frame["closed_requests"],
+        errors="coerce",
+    )
+
+    invalid_rows = int(
+        frame[
+            ["request_date", "borough_key", "total_requests", "closed_requests"]
+        ].isna().any(axis=1).sum()
+    )
+
+    frame = frame.dropna(
+        subset=[
+            "request_date",
+            "borough_key",
+            "total_requests",
+            "closed_requests",
+        ]
+    )
+
+    if frame.empty:
+        empty_state("The Q2 311 fact contains no valid analytical rows.")
+        return
+
+    minimum_date = frame["request_date"].min().date()
+    maximum_date = frame["request_date"].max().date()
+
+    date_a, date_b = st.columns(2)
+
+    start_date = date_a.date_input(
+        "Request creation start date",
+        value=minimum_date,
+        min_value=minimum_date,
+        max_value=maximum_date,
+        key="city_services_start",
+    )
+
+    end_date = date_b.date_input(
+        "Request creation end date",
+        value=maximum_date,
+        min_value=minimum_date,
+        max_value=maximum_date,
+        key="city_services_end",
+    )
+
+    borough_options = sorted(
+        frame["borough_key"].dropna().astype(str).unique()
+    )
+
+    selected_boroughs = st.multiselect(
+        "Borough",
+        options=borough_options,
+        default=borough_options,
+        key="city_services_boroughs",
+        help="UNSPECIFIED is retained as a separate source category.",
+    )
+
+    if start_date > end_date:
+        st.warning("Start date must not be later than end date.")
+        return
+
+    if not selected_boroughs:
+        st.warning("Select at least one borough.")
+        return
+
+    mask = (
+        frame["request_date"].dt.date.ge(start_date)
+        & frame["request_date"].dt.date.le(end_date)
+        & frame["borough_key"].isin(selected_boroughs)
+    )
+
+    filtered = frame.loc[mask].copy()
+
+    if filtered.empty:
+        empty_state("No 311 observations match the selected date and borough filters.")
+        return
+
+    total_requests = int(filtered["total_requests"].sum())
+    closed_requests = int(filtered["closed_requests"].sum())
+
+    cohort_closure_ratio = (
+        closed_requests / total_requests
+        if total_requests > 0
+        else None
+    )
+
+    metric_a, metric_b, metric_c = st.columns(3)
+
+    metric_a.metric(
+        "Requests in selected cohort",
+        f"{total_requests:,}",
+    )
+
+    metric_b.metric(
+        "Closed requests in cohort",
+        f"{closed_requests:,}",
+    )
+
+    metric_c.metric(
+        "Cohort closure ratio",
+        f"{cohort_closure_ratio:.1%}"
+        if cohort_closure_ratio is not None
+        else "Unavailable",
+        help=(
+            "Closed requests divided by requests in the created-request cohort. "
+            "This is not a same-day closure rate."
+        ),
+    )
+
+    # Daily request volume for the selected boroughs.
+    daily = (
+        filtered.groupby("request_date", as_index=False)["total_requests"]
+        .sum()
+        .sort_values("request_date")
+    )
+
+    fig = px.line(
+        daily,
+        x="request_date",
+        y="total_requests",
+        template="plotly_white",
+        labels={
+            "request_date": "Request creation date",
+            "total_requests": "Requests",
+        },
+        title="Daily 311 request volume",
+    )
+
+    fig.update_layout(
+        height=360,
+        margin=dict(l=20, r=20, t=55, b=20),
+    )
+
+    st.plotly_chart(fig, width="stretch")
+
+    # Borough comparison within the selected date range.
+    by_borough = (
+        filtered.groupby("borough_key", as_index=False)[
+            ["total_requests", "closed_requests"]
+        ]
+        .sum()
+        .sort_values("total_requests", ascending=False)
+    )
+
+    fig = px.bar(
+        by_borough,
+        x="borough_key",
+        y="total_requests",
+        template="plotly_white",
+        labels={
+            "borough_key": "Borough",
+            "total_requests": "Requests",
+        },
+        title="Requests by borough",
+    )
+
+    fig.update_layout(
+        height=360,
+        margin=dict(l=20, r=20, t=55, b=20),
+    )
+
+    st.plotly_chart(fig, width="stretch")
+
+    st.caption(
+        f"Source: `{source_path}` | Q2 2024 | Grain: request creation date x borough. "
+        f"Rows excluded for invalid required fields: {invalid_rows:,}. "
+        "The UNSPECIFIED borough category is retained."
+    )
 
     interpretation(
         "Metric interpretation",
-        "The source mart defines a cohort closure rate as closed requests divided by total requests in the created-request cohort. It is not a same-day closure rate. 311 records measure reported service requests, not every underlying service need.",
+        "The Q2 mart groups requests by their creation-date cohort and borough. "
+        "Closed requests are interpreted within that created-request cohort. "
+        "The cohort closure ratio is not a same-day closure rate, and 311 records "
+        "represent reported service requests rather than every underlying service need. "
+        "The mart does not contain a request-status dimension, so no status filter is offered.",
     )
-    with st.expander("Source data preview"):
-        st.dataframe(frame, width="stretch", hide_index=True)
+
+    with st.expander("Filtered Q2 source rows"):
+        st.dataframe(
+            filtered[
+                [
+                    "request_date",
+                    "borough_key",
+                    "total_requests",
+                    "closed_requests",
+                ]
+            ],
+            width="stretch",
+            hide_index=True,
+        )

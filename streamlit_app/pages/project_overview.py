@@ -76,17 +76,19 @@ def render() -> None:
             | BigQuery | Historical Sandbox validation evidence available |
             | Airflow runtime | Pending; DAGs statically validated |
             | Docker / kind runtime | Pending; definitions and local checks exist |
-            | Streamlit app | Initial scaffold |
-            | Power BI | Planned final reporting phase |
+            | Streamlit app | Implemented; public deployment URL is documented in the root README |
+            | BI export packs | Looker Studio, Tableau and Metabase packages prepared; publication is assessed separately |
             """
         )
 
     st.subheader("Research highlights")
-    p, q, r = st.columns(3)
+    p, q = st.columns(2)
     p.metric("Top 20 pickup IDs share", "62.35%")
     q.metric("Pickup ID rank stability", "0.9926–0.9978", help="Spearman correlations for 11 adjacent-month comparisons.")
-    r.metric("Negative-fare source rows", f"{730_965:,}")
-    st.caption("These are annual 2024 R Analytics snapshot results, not causal findings.")
+    st.caption(
+        "These are annual 2024 R Analytics snapshot results, not causal findings. "
+        "Negative-fare source-row counts and handling are documented on the Data Quality page."
+    )
 
     st.subheader("Project documentation")
     docs = [

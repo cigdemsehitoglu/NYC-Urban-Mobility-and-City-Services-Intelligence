@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "source_rows": 84922,
+  "pickup_zone_count_including_null_bucket": 263,
+  "calendar_days": 366,
+  "trip_count_sum": 41155924,
+  "expected_rows": 84922,
+  "expected_zones": 263,
+  "expected_days": 366,
+  "expected_trip_count_sum": 41155924,
+  "source_zero_fill_audit": "PASS; see documentation/validation/gold_zero_fill_audit_20261223T210112Z/",
+  "limitations": [
+    "The 263 pickup-zone count is the documented Gold universe; null pickup-location grouping is retained separately if present.",
+    "No geographic polygon is inferred from pickup_location_id. Use the official TLC taxi-zone geometry and join on LocationID for spatial maps.",
+    "The Q2 city-service and weather tables, when present, cover Q2 2024 only.",
+    "A/B files are synthetic simulation diagnostics, not live field experiment results."
+  ]
+}

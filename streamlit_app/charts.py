@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import pandas as pd
 import plotly.express as px
@@ -60,7 +60,7 @@ def negative_fares(frame: pd.DataFrame) -> go.Figure:
     data["negative_fare_trip_count"] = pd.to_numeric(data["negative_fare_trip_count"], errors="coerce")
     fig = px.bar(
         data, x="month_name", y="negative_fare_trip_count", text_auto=".2s",
-        labels={"month_name": "Month", "negative_fare_trip_count": "Negative-fare source rows"},
+        labels={"month_name": "Month", "negative_fare_trip_count": "2024 accepted Gold negative-fare rows"},
         template=CHART_TEMPLATE,
     )
     fig.update_layout(height=380, margin=dict(l=20, r=20, t=25, b=25))

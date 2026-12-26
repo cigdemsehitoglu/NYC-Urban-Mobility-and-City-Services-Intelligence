@@ -1,8 +1,9 @@
 # Streamlit Application — NYC Urban Mobility & City Services Intelligence
 
-**Document status:** Application design and documentation baseline  
-**Last reviewed:** 24 December 2026  
-**Application status:** Planned — no Streamlit application code or installed Streamlit package was found in the inspected project environment on 24 December 2026.
+**Document status:** Historical design baseline; current implementation and validation evidence are maintained in IMPLEMENTATION_STATUS.md.
+**Last reviewed:** 26 December 2026
+**Application status:** Application source implemented and locally validated. Public Streamlit Community Cloud runtime and deployed revision have not been independently verified as of 26 December 2026.
+**Current navigation and local validation:** 7 primary pages and 12 secondary/portfolio pages (19 registered page routes); 19/19 local page-module renders passed and the selected AppTest regression suite passed 25/25 checks.
 
 ## 1. Purpose
 
@@ -154,10 +155,10 @@ Organize controls into:
 - File integrity and checksum validation.
 - Pipeline execution and observability.
 
-Every issue needs a status: `PASS`, `FAIL`, `SOURCE_REVIEW`, `UNDER_INVESTIGATION`, `NOT_RUN`, or `NOT_APPLICABLE`. Display the rule, observed value, expected value, affected records, source layer, owner/action, and evidence path.
+Every issue needs a status: `PASS`, `FAIL`, `SOURCE_REVIEW`, `UNDER_INVESTIGATION`, `RECONCILED_SCOPE_EXCEPTION`, `NOT_RUN`, or `NOT_APPLICABLE`.
 
-The following issues must be visible as investigation items rather than hidden:
-- A 56-record difference has been observed between the annual Silver accepted total (41,155,980) and a zone-day aggregate total previously reported as 41,155,924. Its cause is not yet established. Investigate grain, filters, null/special zones, deduplication, and reconciliation scope before classifying it.
+The following findings must remain visible with their evidence and current dispositions:
+- Annual Silver accepted records total 41,155,980, while the annual Gold 2024 in-scope population totals 41,155,924. The remaining 56 accepted Silver records fall outside the annual Gold pickup-date scope and are retained separately in `exception_tlc_out_of_scope_2024.parquet`. Status: `RECONCILED_SCOPE_EXCEPTION`. This is a reconciled scope exception, not an unexplained missing-record discrepancy.
 - Seventeen negative `AVG_FARE` rows were documented in the zone-level Bronze source and preserved for source review; do not claim the transformations created them.
 - Zone-level `AmountPerMile` outliers require denominator, geography, rate-code, and sample-size review.
 - Validate that one row per `(calendar_date, pickup_location_id)` exists before interpreting a row count as active days.

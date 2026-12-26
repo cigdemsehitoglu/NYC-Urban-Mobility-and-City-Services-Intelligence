@@ -86,7 +86,7 @@ def render() -> None:
         | Kubernetes / kind | Manifests and CI contracts validated; live cluster Job execution not established. |
         | GitHub Actions | Workflow definition prepared; remote workflow success must be verified separately. |
         | Business Intelligence | Looker Studio report set, Tableau Public dashboards and a local Metabase analytics package. |
-        | Streamlit | 17-page local application; Community Cloud publication is a separate deployment step. |
+        | Streamlit | 19 registered local pages (7 primary and 12 secondary/portfolio); local regression passed 24/24 checks. Cloud logs confirm root `streamlit_app.py` and root `requirements.txt`; deployed revision/runtime verification remains separate. |
         """
     )
 

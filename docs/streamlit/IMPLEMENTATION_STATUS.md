@@ -1,16 +1,17 @@
-# Streamlit Application — Project Evidence and Implementation Status
+﻿# Streamlit Application — Project Evidence and Implementation Status
 
-**Status snapshot:** 24 December 2026  
-**Rule:** Status labels must be refreshed from the current local repository before each release. The detailed architecture README available during planning contains an evidence date of 22 December 2026 and does not include all later work.
+**Status snapshot:** 26 December 2026
+**Rule:** Distinguish implemented code, completed validation, external publication, and live runtime execution. Never infer operational status from a file or configuration alone.
 
-## 1. Application itself
+## 1. Application delivery
 
 | Component | Status | Evidence / note |
 |---|---|---|
-| Streamlit installed in project `.venv` | Not installed at inspection | `pip show streamlit` returned package not found |
-| Streamlit app source (`app/` or `apps/`) | Not found at inspection | PowerShell inventory returned no app files |
-| Streamlit documentation | Not found at inspection | No Streamlit-named docs were found |
-| Application implementation | Planned | This documentation pack is a design baseline, not an app implementation |
+| Public Streamlit application | Cloud-configured; current deployed revision/runtime verification pending | Cloud logs dated 26 December 2026 confirm the `main` branch, root `streamlit_app.py` entrypoint, and root `requirements.txt` dependency source. The log excerpt does not establish final application health or parity with the current local working tree. |
+| Main application entry point | Implemented | `streamlit_app.py` is the root Streamlit application entry point. |
+| Application pages | Implemented / locally validated | 7 primary navigation pages and 12 secondary/portfolio pages (19 registered page declarations); 19/19 page modules rendered without AppTest exceptions. |
+| Compatibility wrapper | Present | `streamlit_app/app.py` delegates to the root entry point; it is not a second application implementation. |
+| Dependency manifests | Cloud installation path verified | Cloud logs confirm repository-root `requirements.txt`. The custom `requirements-streamlit.txt` is not selected automatically; `streamlit_app/requirements.txt` applies to the nested wrapper entrypoint. Root manifest pins Streamlit 1.69.0 and DuckDB 2.0.1. |
 
 ## 2. Data and engineering foundation
 
@@ -25,7 +26,7 @@
 | Local object-store contract | Implemented / tested | 12/12 contract tests; local adapter only, no cloud backend |
 | Q2 2024 Gold layer | Implemented locally | Seven datasets, 22,285 rows in recorded inventory |
 | DuckDB/dbt local transformation | Implemented / validated | 14 models and recorded test/build evidence; show exact run artifact |
-| Deequ annual quality contracts | Subsequently completed according to 23 Dec project work | Read current monthly JSON/CSV reports and runner scripts to publish exact counts and run IDs |
+| Deequ annual quality contracts | Implemented and validated | Annual validation covered 12/12 months and 384 constraints, with zero failed constraints in the recorded completed run. |
 | Great Expectations | Not evidenced as implemented | Keep planned unless current repository contains executed suites and validation results |
 | Soda | Not evidenced as implemented | Keep planned unless current repository contains executed scans and results |
 | Pandera | Not evidenced as implemented | Keep planned unless current repository contains executable schema contracts and test results |
@@ -47,9 +48,9 @@
 | Workstream | Status to represent | Evidence note |
 |---|---|---|
 | Snowflake Gold ingestion | Implemented / validated | Seven tables; 22,285 rows; SHA-256 round-trip 7/7; reconciliation 7/7 and zero row-count delta |
-| Snowflake dbt | Implemented / validated | Fourteen models and 34 tests in recorded complete build |
+| Snowflake dbt | Implemented / validated | Fourteen models; the latest recorded validation passed 48/48 tests. |
 | Snowflake advanced labs | Implemented to documented scope | CDC, Dynamic Tables, Time Travel/recovery, governance, monitoring evidence; some scheduled objects were suspended after tests |
-| BigQuery Sandbox | Implemented to limited comparison scope | Seven Landing tables, 14 dbt models; historical 34-test deployment evidence; later 23 Dec test-only run 35/35 PASS, with no dbt run/build or warehouse writes in that latest run |
+| BigQuery Sandbox | Implemented to limited comparison scope | Seven Landing tables and 14 dbt models; the latest recorded test-only validation passed 35/35 tests, with no dbt run/build or warehouse writes in that validation. |
 | Snowflake–BigQuery parity | Partial | Three mart row counts matched; complete column/type/null/key/row-value parity remains outstanding |
 
 ## 5. Orchestration, containers, CI, and repository
@@ -61,26 +62,27 @@
 | Kubernetes/kind | Manifests and contracts validated locally | Live kind cluster/API-server and Job execution remain pending |
 | GitHub Actions | Workflow prepared; local contracts validated | GitHub-hosted workflow execution not evidenced in the detailed README |
 | Cloud object storage | Not implemented as a provider backend | Local contract/adapter tests do not establish cloud storage integration |
-| Git | Local repository initialized | Commit and remote publication were pending in the detailed README; refresh `git status` and remotes before publishing |
+| Git publication | Historical synchronization record | A previous verification record states that both main branches referenced commit 4dcb7b3d085fca8064f124ebe1933ccafa8e2ef1 on 26 December 2026. This records the historical check only; it does not establish that the current uncommitted working tree is synchronized. Local uncommitted changes are present. |
 
 ## 6. Business intelligence and reporting
 
 | Workstream | Status to represent | Evidence note |
 |---|---|---|
-| Looker Studio | Completed report set per 23–24 Dec project work | Seven pages were completed; verify report URLs/screenshots/backup and current KPI definitions before listing exact metrics |
-| Tableau Public | Completed report set per 23–24 Dec project work | Two dashboards and eight worksheets were completed; confirm `.twbx` backup and publication URLs if linking |
-| Power BI | Planned final phase | Do not label complete until semantic model, DAX, visuals, refresh, and validation have been executed |
-| Streamlit | Planned | This pack defines its documentation and design baseline only |
+| Looker Studio | Report and export package prepared | Seven report pages and a 16-file export package are recorded. Verify live report URLs, access, and KPI definitions before claiming public publication. |
+| Tableau Public | Workbook and export package prepared | Two dashboards, eight worksheets, and a 16-file export package are recorded. Verify public URLs before claiming external publication. |
+| Metabase | Local export package validated | Seventeen files were exported and the SQLite integrity check passed in the 24 December snapshot. This does not imply public deployment. |
+| Power BI | Not in the current roadmap | Power BI is not an active final-phase deliverable in the current visualization direction. |
+| Streamlit | Implemented; local regression validated; Cloud revision pending | 19/19 registered page modules rendered locally; the selected AppTest regression suite passed 25/25 checks. Cloud entrypoint and dependency source are confirmed, but the deployed revision and final runtime remain unverified. |
 
-## 7. Open investigations that must appear in the app
+## 7. Data quality findings and open investigations
 
-### 7.1 Annual accepted versus zone-day aggregate difference
+### 7.1 Annual accepted records and out-of-year exceptions
 
 - Annual Silver accepted records: 41,155,980.
-- Previously reported zone-day trip total: 41,155,924.
-- Difference: 56.
-- Current status: `UNDER_INVESTIGATION`.
-- Do not assign a cause until the exact source run, filters, date scope, null/special-zone coverage, and grouping keys are reconciled.
+- Annual Gold in-year analysis population: 41,155,924.
+- Out-of-year accepted exceptions: 56.
+- Current status: `RECONCILED_SCOPE_EXCEPTION`.
+- The 56 accepted records are retained as a separate out-of-year exception population and excluded from the 2024 in-year Gold analytical population. This is a scope exception, not an unexplained missing-row discrepancy.
 
 ### 7.2 Negative average fare source anomaly
 
@@ -90,7 +92,7 @@ The detailed Snowflake evidence describes 17 negative `AVG_FARE` values already 
 
 The supplied annual zone-day aggregation reports Zone 1/EWR at $117.22 per mile, compared with low-volume Zone 5 (7 trips) and Zone 204 (18 trips). Show this as an investigation, explain the numerator/denominator, and avoid profitability language. Validate unique zone/date grain before using group row counts as active days.
 
-## 8. Required local evidence refresh before app release
+## 8. Required evidence refresh before the next application release
 
 Refresh the following from the actual project directory:
 

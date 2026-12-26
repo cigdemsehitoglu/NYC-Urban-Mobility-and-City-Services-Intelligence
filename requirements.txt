@@ -12,3 +12,7 @@ pytest
 google-cloud-bigquery
 
 plotly>=5.18,<7
+
+# Streamlit Community Cloud application runtime dependencies
+streamlit==1.69.0
+duckdb==2.0.1

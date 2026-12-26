@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 from typing import Any
 
@@ -229,7 +229,7 @@ DIRECT_ANSWERS: dict[int, tuple[str, str]] = {
     55: ("The evidence contains different runs and targets: a BigQuery test-only run on 23 December 2026 recorded 35/35 PASS; earlier dbt snapshots record 34 tests for other targets/runs. These counts should not be merged into one universal total.", "SUPPORTED"),
     56: ("The annual Deequ run checked the twelve monthly TLC partitions with 384 constraints in total and no failed constraints in the recorded full-year run.", "SUPPORTED"),
     61: ("Seventeen negative AVG_FARE values were documented in the Bronze zone-level source aggregate and preserved for source review. They were not silently deleted or attributed to a downstream transformation without comparative evidence.", "SUPPORTED"),
-    62: ("The 56-row difference is the arithmetic gap between 41,155,980 accepted Silver rows and 41,155,924 annual Gold analytical rows. The accepted Silver count includes 56 accepted rows outside the 2024 calendar-year Gold analysis window. The precise source/run reconciliation should remain documented rather than inventing an unexplained cause.", "INVESTIGATION_REQUIRED"),
+    62: ("The 56-row difference is reconciled by the annual scope boundary: Silver has 41,155,980 accepted rows; 56 accepted rows fall outside the 2024 Gold scope and are retained in a separate exception Parquet; the resulting in-scope annual Gold population is 41,155,924.", "SUPPORTED"),
     66: ("The Snowflake source-reconciliation evidence records seven of seven Q2 Gold file SHA-256 round trips, 22,285 Landing rows and zero row-count delta for the documented load. This supports file/row-count reconciliation for that run.", "SUPPORTED"),
     67: ("A row-count match proves only that the compared relations contain the same number of rows under the stated filters. It does not prove matching schemas, data types, null positions, business keys or row-level values.", "SUPPORTED"),
     69: ("Pickup location ID 132 is the highest-volume known pickup ID in the supplied annual zone summary, with 1,989,261 trips. Its reference name is JFK Airport; airport geography should be interpreted separately from neighborhood activity.", "SUPPORTED"),

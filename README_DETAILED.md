@@ -69,7 +69,7 @@ The delivered project includes:
 - BigQuery Sandbox implementation and test validation.
 - Published Looker Studio and Tableau Public dashboards.
 - A local Metabase analytical package with an integrity-checked SQLite database and portable export manifests.
-- A 17-page Streamlit application with portfolio, analytics, quality, cloud, business case, Q&A, visual evidence, dashboard, presentation, and interview sections.
+- A 19-page Streamlit application (7 primary navigation pages and 12 secondary/portfolio pages).
 - Business-facing question and answer content, case studies, visual evidence, and presentation assets.
 - Jira and Confluence documentation/import packs.
 - Airflow DAG definitions, Dockerfiles, Kubernetes manifests, Kustomize configuration, security policies, and local CI contract validation.
@@ -87,7 +87,7 @@ The delivered project includes:
 | Technical documentation | Versioned Markdown, validation reports, data dictionaries, architecture and runbooks | `docs/`, `documentation/`, and project root |
 | Presentation package | Three PowerPoint files and three PDF versions | Streamlit presentation assets and documentation folders |
 
-The Streamlit application is prepared for Streamlit Community Cloud. Its local entrypoint, pinned application dependencies, configuration, and all 17 page renders have been validated. A public Streamlit application URL must only be added after the GitHub release is published and Community Cloud reports a successful deployment. No placeholder or invented live URL is used in this document.
+all 19 registered page modules have passed local render tests
 
 ## 1.3 Engineering philosophy
 
@@ -1360,7 +1360,7 @@ The entrypoint loads the main application implementation from the repository roo
 
 The application-specific dependency file is:
 
-`requirements-streamlit.txt`
+`requirements.txt`
 
 The pinned application dependencies are:
 
@@ -1443,9 +1443,9 @@ The Streamlit application was tested locally.
 | Check | Result |
 |---|---:|
 | Python application modules parsed | 30/30 |
-| Individual page render tests | 17/17 PASS |
-| Streamlit health endpoint | HTTP 200 |
-| Application route checks | 17/17 HTTP 200 |
+| Individual page module render tests | 19/19 PASS |
+| Streamlit health endpoint | HTTP 200 returned an HTML app shell; a valid health response body was not verified |
+| Streamlit page declarations | 19/19 present; AppTest render results do not establish HTTP route health |
 | Cloud entrypoint AppTest | Rendered without exception |
 | Dependency consistency (`pip check`) | No broken requirements |
 | Deprecated `use_container_width` parameter | Removed from reviewed application modules |
@@ -1464,23 +1464,23 @@ python -m pip install -r streamlit_app\requirements.txt
 python -m streamlit run streamlit_app\app.py
 ```
 
-The Streamlit Community Cloud entrypoint is the repository-root file `streamlit_app.py`. Its app-specific dependencies are declared in the repository-root `requirements-streamlit.txt`, while the broader root `requirements.txt` supports the wider engineering environment. The public portfolio pages use reviewed repository assets and do not require local secrets or warehouse profiles.
+The Streamlit Community Cloud entrypoint is the repository-root file `streamlit_app.py`. Cloud logs dated 26 December 2026 confirm that dependencies were installed from the repository-root `requirements.txt`. The custom `requirements-streamlit.txt` is not selected automatically by this deployment. The nested `streamlit_app/requirements.txt` applies to the separate wrapper entrypoint `streamlit_app/app.py`.
 
 ## 20.9 Community Cloud publication procedure
 
-The app is prepared for Streamlit Community Cloud. The deployment configuration is:
+The following deployment observations come from Streamlit Community Cloud logs captured on 26 December 2026. They confirm repository configuration and dependency installation, but do not independently establish successful final application startup or parity with the current local working tree:
 
 | Setting | Value |
 |---|---|
 | Repository | `cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence` |
 | Branch | `main` |
 | App file path | `streamlit_app.py` |
-| Python version | 3.12 |
-| Dependency file | `requirements-streamlit.txt` |
+| Python version | 3.14.11 (observed in Cloud logs on 26 December 2026) |
+| Dependency file | Repository-root `requirements.txt` (confirmed in Cloud logs) |
 
-The deployed Streamlit application is publicly accessible at [Live Streamlit App](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/). The [Business Interview Studio](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio) is available as a dedicated application page.
+The configured endpoint is [NYC Urban Mobility & City Services Intelligence](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/). Cloud logs confirm the `main` branch, repository-root `streamlit_app.py` entrypoint, and root `requirements.txt` dependency source. The available log excerpt does not independently establish successful final application startup, deployed revision parity with the current local working tree, or runtime health of every route. The [Business Interview Studio](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio) remains a configured portfolio route whose current deployed revision is not independently verified.
 
-The application status is **published and publicly accessible**. This does not imply that local-only infrastructure or cloud warehouse experiments are deployed as services.
+The application status is **Cloud-configured; current deployed revision and runtime health not independently verified**. Repository cloning and dependency installation are not, by themselves, proof of successful application startup. This does not imply that local-only infrastructure or cloud warehouse experiments are deployed as services.
 
 ## 20.9 Application data and privacy boundary
 
@@ -1788,10 +1788,10 @@ The project is complete as a defined engineering, analytical, BI, and portfolio 
 | Looker Studio | Published |
 | Tableau Public | Published |
 | Metabase | Portable local package completed; SQLite integrity passed |
-| Streamlit application | 17 pages built and locally validated; Cloud deployment-ready |
-| Streamlit local page renders | 17/17 PASS |
-| Streamlit local route checks | 17/17 HTTP 200 |
-| Streamlit Community Cloud | Deployment configuration prepared; public live URL added only after successful Cloud deployment |
+| Streamlit application | 19 registered pages: 7 primary and 12 secondary/portfolio; local module renders passed; current Cloud revision pending verification |
+| Streamlit local page-module renders | 19/19 PASS |
+| Streamlit page declarations | 19/19 present; HTTP route health is not established by AppTest |
+| Streamlit Community Cloud | Root entrypoint and root requirements confirmed by Cloud logs; current deployed revision and final runtime verification pending |
 | Business casebook and Q&A | Ten case studies and 155-question catalogue |
 | Visual evidence library | 38 reviewed assets |
 | Presentations | Three PPTX and three PDF files |
@@ -1909,9 +1909,9 @@ The following documents provide deeper technical detail. A linked file should be
 
 This project is designed to demonstrate a complete practical workflow—not a list of tools. Each component has a defined role. Each validation result is tied to a scope. Each cloud or BI product is described according to its actual deployment state. Each analytical conclusion is constrained by the data and research design that support it.
 
-The core engineering and analytical deliverables are implemented and validated: annual TLC processing, cross-engine validation, Q2 Gold analytics, dbt models, quality controls, cloud warehouse work, R research, BI products, and the 17-page Streamlit application.
+The core engineering and analytical deliverables are implemented and validated: annual TLC processing, cross-engine validation, Q2 Gold analytics, dbt models, quality controls, cloud warehouse work, R research, BI products, and the 19-page Streamlit application (7 primary and 12 secondary/portfolio pages).
 
-The final public release step is controlled separately from local completion. The Streamlit Community Cloud configuration is ready; its public URL is added only after successful deployment. GitHub-hosted CI, Docker image execution, live Airflow scheduling, and live Kubernetes execution are not represented as operational services without corresponding runtime evidence.
+The final public release step is controlled separately from local completion. Streamlit Community Cloud logs confirm the repository-root `streamlit_app.py` entrypoint and root `requirements.txt` dependency source, but the latest local revision and final application runtime are not independently verified as deployed. GitHub-hosted CI, Docker image execution, live Airflow scheduling, and live Kubernetes execution are not represented as operational services without corresponding runtime evidence.
 
 The result is a completed, evidence-based portfolio project with a reproducible engineering foundation, documented analytical products, business-facing communication, and a clear distinction between what has been implemented, what has been published, and what has only been statically validated.
 

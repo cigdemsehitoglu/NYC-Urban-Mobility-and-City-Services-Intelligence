@@ -1,4 +1,4 @@
-# Streamlit Metric Catalogue and Interpretation Rules
+﻿# Streamlit Metric Catalogue and Interpretation Rules
 
 **Status:** Definitions baseline; validate each expression against the current local model SQL and column dictionary before implementation.  
 **Last reviewed:** 24 December 2026.
@@ -96,27 +96,37 @@ Zone 1 is EWR/Newark Airport in the TLC zone reference. It is an external airpor
 
 Zones 5 and 204 have only 7 and 18 trips respectively in this snapshot. Their per-mile ratios are low-sample estimates and must be labeled as such or placed in a separate low-volume group.
 
-## 5. Annual Silver versus zone-day reconciliation
+## 5. Annual scope reconciliation and fare-quality metrics
 
-A 56-record difference has been observed between:
+### Silver versus Annual Gold population
 
-- Annual Silver accepted records: 41,155,980.
-- Previously reported zone-day aggregate trip total: 41,155,924.
-- Difference: 56.
+- Annual Silver accepted records: **41,155,980**.
+- Annual Gold in-scope 2024 population: **41,155,924**.
+- Accepted Silver records outside the annual Gold scope: **56**.
 
-The cause is **not established**. The app must show this as `UNDER_INVESTIGATION` until a reproducible reconciliation identifies the cause. Investigate:
+The annual Gold model defines `accepted_2024` using the 2024 pickup-date boundary (`2024-01-01` inclusive to `2025-01-01` exclusive) and requires `pickup_date` to equal the date derived from `tpep_pickup_datetime`.
 
-1. Whether the two counts use the same source snapshot and run ID.
-2. Date boundaries and timestamp/timezone handling.
-3. Accepted-record filters and invalid/zero-distance exclusions.
-4. Null, unknown, N/A, EWR, and other special pickup-zone handling.
-5. Deduplication and duplicate `(date, zone)` aggregation behavior.
-6. Whether the fact table's `trip_count` represents every accepted row or a filtered subset.
-7. Monthly totals before annual aggregation.
-8. Whether any source records have no usable pickup zone.
+The 56 accepted Silver records outside this annual scope are retained separately in `exception_tlc_out_of_scope_2024.parquet` and excluded from the annual Gold facts. This is a documented scope reconciliation, not an unexplained missing-row discrepancy.
 
-Do not assign the difference to a specific category until the checks identify the records.
+The four annual Gold fact-table trip-count totals each reconcile to **41,155,924**. Do not describe this number as a previously reported zone-day aggregate total.
 
+### Annual negative-fare source anomaly rows
+
+**Reported 2024 total: 730,965 accepted Annual Gold trip records with a negative `fare_amount`.**
+
+- **Source population:** accepted TLC Silver records selected into the annual Gold `accepted_2024` population.
+- **Date scope:** `pickup_date >= 2024-01-01` and `pickup_date < 2025-01-01`, with `pickup_date = CAST(tpep_pickup_datetime AS DATE)`.
+- **Source field and predicate:** `fare_amount`, evaluated with `TRY_CAST(fare_amount AS DOUBLE) < 0`.
+- **Gold calculation:** `COUNT(*) FILTER (WHERE TRY_CAST(fare_amount AS DOUBLE) < 0)` in the annual daily Gold fact, stored as `negative_fare_trip_count`.
+- **Counting grain:** one accepted trip record per qualifying source row at the counting stage; the daily Gold fact stores the count by date.
+- **Monthly aggregation:** `scripts/analytics/prepare_r_analytics_inputs.py` sums the daily Gold counts by calendar month into the R Analytics `monthly.csv` input.
+- **R hand-off:** `R/analytics/advanced/run_advanced_analytics.R` consumes the prepared monthly count and writes `negative_fare_monthly.csv`; it transfers the field rather than independently recalculating the source predicate.
+- **Observed report validation:** the saved report contains exactly 12 distinct calendar months, January through December 2024. Their `negative_fare_trip_count` values sum to **730,965**.
+- **Interpretation:** this is a count of accepted source trip rows, not the sum of negative fare amounts, unique incidents, or monetary losses. A negative fare by itself does not establish that a trip is invalid.
+
+The saved monthly report validates the reported monthly arithmetic. A fresh end-to-end rebuild must also verify the matching annual Gold source snapshot and the run-specific `monthly.csv` intermediate input.
+
+This annual trip-record measure is distinct from the **17 negative `AVG_FARE` values** in the Q2 zone-day source aggregate. Those 17 findings are aggregate values at `pickup_date × pickup_zone_id` grain, not individual negative-fare trip records.
 ## 6. 311 metrics
 
 ### Request volume
