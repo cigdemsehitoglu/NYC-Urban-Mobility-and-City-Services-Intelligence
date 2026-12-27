@@ -253,6 +253,49 @@ def main() -> int:
     storage_pr_filter_count = sum(1 for item in workflow.get("on", workflow.get(True, {})).get("pull_request", {}).get("paths", []) if item == "scripts/storage/**")
     results.append(check(storage_push_filter_count == 1 and storage_pr_filter_count == 1, "Push and pull_request filters cover scripts/storage/**"))
 
+    # Trivy config accepts one scan target directory per invocation.
+    security_scan_steps = [
+        step for step in steps
+        if step.get("name") == "Generate container SBOMs and security baseline"
+    ]
+    security_scan_run = (
+        security_scan_steps[0].get("run", "")
+        if len(security_scan_steps) == 1
+        else ""
+    )
+
+    trivy_config_positions = [
+        match.start()
+        for match in re.finditer(r"\brun_trivy config\b", security_scan_run)
+    ]
+
+    trivy_config_contract_valid = (
+        len(security_scan_steps) == 1
+        and len(trivy_config_positions) == 2
+    )
+
+    if trivy_config_contract_valid:
+        base_scan = security_scan_run[
+            trivy_config_positions[0]:trivy_config_positions[1]
+        ]
+        docker_scan = security_scan_run[trivy_config_positions[1]:]
+
+        trivy_config_contract_valid = (
+            "/work/kubernetes/base" in base_scan
+            and "/work/docker/kubernetes" not in base_scan
+            and "/out/kubernetes-base-misconfigurations.json" in base_scan
+            and "--exit-code 0" in base_scan
+            and "/work/docker/kubernetes" in docker_scan
+            and "/work/kubernetes/base" not in docker_scan
+            and "/out/docker-kubernetes-misconfigurations.json" in docker_scan
+            and "--exit-code 0" in docker_scan
+        )
+
+    results.append(check(
+        trivy_config_contract_valid,
+        "Trivy configuration scans use separate single-directory invocations",
+    ))
+
     # Governance execution-order contract: namespace policies must be active before any Job API admission or execution.
     step_names = [step.get("name", "") for step in steps]
     storage_test_step_positions = [i for i, name in enumerate(step_names) if name == "Run local object-store contract tests"]

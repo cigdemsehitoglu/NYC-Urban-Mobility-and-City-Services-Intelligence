@@ -183,13 +183,20 @@ jobs:
           scan_image "integration-test.tar" "integration-test"
           scan_image "etl-runtime.tar" "etl-runtime"
 
-          echo "Scanning Kubernetes Base and Dockerfiles for configuration misconfigurations"
+          echo "Scanning Kubernetes Base configuration for misconfigurations"
           run_trivy config \
             --severity UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL \
             --format json \
-            --output /out/kubernetes-docker-misconfigurations.json \
+            --output /out/kubernetes-base-misconfigurations.json \
             --exit-code 0 \
-            /work/kubernetes/base \
+            /work/kubernetes/base
+
+          echo "Scanning Kubernetes Docker configuration for misconfigurations"
+          run_trivy config \
+            --severity UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL \
+            --format json \
+            --output /out/docker-kubernetes-misconfigurations.json \
+            --exit-code 0 \
             /work/docker/kubernetes
 
           rm -f "$RUNNER_TEMP/image-archives/integration-test.tar" "$RUNNER_TEMP/image-archives/etl-runtime.tar"
