@@ -16,6 +16,13 @@
 
 **From public urban data to reproducible engineering, cloud analytics, and decision-ready intelligence.**
 
+<!-- GITHUB_ACTIONS_STATUS_BADGES_START -->
+<p align="center">
+  <a href="https://github.com/cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence/actions/workflows/ci.yml"><img src="https://github.com/cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence/actions/workflows/ci.yml/badge.svg?branch=main" alt="NYC Project CI status" /></a>
+  <a href="https://github.com/cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence/actions/workflows/kubernetes-ci.yml"><img src="https://github.com/cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence/actions/workflows/kubernetes-ci.yml/badge.svg?branch=main" alt="NYC Kubernetes Integration CI status" /></a>
+</p>
+<!-- GITHUB_ACTIONS_STATUS_BADGES_END -->
+
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![DuckDB](https://img.shields.io/badge/DuckDB-Analytics-FFF000?style=for-the-badge&logo=duckdb&logoColor=111827)](https://duckdb.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Relational_Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
