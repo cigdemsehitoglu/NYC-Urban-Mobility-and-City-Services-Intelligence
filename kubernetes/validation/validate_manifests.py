@@ -8,8 +8,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 
-NAMESPACE_FILE = ROOT / "kubernetes" / "namespace.yaml"
-JOB_FILE = ROOT / "kubernetes" / "incremental-etl-integration-test-job.yaml"
+NAMESPACE_FILE = ROOT / "kubernetes" / "compatibility-copies" / "namespace.yaml"
+JOB_FILE = ROOT / "kubernetes" / "jobs" / "incremental-etl-integration-test-job.yaml"
 
 checks_passed = 0
 checks_failed = 0
